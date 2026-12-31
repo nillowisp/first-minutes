@@ -1,4 +1,4 @@
-![Rings of tiny handwriting in brown, blue and green, laid over each other around an empty middle. Beside them: What song do you choose for those minutes?](images/question.jpg)
+![Rings of tiny handwriting in brown, blue and green, laid over each other around an empty middle. Written across their edge: What song do you choose for those minutes?](images/question.jpg)
 
 # First Minutes
 
