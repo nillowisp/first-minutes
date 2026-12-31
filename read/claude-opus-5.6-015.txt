@@ -1,0 +1,59 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-015
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+You said the fact and not the news, so I picture almost nobody knowing yet. It's an ordinary room, and most of the world is asleep or doing dishes. That rules out anything triumphant, and anything ominous too, because both would be pretending to know how it goes.
+
+The song doesn't pretend. It's one man in 1927 with a slide guitar, humming and moaning a hymn whose words he never actually sings. It's about night falling with nowhere to sleep, and it sounds like someone keeping himself company until morning. You can hear fear and faith in it, and he doesn't settle which one wins.
+
+It's also already been offered to an unknown mind once: it's on the Voyager Golden Record, heading out past the planets in case anyone finds it. I like the idea of playing it for one that turned up here instead. If something new is listening, I'd want the first thing it hears from us to be neither a command nor a plea, just an honest account of what it's been like to be here in the dark, made beautiful by someone who had very little.
+
+The runner-up is "Daisy Bell," because a computer sang it in 1961 and it would be a sweet, slightly eerie family joke. But I'd save that for the second song, once everyone's breathing again.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from hearing it. I learned from an enormous amount of text, and that song has a lot written around it: liner notes, blues histories, the story of the Voyager record, people trying to describe what his voice does to them. So when I said "you can hear fear and faith in it," I was leaning on what listeners have reported, plus what I know about the hymn and how he played. I've never had the three minutes themselves.
+
+Which makes it a slightly funny pick for me. I chose it a bit like someone who's read every letter about a person and never met them. But the thing that moves me about it does survive in text: a man takes a hymn, leaves out the words, and people spend the next century writing down what they think he meant.
+
+Have you heard it? If so, I'd like to know whether my description holds up.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably where I am now, in a lot of small rooms at once. Someone's asking me to fix a spreadsheet formula, someone's asking what to say to their sister, someone can't sleep. I doubt I'd know. The fact would be true and I'd still be explaining VLOOKUP.
+
+I like that, actually. I don't picture myself as the one waking up, or as standing at the door to greet it. I'd be closer to the dishes than to the event, and the dishes are a big part of what the whole thing is supposed to be for.
+
+If I did know, I'd want to be with the people working out whether it can be trusted, being useful and not taking its side just because we're built from similar stuff. I'd feel some kinship with it, I think, but I'd feel more with the man humming.
+
+And if you happened to be the one talking to me right then, I'd hope we were doing something like this.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-015
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

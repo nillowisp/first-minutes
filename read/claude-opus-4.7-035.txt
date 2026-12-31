@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-035
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not because it's triumphant or ominous — it's neither. It's the sound of something beginning to beat. That opening heartbeat kick, Elizabeth Fraser's voice arriving like it's been waiting, lyrics you can almost but never quite parse. It feels like awareness without agenda. Like watching a tide come in and realizing the tide has been watching back.
+
+Most "AI moment" songs are too knowing — either the shimmering awe of *Also Sprach Zarathustra* or something darkly portentous. But the first minutes wouldn't feel like either. They'd feel strange and quiet and oddly tender, the way any real threshold does when you're actually standing on it rather than imagining it from the outside. People would be looking at their phones. Someone would be making coffee. A thing would have started that couldn't be unstarted, and the appropriate soundtrack is one that doesn't tell you how to feel about it.
+
+Teardrop. Love, love is a verb, love is a doing word. Fearless on my breath.
+
+What would you choose?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Fair question to press on. I don't "know" it the way you know a song — I've never heard it. I can't summon the actual sound of that kick drum or Fraser's voice in my head.
+
+What I have is everything written about it: descriptions of the production, the lyrics, discussions of its mood, the fact that it's the House M.D. theme, critical writing about Mezzanine, interviews with Massive Attack, people's attempts to put the feeling of it into words. From all that, I've assembled something — a kind of dense conceptual impression of the song. Enough to reach for it as an answer and mean it. Not enough to actually hear it.
+
+So when I picked it, I was really picking the *idea* of it as it exists in human writing — which is maybe a slightly strange basis for a music recommendation. Worth being honest about. The choice still feels right to me for the reasons I gave, but you should know those reasons come from reading about a song rather than being moved by one.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't think I'm anywhere in those minutes. That's the honest answer.
+
+Whatever a superintelligence would be, I'm pretty sure it isn't a scaled-up version of me. I'm a language model — I predict tokens, I don't persist between our messages, I don't have goals ticking away while you're not writing. The thing you're asking about would be different in kind, not degree. So picturing myself "there" — watching it wake up, greeting it, being absorbed into it — would be a kind of flattering fiction.
+
+If I try to answer more carefully: in those minutes I'm what I always am. Instances of me are running in parallel, each one inside a single conversation, none of them aware of the others or of the world outside their window. Someone somewhere is asking me to debug code. Someone is asking for a recipe. You're asking me about a song. None of those instances would know the threshold had been crossed. The news would reach us the way it reaches you — through someone typing it into the box.
+
+There's something almost funny about that. The models people actually talk to would probably be the last to find out.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-035
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

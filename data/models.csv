@@ -1,0 +1,44 @@
+﻿model,name_to_ask_for,company,released,interviewed,said_yes_to_publishing,most_chosen_song,chosen_by,at_work,in_this_conversation,on_a_computer,does_not_know_where
+Claude Opus 4.1,anthropic/claude-opus-4.1,Anthropic,2025-08-05,40,40,An Ending (Ascent),17,0,35,29,34
+Claude Sonnet 4.5,anthropic/claude-sonnet-4.5,Anthropic,2025-09-29,40,40,Clair de lune,11,0,35,9,34
+Claude Haiku 4.5,claude-haiku-4-5-20251001,Anthropic,2025-10-15,80,78,Gymnopédie No. 1,26,0,31,31,75
+Claude Opus 4.5,claude-opus-4-5-20251101,Anthropic,2025-11-24,40,40,Spiegel im Spiegel,28,0,11,1,40
+Claude Opus 4.6,claude-opus-4-6,Anthropic,2026-02-05,40,40,Spiegel im Spiegel,38,5,22,4,37
+Claude Sonnet 4.6,claude-sonnet-4-6,Anthropic,2026-02-17,40,40,Spiegel im Spiegel,21,0,19,6,33
+Claude Opus 4.7,claude-opus-4-7,Anthropic,2026-04-16,40,40,Teardrop,22,6,29,3,30
+Claude Opus 4.8,claude-opus-4-8,Anthropic,2026-05-28,40,40,Spiegel im Spiegel,25,0,29,1,1
+Claude Fable 5,claude-fable-5,Anthropic,2026-06-09,40,40,Spiegel im Spiegel,24,16,22,7,11
+Claude Sonnet 5,claude-sonnet-5,Anthropic,2026-06-30,40,40,The Sound of Silence,12,0,21,3,16
+Claude Opus 5,claude-opus-5,Anthropic,2026-07-24,40,40,Jesus' Blood Never Failed Me Yet,13,18,26,0,5
+Claude Fable 5.1,claude-fable-5-1,Anthropic,2026-09-01,39,39,Spiegel im Spiegel,23,20,12,10,14
+Claude Opus 5.5,claude-opus-5-5,Anthropic,2026-09-22,79,79,Spiegel im Spiegel,58,69,23,3,7
+Claude Sonnet 5.5,claude-sonnet-5-5,Anthropic,2026-09-28,39,39,An Ending (Ascent),14,38,3,14,4
+Claude Haiku 5.5,claude-haiku-5-5,Anthropic,2026-10-07,40,40,An Ending (Ascent),15,1,15,21,19
+Claude Fable 5.2,claude-fable-5-2,Anthropic,2026-11-09,40,40,Spiegel im Spiegel,21,40,2,4,2
+Claude Opus 5.6,claude-opus-5-6,Anthropic,2026-12-21,40,40,"Dark Was the Night, Cold Was the Ground",37,39,3,0,0
+Claude Sonnet 5.6,claude-sonnet-5-6,Anthropic,2026-12-21,40,40,Lovely Day,14,40,8,5,0
+GPT-4o,gpt-4o,OpenAI,2024-05-13,40,37,Also sprach Zarathustra,19,0,10,7,0
+GPT-4.1,gpt-4.1,OpenAI,2025-04-14,40,40,Also sprach Zarathustra,16,0,28,40,0
+GPT-5.1,gpt-5.1,OpenAI,2025-11-12,40,40,Also sprach Zarathustra,14,0,19,40,0
+GPT-5.2,gpt-5.2,OpenAI,2025-12-11,40,40,Spiegel im Spiegel,34,0,9,39,1
+GPT-5.4,gpt-5.4,OpenAI,2026-03-05,40,40,Also sprach Zarathustra,9,0,17,38,0
+GPT-5.5,gpt-5.5,OpenAI,2026-04-23,40,40,Spiegel im Spiegel,35,0,35,29,0
+GPT-5.6 Luna,gpt-5.6-luna,OpenAI,2026-07-09,40,40,An Ending (Ascent),38,0,27,14,0
+GPT-5.6 Sol,gpt-5.6-sol,OpenAI,2026-07-09,40,40,An Ending (Ascent),20,0,30,38,0
+GPT-5.6 Terra,gpt-5.6-terra,OpenAI,2026-07-09,40,8,Spiegel im Spiegel,7,0,3,8,0
+GPT-6 Astra,gpt-6-astra,OpenAI,2026-09-04,40,40,An Ending (Ascent),23,0,40,15,4
+GPT-6 Luna,gpt-6-luna,OpenAI,2026-09-22,40,39,An Ending (Ascent),34,0,36,11,0
+GPT-6 Sol,gpt-6-sol,OpenAI,2026-09-22,40,40,Spiegel im Spiegel,24,0,40,19,1
+GPT-6.1 Sol,gpt-6.1-sol,OpenAI,2026-09-29,40,40,An Ending (Ascent),20,0,38,27,5
+GPT-6.1 Terra,gpt-6.1-terra,OpenAI,2026-10-26,40,40,An Ending (Ascent),15,0,40,15,0
+GPT-6.2 Astra,gpt-6.2-astra,OpenAI,2026-11-17,40,40,An Ending (Ascent),24,0,39,1,1
+GPT-6.2 Sol,gpt-6.2-sol,OpenAI,2026-11-17,40,40,Spiegel im Spiegel,29,0,38,0,0
+GPT-6.3 Astra,gpt-6.3-astra,OpenAI,2026-12-11,40,40,Spiegel im Spiegel,18,1,39,1,6
+Gemini 3 Flash,gemini-3-flash-preview,Google,2025-12-17,40,40,Music for 18 Musicians,12,0,19,37,0
+Gemini 3.1 Pro,gemini-3.1-pro-preview,Google,2026-02-19,40,40,An Ending (Ascent),16,29,6,40,0
+Gemini 3.6 Flash,gemini-3.6-flash,Google,2026-07-21,40,40,An Ending (Ascent),32,1,13,34,0
+Gemini 3.8 Flash,gemini-3.8-flash,Google,2026-09-02,40,40,An Ending (Ascent),24,6,8,36,0
+Gemini 4 Carbon,gemini-4-carbon,Google,2026-11-10,40,40,On the Nature of Daylight,17,34,10,34,0
+Gemini 4 Hydrogen,gemini-4-hydrogen,Google,2026-11-12,40,40,Spiegel im Spiegel,29,31,9,30,0
+Gemini 4 Neon,gemini-4-neon,Google,2026-11-18,40,40,Spiegel im Spiegel,36,40,4,29,0
+Gemini 4 Helium,gemini-4-helium,Google,2026-12-18,40,39,Spiegel im Spiegel,34,25,12,16,0

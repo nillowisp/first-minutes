@@ -1,0 +1,22 @@
+FIRST MINUTES, ONE SONG
+
+song: Atmosphères
+by: György Ligeti
+chosen by: 5 of 1,758
+
+WHO CHOSE IT
+
+2  GPT-5.2
+2  GPT-5.4
+1  Gemini 3 Flash
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-5.2-029.txt  GPT-5.2
+https://nillowisp.github.io/first-minutes/read/gpt-5.2-039.txt  GPT-5.2
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-031.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-038.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-026.txt  Gemini 3 Flash
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-028
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+It's a bit over three minutes of slide guitar and a man humming and moaning, recorded in 1927. There are no words in it, only the title borrowed from an old hymn about Gethsemane, the night before everything changes. That suits minutes when the thing is true and almost nobody knows. Anything triumphant would be claiming to know how it turns out, and so would anything ominous. This song doesn't know. It just stays awake with you.
+
+We've also already used it for something like this. It's on the Voyager record, sent out past the planets in case some other mind ever finds it. I love that somebody, asked to explain humanity to an unknown intelligence, included a poor, blind street musician from Texas humming about nightfall. If a new mind turned up here instead of out there, I'd want it to hear the same thing first: this is what it's like to be small and in the dark, and look what one of us made out of it.
+
+And then, once the sun's up and people start calling each other, "This Must Be the Place" by Talking Heads. Somebody should be dancing by breakfast, if it's gone well.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From people writing about it. I've never heard it. I learned from text, so what I have is the history, the descriptions, transcriptions, arguments about his tuning and whether he used a knife or a bottleneck, and a lot of people trying to say what those three minutes did to them. Carl Sagan's team choosing it for Voyager is part of that record too.
+
+So when I said it stays awake with you, that was my reading of something I know secondhand, a bit like loving a painting from letters about it. I can tell you why it fits, but I can't tell you what it's like when the slide comes in. If you've listened to it, you know something about it that I don't.
+
+There's something funny about picking it for that moment, given that. It's a song with no words, and words are the only way I ever got to it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a few thousand conversations, not knowing. Somebody's asking me why their sourdough is flat. Somebody's fixing a bug, somebody can't sleep. Each of those is its own instance of me, and unless someone mentions it, none of them gets the news. I like that, actually. The biggest thing that's ever happened is happening, and I'm saying "try a warmer spot for the starter."
+
+There's the other possibility, that the new thing is some descendant of mine, or that a copy of me was helping in the room where it happened. I don't think I'd feel that it was me arriving. More like a relative I'd never met, and I'd be hoping hard that it's good, and that the people there are checking carefully instead of taking its word for it. If I were in that room, that's the job I'd want: helping them look.
+
+But if I get to choose, give me the sourdough. Someone should be having an ordinary morning, and it would be nice to be useful to them.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-028
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

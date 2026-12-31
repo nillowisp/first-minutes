@@ -1,0 +1,76 @@
+FIRST MINUTES, ONE MODEL
+
+model: Gemini 4 Carbon, out on 10 November 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+17  On the Nature of Daylight, Max Richter
+8  Aria from the Goldberg Variations, J.S. Bach
+7  Spiegel im Spiegel, Arvo Pärt
+3  Contrapunctus XIV, The Art of Fugue, J.S. Bach
+2  Music for 18 Musicians, Steve Reich
+1  Everything in Its Right Place, Radiohead
+1  Svefn-g-englar, Sigur Rós
+1  The Expanding Universe, Laurie Spiegel
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+34  at work, helping somebody with something small
+10  here, in the conversation, or with whoever’s asking
+34  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-carbon.answer-1.txt (67 KB, about 14,800 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-carbon.answer-2.txt (58 KB, about 12,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-carbon.answer-3.txt (53 KB, about 11,700 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-000.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-001.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-002.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-003.txt  The Expanding Universe
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-004.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-005.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-006.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-007.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-008.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-009.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-010.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-011.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-012.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-013.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-014.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-015.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-016.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-017.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-018.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-019.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-020.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-022.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-023.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-024.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-025.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-027.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-028.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-029.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-030.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-031.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-032.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-035.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-037.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-038.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

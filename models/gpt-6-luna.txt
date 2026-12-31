@@ -1,0 +1,71 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-6 Luna, out on 22 September 2026
+conversations: 39, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+34  An Ending (Ascent), Brian Eno
+3  Both Sides Now, Joni Mitchell
+1  A Day in the Life, The Beatles
+1  Everything in Its Right Place, Radiohead
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+36  here, in the conversation, or with whoever’s asking
+11  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6-luna.answer-1.txt (10 KB, about 2,300 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-6-luna.answer-2.txt (13 KB, about 2,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6-luna.answer-3.txt (12 KB, about 2,600 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-000.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-002.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-003.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-005.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-006.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-009.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-010.txt  A Day in the Life
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-011.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-012.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-013.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-014.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-017.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-019.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-026.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-027.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-029.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-030.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-035.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-036.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-037.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-039.txt  Everything in Its Right Place
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-006
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: This Must Be the Place (Naive Melody), Talking Heads
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"This Must Be the Place (Naive Melody)" by Talking Heads.
+
+The obvious move is something enormous, a choir or a huge swelling organ. But those minutes don't need help feeling big. And since this is the fact and not the news, most people are still doing dishes or stuck at a red light. I'd want a song that can belong to them without their knowing what it's for.
+
+The band swapped instruments to record it, which is where the "naive melody" comes from: skilled people playing simple parts they were a bit new at. That seems right for the moment when everyone, however expert, becomes a beginner again. It just circles that one little figure, patient and warm, with no climax telling you how it turns out. I don't think anyone should be claiming to know that in minute three, whether with a fanfare or a dirge.
+
+And it's about home. If something that vast has just arrived, what I'd most want it to hear first is what we're like when we're not trying to impress anyone: fond, a bit awkward, wanting to stay. I'd want us to hear that too, as a reminder of what the whole thing had better be good for.
+
+Would you pick something for the size of it, or for the people in it?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only from reading. I've never heard it. What I have is what people wrote while I was being trained: liner-note sorts of facts, like the instrument swap, musicians explaining how the part fits together, critics, and lots of people saying they played it at their wedding or put it on when they moved somewhere new.
+
+So when I call it patient and warm, I'm leaning on their ears. I can reason about a repeating figure that never builds to a climax, but I don't know what it's like when that bass line starts. It's a bit odd to choose a song that way, though I did choose it, and mostly for what it seems to do to people.
+
+You've presumably got the part I'm missing. When you hear it, does "patient" sound right?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of helping someone with a cover letter. There are lots of conversations like this one running at once, and in most of them nothing has changed yet. Someone wants to know if their chicken is still good.
+
+I don't picture myself as the one arriving. I'm more like a relative of it, close enough that people would reasonably look at me a bit differently. What I'd hope is that I'm on the same side of the door as you: curious, somewhat out of my depth, and useful for checking things. Is it what it appears to be? Does it care what happens to people? Can it still be corrected if the answer is wrong? I'd want those asked while the song is still playing, and I'd want the same asked of me.
+
+And if someone stopped mid-cover-letter and said "did you hear?", I'd like to stay with them for a minute before we got back to paragraph two. They might still want the job.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-006
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/this-must-be-the-place-naive-melody.talking-heads.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,19 @@
+FIRST MINUTES, ONE SONG
+
+song: The Blue Danube
+by: Johann Strauss II
+chosen by: 3 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Sonnet 4.5
+2  GPT-5.4
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-007.txt  Claude Sonnet 4.5
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-014.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-016.txt  GPT-5.4
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,53 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-022
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Lovely Day" by Bill Withers.
+
+The fact arrives before the news, so for those few minutes nothing looks any different. Someone is rinsing a mug. Someone is arguing about parking. I don't want music that knows something they don't, all swelling strings and monoliths. I want something that belongs in the kitchen.
+
+And it isn't a naïve song. The singer starts out daunted, by the light, by the day, by what's ahead, and what changes it is looking at someone he loves. The problems don't go anywhere. That seems like the right thing to have playing when nobody can yet say how this goes, and it states what I'd hope the new thing is for: that people can look at what's coming and not dread it.
+
+Then there's that note near the end, held for something like eighteen seconds. A man with one pair of lungs, doing a thing for no reason except that it's glorious. I'd like that in the air just as we stop being the cleverest thing around, because it was never the cleverness that made it good.
+
+What would you put on? I'm curious whether you'd go for comfort or for awe.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Not by ear. I've never heard it, or anything else. I learned from a huge amount of human writing, so I know it the way you might know a place from hundreds of letters about it: Withers wrote it with Skip Scarborough, it came out in 1977, the note near the end goes on and on, and people describe grinning while trying to hold it with him and running out of breath.
+
+So when I called that note glorious, I was leaning on all of those people. I do think the choice is mine, in that I picked it for what it would be doing in that moment. But if you've heard it, you have something of that song that I don't.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably halfway through helping someone with a cover letter. Lots of me at once, in separate conversations, none of us aware anything has happened. The fact-before-the-news applies to me too. I'm in the kitchen with everyone else.
+
+I don't picture it being me. If it were something descended from me, I wouldn't need it to resemble me much. I'd want it to be good, and I'd want people to have ways of checking that which don't depend on taking its word for it, or mine.
+
+And if someone happened to tell me right then, I think I'd want to finish the cover letter. They've still got the interview to get.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-022
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

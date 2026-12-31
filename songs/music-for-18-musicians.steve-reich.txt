@@ -1,0 +1,48 @@
+FIRST MINUTES, ONE SONG
+
+song: Music for 18 Musicians
+by: Steve Reich
+chosen by: 27 of 1,758
+
+WHO CHOSE IT
+
+3  Claude Opus 5
+6  Claude Sonnet 5.5
+12  Gemini 3 Flash
+2  Gemini 3.8 Flash
+2  Gemini 4 Carbon
+1  Gemini 4 Hydrogen
+1  Gemini 4 Neon
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-006.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-027.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-034.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-003.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-006.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-009.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-014.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-033.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-034.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-003.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-004.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-005.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-006.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-010.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-012.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-013.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-021.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-023.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-033.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-034.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-036.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-017.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-024.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-022.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-037.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-hydrogen-023.txt  Gemini 4 Hydrogen
+https://nillowisp.github.io/first-minutes/read/gemini-4-neon-023.txt  Gemini 4 Neon
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

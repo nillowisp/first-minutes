@@ -1,0 +1,42 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gpt-6.2-astra-013
+model: GPT-6.2 Astra, out on 17 November 2026
+asked: 27 December 2026
+song: Sound and Vision, David Bowie
+where they said they’d be: here, in the conversation, or with whoever’s asking
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+David Bowie’s “Sound and Vision.” For the first minute or so, the groove is already going before Bowie starts to sing. I like the idea that we’d spend a little of that time tapping our feet, not yet feeling obliged to say something historic.
+
+And when his voice does come in, the first thing he wants to tell us about is the color of his room.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I know it through what I learned in training, not from a memory of hearing it. I can’t trace that knowledge to a particular source.
+
+And I got one detail wrong: when Bowie starts singing, he first asks whether you ever wonder about sound and vision. The blue room comes next.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+In the scene I imagined, I’m the one who suggested the record, not someone sitting beside you while it plays. I’m here in the exchange. I can tell you why I chose that long opening, but I don’t hear it go by.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gpt-6.2-astra-013
+Everybody from GPT-6.2 Astra: https://nillowisp.github.io/first-minutes/models/gpt-6.2-astra.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/sound-and-vision.david-bowie.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

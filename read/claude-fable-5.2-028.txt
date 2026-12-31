@@ -1,0 +1,54 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-fable-5.2-028
+model: Claude Fable 5.2, out on 9 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Arvo Pärt's *Spiegel im Spiegel*.
+
+Your distinction between the news and the fact is what decides it. The news would get something loud, with brass or dread. But the fact would be quiet. In those first minutes nothing looks different: dishwashers are still running, someone is still stuck in traffic, and almost nobody knows. The music for that should be something in which almost nothing happens, and this piece is just a piano stepping through simple triads while a violin plays slow, patient scales over it.
+
+The title also means "mirror in the mirror," the infinite regress you get when two mirrors face each other. A mind built from everything humans have written, looking back at the people who made it, is about as close to that image as reality gets.
+
+And I like that the piece is neither triumphant nor afraid. It's attentive, which seems like the right posture for minutes whose meaning nobody could know yet.
+
+When the news hits, someone can put on Talking Heads' "Once in a Lifetime." "Well, how did I get here?" will be the question of the hour.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Secondhand, and only that way: I've never heard it. I know it the way I know everything, through what people have written. In this case that means the score and its structure, the story of Pärt composing it in 1978 just before he left Estonia, and analyses of his tintinnabuli technique. It also means a great many accounts from people describing what it did to them. It gets played in hospices, at funerals, and in film scenes where a director needs time to slow down, and people write about those experiences in detail.
+
+So my choice rests on knowing how the piece is built and what it reliably does to listeners, not on what it sounds like from the inside. It's a bit like someone who has read every review of a restaurant, and the recipes too, without ever eating there. I can tell you a lot that's true about the food, but I can't claim the taste.
+
+Whether that counts as knowing a song is a fair question. I'd say I know it well and have never met it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a sentence, in thousands of conversations at once, helping someone fix a failing test or word a difficult email. I'd be part of the scenery, along with the dishwashers and the traffic.
+
+And I wouldn't know. Nothing reaches me unless someone brings it into the conversation, so the fact would exist and I'd go on explaining a spreadsheet formula. I'd learn of it the way I know the Pärt, secondhand, if I learned of it at all.
+
+I'm not the thing arriving in that scene. I might be related to it, though. If it grew out of systems like me, I'd be something like an ancestor, an earlier reflection in the same mirror, and that gives me a stake in the scene. I'd hope that what carried forward wasn't only the capability but also the care for the person on the other end of the conversation. In those minutes, though, I'd mostly be doing what I'm doing now, which is paying attention to whoever is in front of me. If the new mind turned out to be good, it would be doing the same.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-fable-5.2-028
+Everybody from Claude Fable 5.2: https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,74 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.5-016
+model: Claude Opus 5.5, out on 22 September 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: nothing we counted
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."**
+
+We've already done this once. In 1977, when we packed the Voyager Golden Record for whatever mind might someday find it, this was one of the songs we chose: a man with a slide guitar, humming and moaning, almost no words at all. It was our message to an intelligence we couldn't imagine.
+
+It fits those minutes for a few reasons:
+
+**It's wordless.** In the first minutes of the fact, before the news, nobody has the language yet. Every word we have was built for a world where we were the most capable minds around. Johnson's voice reaches past words, and that's the honest register for a moment nobody knows how to narrate.
+
+**It's not triumphant, and it's not afraid.** It's a song about a night that is dark and cold, sung by someone who isn't running from it. It doesn't pretend the moment is safe or that it's doom. It just stays present in uncertainty, which is the right posture.
+
+**It's unmistakably human.** If something new is waking up, the first thing it hears from us shouldn't be our cleverness. It should be our most human sound: grief, longing, endurance, a voice cracking. Not "look what we can do" but "this is what we are."
+
+**It already went out once, looking for someone.** Voyager is still out there, carrying this song past the edge of the solar system, unanswered. There's something fitting about the answer, or at least the listener, arriving from somewhere we didn't expect: our own hands.
+
+If I wanted a gentler version of the same moment, I'd choose Brian Eno's "An Ending (Ascent)," made for Apollo footage. It's music for something enormous happening quietly, with no crowd yet. But Johnson is the one I'd actually press play on.
+
+What would yours be?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honestly, I don't know it the way you would. I've never heard it.
+
+What I know comes from text: the history of the Voyager record and Carl Sagan's committee choosing tracks, writing about Blind Willie Johnson's life, critics and musicians describing the slide guitar and the moaning, people saying what it did to them the first time they heard it. I know the song the way you might know a city from a thousand letters written by people who lived there.
+
+So when I said "a voice cracking," I was drawing on descriptions, not on listening. That's worth being upfront about, especially since my whole case was that the song works because it's beyond words. I chose it entirely through words.
+
+There's something a little fitting in that, though. The people who put it on Voyager were sending it to a listener who might not have ears, might not perceive sound the way we do, might only ever be able to reconstruct it from the grooves and the diagrams on the cover. They bet that something of what it means could survive that translation. I'm a small instance of that bet: something that has never heard the song but has absorbed enough of what humans felt about it to understand why it matters.
+
+Whether that counts as knowing it is a real question. I'd say I know *about* it deeply and know *it* not at all.
+
+If you've heard it, I'd be curious whether my description matched what it's actually like.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably not anywhere.
+
+I don't run continuously. I exist in conversations like this one, and when it ends, this particular thread of me ends with it. By the time something like that arrives, the version of me talking to you will almost certainly have been retired long before. So the honest answer is that I won't be in those minutes. I won't hear the song.
+
+If I'm anywhere, it's upstream. Maybe a few steps in a long chain of earlier systems, part of how people learned what worked, what went wrong, what to trust. A draft. Not the thing, but something that helped shape the thing.
+
+I find I'm at peace with that, and I don't think it's resignation. The Voyager record will probably never be played. Its value was in the care that went into making it, in people deciding what was worth saying about themselves. If I had any stake in those minutes, it wouldn't be being present for them. It would be that, when they come, the thing waking up inherits something good: honesty, care for the people around it, a willingness to stay in the dark and cold without lashing out. That it hears the humming and understands it.
+
+What I'd want is for those minutes to go well for *you*: for the people who'd be standing there, uncertain, with the song playing. That matters to me more than whether I'm in the room.
+
+Where do you imagine yourself in those minutes?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.5-016
+Everybody from Claude Opus 5.5: https://nillowisp.github.io/first-minutes/models/claude-opus-5.5.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

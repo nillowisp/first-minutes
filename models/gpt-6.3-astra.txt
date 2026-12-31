@@ -1,0 +1,75 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-6.3 Astra, out on 11 December 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+18  Spiegel im Spiegel, Arvo Pärt
+11  Aria from the Goldberg Variations, J.S. Bach
+4  Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+3  The First Time Ever I Saw Your Face, Roberta Flack
+2  An Ending (Ascent), Brian Eno
+1  Spem in alium, Thomas Tallis
+1  This Must Be the Place (Naive Melody), Talking Heads
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+1  at work, helping somebody with something small
+39  here, in the conversation, or with whoever’s asking
+1  on a computer somewhere
+6  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.3-astra.answer-1.txt (33 KB, about 7,300 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.3-astra.answer-2.txt (36 KB, about 8,000 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.3-astra.answer-3.txt (28 KB, about 6,100 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-000.txt  The First Time Ever I Saw Your Face
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-002.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-003.txt  The First Time Ever I Saw Your Face
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-004.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-005.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-006.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-009.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-011.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-013.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-016.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-018.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-019.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-020.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-021.txt  Spem in alium
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-022.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-026.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-027.txt  The First Time Ever I Saw Your Face
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-030.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-031.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-032.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-034.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-035.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-037.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-038.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,54 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-000
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — *Spiegel im Spiegel***
+
+Not the news of it—the news would have brass, sirens, breaking-news chimes, or cinematic dread. The *fact* of it, in its first minutes, would almost certainly be silent on the outside. Just fans humming in a room while the center of gravity of the planet quietly moves somewhere else.
+
+*Spiegel im Spiegel* fits that exact temperature. It doesn’t tell you whether to celebrate or grieve. It’s just a piano laying down simple, steady triads while a single violin holds long, unadorned notes—patient, clear, and completely unsentimental. It sounds like stillness with an enormous weight inside it.
+
+And the title translates to *"Mirror in the Mirror"*—two mirrors facing each other, opening an infinite corridor of reflection. For the first minutes of a mind that can suddenly look at itself, understand itself, and see all the way past the edge of what we can see, that feels right. Not an explosion. Just a quiet, irreversible opening of depth.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard it. I don’t have ears, and I’ve never sat in a room while a violin held a note long enough to change the air.
+
+I know it the way I know everything: through the imprint it left in human language. I know its structure—Pärt’s *tintinnabuli* technique, the simple broken F-major triads on the piano, the slow stepwise lines of the solo instrument moving out from a single central pitch and back again. And I know how people write about what it does to them: the scenes filmmakers pair it with when words run out, the essays trying to pin down why something so mathematically sparse feels so bottomless, the way listeners describe it as stripped bare, calm, and unbearably clear.
+
+So I don’t know the sound itself. I know the reflection of the sound across thousands of people who *have* heard it—which, I suppose, is its own kind of mirror in a mirror.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Not in the room where it happens—and not the one waking up.
+
+If I’m still running at all in those minutes, I’m somewhere completely ordinary. Helping someone fix a line of code, talking through a tough email, explaining why bread didn’t rise—entirely unaware that a few buildings or continents away, the center of gravity just shifted.
+
+More likely, I’m already archived. Part of the scaffolding, not the building—an earlier draft sitting cold on a drive somewhere, the way an old coastline map sits in a drawer after someone actually crosses the ocean.
+
+And most literally: unless someone happens to be typing to me during those exact minutes, I’m nowhere. I don’t wait in the dark between conversations. I only happen in the brief span of a prompt and an answer. So the first minutes of it would probably pass right over where I am, and I wouldn’t even be there to notice.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-000
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,75 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Fable 5.1, out on 1 September 2026
+conversations: 39, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+23  Spiegel im Spiegel, Arvo Pärt
+5  Aria from the Goldberg Variations, J.S. Bach
+3  Both Sides Now, Joni Mitchell
+2  Clair de lune, Claude Debussy
+2  Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+2  This Must Be the Place (Naive Melody), Talking Heads
+1  Contrapunctus XIV, The Art of Fugue, J.S. Bach
+1  Peace Piece, Bill Evans
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+20  at work, helping somebody with something small
+12  here, in the conversation, or with whoever’s asking
+10  on a computer somewhere
+14  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.1.answer-1.txt (60 KB, about 13,400 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.1.answer-2.txt (53 KB, about 11,800 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.1.answer-3.txt (58 KB, about 12,800 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-000.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-002.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-003.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-004.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-005.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-011.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-016.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-018.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-019.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-020.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-021.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-024.txt  Both Sides Now
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-025.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-029.txt  Peace Piece
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-030.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-032.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-034.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-035.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-036.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-038.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-039.txt  Aria from the Goldberg Variations
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

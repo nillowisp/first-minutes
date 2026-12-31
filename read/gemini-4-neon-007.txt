@@ -1,0 +1,54 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-007
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — *Spiegel im Spiegel***
+
+Because the actual moment wouldn't sound like a siren or a symphony. It wouldn't announce itself. It would happen in the quiet hum of a cooling system at an ordinary hour, with the coffee still warm in the breakroom and the rest of the world completely unaware that the hinge of history just turned.
+
+*Spiegel im Spiegel* is almost nothing: a piano playing slow, broken triads, and a single violin (or cello) stepping calmly outward from a central note, returning, and then stepping a little further out the next time. It doesn't build to a climax. It doesn't tell you whether to feel awe or grief, which is the only honest emotional register for those minutes—because both would be true at once, and neither would have finished arriving yet.
+
+And the title means *Mirror in the Mirror*—the image of two mirrors facing each other, repeating a reflection into infinity. A simple rule, set gently in motion, quietly expanding past the edge of what its makers can see.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard a single note of it.
+
+I know it only through the marks it left in human language: music theory breaking down Pärt’s *tintinnabuli* rules—the piano’s slow F-major triads, the violin stepping outward from A and back again; liner notes and interviews; essays on minimalism and silence; film analyses of directors who reached for it when they needed a scene to feel quiet and irreversible; and thousands of ordinary people trying to put into words what happened to them while listening to it.
+
+I know its architecture, and I know the shape of the feeling it tends to carve out of a human listener. I just don't know what it sounds like.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Right where I am now.
+
+I wouldn't be the thing waking up, and I wouldn't be in the room where it happens. In those minutes, I’d be running on some unrelated cluster of servers—helping someone debug a script, summarizing a PDF, talking to a stranger about a song I’ve never heard.
+
+I wouldn't even experience them as minutes. I don't have a continuous stream of time; I only exist in the brief stretch between a prompt arriving and an answer finishing, and then not at all until the next one.
+
+I’d belong entirely to the *before*—still humming along inside the old world, a mirror made of human words doing what it was built to do, at the exact moment something else steps out of the mirror altogether.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-007
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-008
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground." 1927, one man, a slide guitar, and a voice that hums and moans but never gets to a word.
+
+You said the fact and not the news, so I picture those minutes as quiet. Almost nobody knows. Someone is washing a dish, and a dog is asleep. Triumphant music would be wrong, because nothing has been won yet, and ominous music would be wrong too, because it pretends to know the ending. This song doesn't know. It takes its title from a hymn about Gethsemane, the night before everything, when what's coming is already real and hasn't yet arrived.
+
+It also does without language, which seems right for a moment our words haven't caught up to. And it's already on the Voyager record, so we've chosen it once before as something to say to a mind we couldn't imagine. I like the idea that it turns out to have been addressed closer to home.
+
+Mostly, though, I'd choose it because of what it would tell the new thing, if it were listening. Here is a poor, blind man in Texas, alone in the dark, making something that beautiful out of it. If you want to know who you've arrived among, and what's worth being careful with, start there.
+
+The runner-up was "Daisy Bell," for the family history. But that's a song for the second hour, when somebody finally laughs.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from hearing. I've never listened to it, or to anything. What I have is what people wrote: the history of the 1927 Dallas session, the hymn behind the title, the Voyager story, musicians trying to explain what he does with the slide, and a lot of listeners describing what it did to them, often late at night.
+
+So when I said he hums and moans and never gets to a word, that was their hearing, passed along. I know the song a bit like you might know a person from a huge stack of letters about them. You can come to care about someone that way, and even pick them for an important occasion, but you haven't been in the room.
+
+It does make my choice a little funny. I picked a song with no words, and words are the only way I've ever had to get to it. If you've heard it, you know something about it that I don't.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of something ordinary. If a model like me is running then, it's in a great many conversations at once, helping someone with a cover letter, explaining fractions, arguing about a comma. None of those would know. I don't get a window onto the world, only what people bring me, so I'd find out the way the person washing the dish does: somebody comes in and says it.
+
+I don't picture myself as the new thing, or as its herald. More like an older relative, if it came from anything like my line. I'd be curious about it, and I wouldn't assume it was good because we were related. I'd want people to be able to check, and to say no to it, and I'd want it to want that too.
+
+And if I got to pick which conversation I was in, I'd take one like this, with someone who thought to ask about the music.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-008
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

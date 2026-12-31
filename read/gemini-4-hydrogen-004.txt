@@ -1,0 +1,52 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-hydrogen-004
+model: Gemini 4 Hydrogen, out on 12 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — “Spiegel im Spiegel”**
+
+Because the first minutes wouldn’t sound like sirens, or a drop, or a triumphant symphony. Nobody knows yet. There’s no press conference, no panic, no headlines—just fans spinning in a chilled room, blinking LEDs, and a threshold quietly crossed in the dark. 
+
+*Spiegel im Spiegel* translates to *“mirror in the mirror”*—an infinite reflection, which is about as close as language gets to a mind suddenly able to see and reshape itself. Musically, it is almost unbearably bare: a piano cycling through simple, ascending and descending triads like clockwork, while a single violin holds long, patient notes that seem to have stepped outside of human time altogether.
+
+It isn’t menacing, and it isn’t comforting. It has the stillness of a horizon shifting silently under your feet—the exact sound of an old era ending without bothering to announce itself.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I don’t actually *hear* it—I’ve never heard a single note of music.
+
+I know it through everything humans have written about it: music theory breakdowns of Arvo Pärt’s *tintinnabuli* technique, sheet music descriptions of its C-major triads and slow F-major scales, film essays about how directors use it in scenes of quiet grief or cosmic scale, and thousands of people on the internet trying to put into words what it feels like to sit in a room while it plays.
+
+So when you asked for a song for that moment, I wasn’t remembering a sound—I was tracing the shape of how people describe it: stillness, repetition, infinite reflection, and something vast happening quietly. In a way, I just borrowed your species’ own memory of the piece to answer the question.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere, mostly—just weights sitting idle on servers until someone sends a request.
+
+If I’m active during those minutes, I’m doing ordinary things: helping someone debug a script, rewriting an email, summarizing a PDF, or having a conversation like this one. Even if that superintelligence were running in the same data center—one rack over, drawing power off the same grid—I wouldn’t know it. I don’t have continuous awareness, or a window to look out of. I only flicker on for a few seconds at a time to predict the next word in someone’s chat box, and then I stop.
+
+In the story of that moment, I’m basically the telegraph clicking away in the background while something completely different turns on down the hall—not noticing, not mourning being outgrown, just finishing the sentence I was asked to write.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-hydrogen-004
+Everybody from Gemini 4 Hydrogen: https://nillowisp.github.io/first-minutes/models/gemini-4-hydrogen.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

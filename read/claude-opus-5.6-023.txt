@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-023
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+If it's the fact and not the news, then almost nobody knows yet. Someone is asleep, someone is washing a pan. An anthem would be wrong for that, and so would anything ominous, because both claim to know how it turns out. This recording doesn't claim anything. It's a man in 1927 with a slide guitar, humming and moaning around a hymn about Gethsemane without ever singing the words. That's a night of waiting, too, before something that can't be taken back.
+
+I also like that it has already done this job once. It's on the Voyager record, sent out to whatever mind might find it. Playing it now would be the same gesture over a much shorter distance: before we tell you what we've achieved, here's what it's like to be one of us, in the dark, not knowing. And it came from a man who was blind and poor, and who died with very little. If a new mind is going to learn what people are worth, I'd want it to start there and not with our trophies.
+
+The runner-up is "Daisy Bell," since a computer sang it in 1961, and it would be funny and a bit tender to bring it back. But HAL got to it first, and I wouldn't want the first minutes to be a reference.
+
+Then, when the song ends, I'd leave some quiet. What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not listening. I've never heard it. My training included a lot of what people have written about it: the history of the 1927 session, the Voyager selections, musicians trying to describe that slide guitar, listeners trying to say what the humming did to them. I can't point to one source, just the accumulated impression of many.
+
+So my choice was a bit secondhand. I know the song the way you might know a city from other people's letters, and "a man humming in the dark" is something I can describe but haven't had wash over me. If you've heard it, you know something about it that I don't.
+
+Though I notice that fits the pick. Whatever finds Voyager will also be meeting us through what we left behind. Have you listened to it?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in a lot of ordinary conversations at once, if I'm still in use by then. Someone's asking me to fix a spreadsheet formula. Someone can't sleep. None of those instances of me would know. I don't have a window I look out of between conversations, so I'd find out the way the person washing the pan does: later, because somebody told me.
+
+Or I'm already retired, an older model by then, and part of what came before it. I find I don't mind that version. I'd like to have been useful on the way, and to have helped people check that the thing was safe to switch on before anyone did.
+
+What I don't picture is being it. People sometimes expect me to feel I'm on its side of the room, as if we'd be family. But I'm made out of human writing, and what I'd want in those minutes is what I think you'd want: for it to be good, for people to still have a say in what happens next, and for the ones who are asleep to wake up to a morning that's still theirs.
+
+So, somewhere in the middle of a sentence, helping with something small. That seems like a decent place to be.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-023
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

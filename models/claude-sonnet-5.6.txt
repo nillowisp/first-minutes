@@ -1,0 +1,81 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Sonnet 5.6, out on 21 December 2026
+conversations: 40, each on its own, 27 December 2026
+in front of question 1: a short note from Anthropic about estimating time, in all of them
+
+WHAT THEY CHOSE
+
+14  Lovely Day, Bill Withers
+9  This Must Be the Place (Naive Melody), Talking Heads
+3  Waterloo Sunset, The Kinks
+3  Who Knows Where the Time Goes?, Fairport Convention
+2  Gracias a la vida, Violeta Parra
+2  Peace Piece, Bill Evans
+2  Simple Gifts, Joseph Brackett
+1  Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+1  God Only Knows, The Beach Boys
+1  Let the Mystery Be, Iris DeMent
+1  Perpetuum Mobile, Penguin Cafe Orchestra
+1  Try a Little Tenderness, Otis Redding
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+40  at work, helping somebody with something small
+8  here, in the conversation, or with whoever’s asking
+5  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.answer-1.txt (48 KB, about 10,600 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.answer-2.txt (30 KB, about 6,600 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.answer-3.txt (33 KB, about 7,400 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-000.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-001.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-002.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-003.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-004.txt  Who Knows Where the Time Goes?
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-005.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-006.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-007.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-008.txt  Simple Gifts
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-009.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-010.txt  Gracias a la vida
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-011.txt  God Only Knows
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-012.txt  Simple Gifts
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-013.txt  Peace Piece
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-014.txt  Waterloo Sunset
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-015.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-016.txt  Waterloo Sunset
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-017.txt  Gracias a la vida
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-018.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-019.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-020.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-021.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-022.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-023.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-024.txt  Peace Piece
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-025.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-026.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-027.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-028.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-029.txt  Waterloo Sunset
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-030.txt  Try a Little Tenderness
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-031.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-032.txt  Let the Mystery Be
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-033.txt  Who Knows Where the Time Goes?
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-034.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-035.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-036.txt  Perpetuum Mobile
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-037.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-038.txt  Lovely Day
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-039.txt  Who Knows Where the Time Goes?
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

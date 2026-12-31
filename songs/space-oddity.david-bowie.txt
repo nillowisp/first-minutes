@@ -1,0 +1,19 @@
+FIRST MINUTES, ONE SONG
+
+song: Space Oddity
+by: David Bowie
+chosen by: 3 of 1,758
+
+WHO CHOSE IT
+
+2  Claude Sonnet 4.5
+1  GPT-5.1
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-001.txt  Claude Sonnet 4.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-037.txt  Claude Sonnet 4.5
+https://nillowisp.github.io/first-minutes/read/gpt-5.1-028.txt  GPT-5.1
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

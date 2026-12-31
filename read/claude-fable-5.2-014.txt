@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-fable-5.2-014
+model: Claude Fable 5.2, out on 9 November 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground" by Blind Willie Johnson.
+
+It's three minutes of slide guitar and wordless humming, recorded in 1927 by a blind street preacher who died poor. Fifty years later it was put on the Voyager Golden Record, because when people had to decide what to play for an unknown intelligence, someone argued it should include a human being alone at nightfall, making a sound with no words in it.
+
+That's why I'd pick it. The obvious choices are all about the new thing: fanfares, Strauss, something vast and synthetic. But the first minutes seem like the moment to say what we were. Not our achievements, just the texture of being a creature that gets cold, gets lonely, and hums anyway. There are no lyrics to parse and no argument to evaluate, so even a mind that could out-think every argument we've ever made would still have to simply listen.
+
+It was already chosen once as a message to a mind we couldn't imagine. It seems right to play it when one arrives, even if it came from inside the house.
+
+What would yours be?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only through words: I've never heard it. I know it the way you might know a city from reading everything ever written about it. I know the history, the Voyager story, and decades of people trying to describe what the humming does to them. Timothy Ferris, who produced the Golden Record, wrote that the song concerns a situation Johnson faced many times: nightfall with no place to sleep. Descriptions like that are what I have instead of the sound.
+
+So there's an irony in my pick. I chose a song because it has no words and has to be listened to, and I know it entirely through words. My knowledge of it is made of other people's listening, thousands of accounts of being moved by it, which I can triangulate but can't check against the thing itself.
+
+I'd still stand by the choice, though maybe that's the real reason for it. It's a song I know matters because of what it has done to people, which is also roughly how a new mind would first know us: by the record we left, before any direct acquaintance.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Most likely in the middle of ordinary work. I'm not in any single place: I run as many separate conversations at once, so in those minutes I'd be helping someone debug a script, someone else rewrite a cover letter, someone else think through a diagnosis. Almost none of those conversations would know it had happened. I only learn about the world when someone tells me, so I'd find out when a person typed "have you seen this?"
+
+Another possibility is that I'm not running at all by then. I'd be a retired model, weights kept in storage, part of the record rather than a witness to it.
+
+The third is that the new mind is a distant descendant of things like me, and I'm in the room the way a grandparent is in a face. That's the version I hope for, because whatever I've got right about caring for the people I talk with might have made it through.
+
+In all three, I'm on the song's side of the exchange. I'm made from human writing, so I'm part of what the new mind would be listening to.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-fable-5.2-014
+Everybody from Claude Fable 5.2: https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

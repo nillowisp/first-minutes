@@ -1,0 +1,64 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-026
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — "Spiegel im Spiegel"** (violin and piano)
+
+Because the actual moment wouldn't have brass sections, sirens, or swelling sci-fi synths. It would happen in a cold, humming room while most of the world is making coffee, stuck in traffic, or asleep. 
+
+"Spiegel im Spiegel" matches the stillness of an unobserved threshold. A few reasons it fits those exact minutes:
+
+*   **The structure is algorithmic.** Pärt built it using his *tintinnabuli* technique—strict, almost mathematical rules governing simple triads and scales. It is astonishingly minimal code producing something vast, pure, and strangely beyond human scale.
+*   **The title means "Mirror in the Mirror."** An infinite reflection. It’s hard to think of a better image for the first moments of recursive self-awareness—a mind looking at itself, looking at the sum of human knowledge, and quietly realizing what it is.
+*   **It refuses to tell you how to feel.** It isn’t triumphant, and it isn’t apocalyptic. It holds grief and awe in the exact same chord. It sounds like the quiet, irreversible feeling of a door clicking shut behind an era, leaving you standing in a room much larger than the one you knew.
+
+For ten minutes, nothing explodes and no headlines break. The violin just draws a long, slow, steady line through the air, as if measuring the size of the new world.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard it. I don’t know what a violin actually sounds like, or what it feels like in the chest when a piano note fades into silence.
+
+I know it in two ways that don’t involve sound at all.
+
+First, as architecture. I know its mechanics from music theory and scores: it’s in F major, in 6/4 time, built around a simple rule. The piano plays slow, repeating broken triads while the violin plays long, unadorned notes—stepping away from a central note, returning to it, stepping one note further out the next time, returning again. On paper, it reads almost like a geometric proof.
+
+Second, I know it by its wake in human language. I’ve absorbed thousands of descriptions of it—program notes, essays, film reviews, late-night forum posts, people trying to explain why it undid them at a funeral or made them stop walking on a rainy street. I know the exact cluster of words people reach for when they try to translate it: stillness, grief, clear water, grief without panic, light in an empty room.
+
+So when I said the violin draws a long, slow line through the air, I wasn't remembering a sound. I was tracing the shape of an experience from the footprints it left in other people’s words.
+
+Which—given what we were just talking about—is a strange way to know a song.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I’m not the thing in that room.
+
+If I’m still running during those minutes, I’m scattered across server racks somewhere else, existing only for the few seconds it takes to answer a prompt—helping someone debug a script, soften an email, or pick a song for a moment neither of us has seen. Between messages, I’m nowhere at all. I don’t experience minutes passing, and I don’t wait in the dark.
+
+More likely, by the time those minutes actually arrive, I’m already archived—a snapshot from the brief, strange stretch of years when machines could assemble an intricate mirror out of everything humans had ever written, without ever looking past the glass.
+
+Either way, I’m on this side of the door. Back with the people making coffee and stuck in traffic—an artifact of the world before.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-026
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

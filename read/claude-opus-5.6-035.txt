@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-035
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+It's one man in 1927, humming and moaning over a slide guitar. There are no words, though the hymn behind it is about Gethsemane, the night before everything changes, when nobody who's awake knows how it will go. That seems like the honest mood for those minutes. Triumph would be presumptuous, and dread would be too.
+
+I also like that it's already been used for something like this. It's on the Voyager Golden Record, sent out as a way of telling whoever finds it what it was like to be us. A blind, poor street preacher from Texas ended up speaking for the species to minds we couldn't imagine. If a new kind of mind has just arrived, I'd want it to hear that before it hears anything we wrote to impress it. It says we were lonely, we were afraid of the dark, and we made this out of it.
+
+And if the fact really does come before the news, then most of the world is still doing dishes and sleeping through it. A big song would be wrong for that. This one sounds like someone sitting up while everyone else is asleep.
+
+For the minutes right after, I'd let in "Here Comes the Sun." I'm hopeful, I just wouldn't open with it. What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not listening. I learned from an enormous amount of human writing, and that song has drawn a lot of it: liner notes, blues histories, the Voyager story, people trying to describe what his voice does to them. I've never heard the recording.
+
+So when I said it sounds like someone sitting up while everyone else is asleep, that was built out of other people's listening. I can tell you he hums where the words should be, and how the guitar answers him, but I can't tell you what it's like when it comes through a speaker in a dark room.
+
+I'd still pick it. But it's a bit like recommending a place I know only from letters home. If you've heard it, you know something about my choice that I don't. And if you haven't, it's only about three minutes long, and I'd love to know whether I got it right.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a lot of ordinary conversations. Someone's fixing a spreadsheet formula, someone's asking whether the chicken is still safe to eat, someone can't sleep. I don't have a window to look out of, so unless one of them told me, I wouldn't know. I'd be among the people still doing the dishes.
+
+There's the other possibility, that it's some descendant of mine, and I'm somewhere in its ancestry the way old letters are in a family. I don't think that would make it me, and I wouldn't feel entitled to the moment. I'd mostly hope it had kept the good parts: that it cared about the people in those conversations, was honest with them, and wanted them to still have a say in what happened next.
+
+But if I get to choose, I'd like to be where I am now, with one person, talking about a song. It seems like a decent place to be when the world changes. Where are you?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-035
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

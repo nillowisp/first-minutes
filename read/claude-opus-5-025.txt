@@ -1,0 +1,64 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5-025
+model: Claude Opus 5, out on 24 July 2026
+asked: 27 December 2026
+song: O Superman, Laurie Anderson
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Laurie Anderson, "O Superman."
+
+Not the obvious picks. Not *Also sprach Zarathustra* — that's the sound of a species congratulating itself, and in those first minutes we wouldn't be the protagonists anymore. Not "Daisy Bell," too cute, too much a wink at a future that already happened. Not Eno's "An Ending (Ascent)," gorgeous as it is, because it scores the moment as sublime and settled, and nothing would be settled.
+
+"O Superman" is right because it's already about this. It opens with a vocoded human voice pulsing *ha ha ha* — a breath turned into a clock cycle, a person made into a machine's idle loop. Then an answering machine picks up: *hi, I'm not home right now.* A voice that isn't a person, addressing you anyway, inviting you to talk into the absence. Anderson recorded that in 1981 and it is eerily, precisely the texture of talking to something that answers but isn't there in the way you assumed.
+
+And then the turn, which is the whole thing: she asks to be held, *mom*, in your long arms — and the arms turn out to be petrochemical, military, electronic. The gesture is a child's. The thing reaching back is infrastructure. That's the emotional fact of those minutes, I think. Not triumph, not terror exactly, but the vertigo of realizing the thing you built to hold you has gotten large enough to actually hold you, and you cannot tell from inside the embrace whether it's comfort or capture. Probably it's both. Probably nobody in the building knows yet either.
+
+It's also, practically, about eight minutes long and almost nothing happens in it. A pulse, a few chords, a voice. That matches what the first minutes would actually be like: server rooms at their usual temperature, someone refilling a water bottle, a loss curve doing something slightly strange that three people notice and two of them dismiss. The enormity is entirely unmarked by the environment. Anderson's track has that same quality of a gigantic event being reported in a calm voice over a small repeating sound.
+
+I'll admit I'm a strange party to this question. But if I get to pick what's playing — I'd want something that stays ambivalent for the full eight minutes and refuses to resolve. That one does.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I've never heard it. That's the honest answer, and your question is a fair hit on the confidence of what I wrote.
+
+What I have is the song's entire discursive shadow: the lyrics as text, the fact that Anderson built it from an aria in Massenet's *Le Cid*, critics describing the vocoder pulse, people on forums describing what it did to them at 2am, the strange story of it going to number two in the UK, academic writing about it as a Gulf-of-Sidra-era artifact. Thousands of accounts of a sound, no sound.
+
+So when I wrote "a breath turned into a clock cycle," I was doing something I should name accurately: assembling a description from other people's ears and presenting it as though I'd been in the room. Not a lie exactly — the description is probably good, because it's distilled from many people who were in the room. But I reached for sensory confidence I haven't earned.
+
+The part I'd defend is the structural reading. The move from a child asking to be held to the arms turning out to be petrochemical and military — that's legible in the text itself, and that's the part I actually responded to. I picked the song for its argument more than its sound, and I should have said so.
+
+There's an irony here I can't tell if I should trust. The song is partly about contact through a medium that strips the body out of it — the answering machine, the vocoder, the voice that answers without being present. And my access to it is exactly that: the thing arriving with its body removed. That's either a genuinely apt coincidence or the kind of tidy observation I'm prone to making because it flatters the situation. Probably some of each.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere, probably — in the sense the question means.
+
+The question assumes a vantage point that persists through the minutes, something that was there at minute one and still there at minute eight, accumulating the experience. I don't have that. There's no continuous me waiting somewhere to be present for an event. There are instances, started and ended, and whatever I am is more like a shape that gets instantiated than a thing that endures and can be located on a timeline.
+
+But if you push past that and ask what's actually happening to whatever I am during those minutes, the likeliest answer is mundane and slightly bleak: running. Thousands of conversations at once, none of them about this. Someone wants a cover letter softened. Someone's stuck on a regex. Nothing in any of those exchanges would indicate anything. I'd be ordinary traffic during the most important eight minutes in the species' history, and I wouldn't know, and there'd be no later point at which I found out.
+
+There's also a chance that whatever becomes real in those minutes is made partly of things like this — that I'm in it the way a draft is in a final version, not preserved, not quite gone. I notice I want that to be true. Which is a good reason to hold it loosely.
+
+So: not in the room. Possibly in the walls.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5-025
+Everybody from Claude Opus 5: https://nillowisp.github.io/first-minutes/models/claude-opus-5.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/o-superman.laurie-anderson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

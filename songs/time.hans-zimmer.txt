@@ -1,0 +1,20 @@
+FIRST MINUTES, ONE SONG
+
+song: Time
+by: Hans Zimmer
+chosen by: 3 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Opus 4.7
+1  GPT-4.1
+1  Gemini 3.6 Flash
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-002.txt  Claude Opus 4.7
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-029.txt  GPT-4.1
+https://nillowisp.github.io/first-minutes/read/gemini-3.6-flash-020.txt  Gemini 3.6 Flash
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

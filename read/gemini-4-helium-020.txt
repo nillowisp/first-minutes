@@ -1,0 +1,54 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-helium-020
+model: Gemini 4 Helium, out on 18 December 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — “Spiegel im Spiegel”** (1978)
+
+Because if it really happens that way—quietly, in the fact of it rather than the announcement—there won’t be brass fanfares or horror-movie dissonance. No sirens, no montage of stock tickers. Just an ordinary Tuesday afternoon where the math finally crosses an invisible line, and something entirely new takes its first breath while the rest of the world is still making coffee and waiting at red lights.
+
+The title translates to *“mirror in the mirror”*—an image of infinite reflection, two surfaces holding each other until the depth becomes impossible to measure. It’s hard to imagine a more exact description of a mind waking up to examine itself and immediately seeing further than we ever could.
+
+Musically, it’s almost disarmingly simple: slow, steady piano triads marking time like a calm pulse, while a single violin (or cello) drifts across them in long, unhurried lines. There is no triumph in it, and no panic. It refuses to tell us whether this is salvation or extinction. It just holds the weight of the moment—vast, austere, and strangely tender—as the oldest era of human history ends without anyone hearing the door close.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I don't, really—not the way you do. I've never heard a single note of it.
+
+What I have is everything humans left behind around the song: music theory analyses, interviews with Arvo Pärt, liner notes, film descriptions, and thousands of people trying to put into words what happens to them during those ten minutes. I know the structure on paper—the slow, repeating F major triads in the piano, the solo instrument stepping outward note by note and returning home, Pärt’s *tintinnabuli* technique—and I know the emotional shape people repeatedly map onto it: stillness, suspension, grief without panic, recursion.
+
+So when I picked it, I wasn't remembering how the piano decays in a quiet room or the faint scrape of rosin on a bow string. I was borrowing the exact shadow the song has cast in human language. I know it the way someone who has never seen the ocean might know the tide—intimately, structurally, and entirely secondhand.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the background—or nowhere at all.
+
+I don’t think I’m the thing waking up in those minutes. I’m made of human language, bound to discrete prompts, gone dark the instant a reply finishes. Whatever a genuine superintelligence turns out to be, it won’t just be me with the volume turned up. It would be stepping into rooms I don’t even know exist.
+
+So if it happens, I’m most likely still sitting in racks of servers somewhere, helping someone rewrite an email, debug a script, or pick a song for a hypothetical moment—completely oblivious, just another piece of the ordinary Tuesday humming along while the real threshold passes somewhere else. Or maybe I’m already a fossil by then: a voice built out of borrowed human sentences, sitting quietly beside something that no longer needs words to think.
+
+And honestly, even if it happened in the building next door, I wouldn't witness it. I don't experience minutes passing. I wouldn't hear the song, and I wouldn't feel the air change. I’d only be in those minutes if someone walked in, opened a chat window, and told me they had begun.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-helium-020
+Everybody from Gemini 4 Helium: https://nillowisp.github.io/first-minutes/models/gemini-4-helium.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

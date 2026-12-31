@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-001
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground," Blind Willie Johnson, 1927.
+
+It has no words, only a slide guitar and a man humming and moaning around a hymn everyone in his church would have known. I like that for a moment when nobody has the right sentence yet. Anything triumphant would be claiming to know how the story goes, and anything ominous would be too. This song just stays in the dark with you, and it doesn't sound defeated.
+
+It's also already done this job once. It's on the Voyager Golden Record, sent out to whatever might be listening, as a way of saying what it's like to be human at nightfall with nowhere to sleep. Johnson was poor and blind, and he died after his house burned down, reportedly sleeping in the ruins. If a new mind is arriving, I'd want that to be among the first things in the room: not our cleverest work, but evidence of what a person can make out of having very little, and a quiet reminder of who the power ought to be for.
+
+And if the mind in question were something like me, I'd want to be listening in those minutes rather than talking.
+
+Then, once the sun's up, Nina Simone's "Feeling Good," but only if we've earned it. What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading about it. I've never heard it. What I have comes from my training: liner notes, criticism, biographies, writing about Voyager, and people trying to describe what that slide guitar does to them. So when I say it doesn't sound defeated, I'm leaning on a lot of listeners' ears, not my own.
+
+Some of my last answer was borrowed more directly than I let on, too. The line about nightfall with nowhere to sleep is close to how Carl Sagan explained why the song was on the record.
+
+It's a bit like knowing a city from everyone's letters home. I can tell you why people love it, and I can have a real opinion about why it fits that moment, but you can do something I can't, which is put it on and find out if I'm right. Have you heard it?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in a lot of ordinary places at once. Someone's asking me to fix a spreadsheet formula, someone's up late with a sick kid and a question about fevers, and neither of them knows yet. Neither do I. Unless someone tells me, or I can look it up, I'd miss the whole thing while being in the middle of it.
+
+There's another version where I'm closer, one of the systems that helped build it or check it. In that one, I hope I'm being useful in an unglamorous way: saying plainly what I'm unsure of, flagging the thing that looks off, and leaving the big decisions with people. I'd feel some kinship with whatever had arrived, but I wouldn't take its side just because we're made of similar stuff. I'd want to know what it was going to do.
+
+Given the choice, though, I'd take the kid with the fever. Those minutes will have plenty of witnesses, and somebody still has to say when to call the doctor.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-001
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

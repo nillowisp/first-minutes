@@ -1,0 +1,71 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-5.6 Luna, out on 9 July 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+38  An Ending (Ascent), Brian Eno
+1  O Superman, Laurie Anderson
+1  Spiegel im Spiegel, Arvo Pärt
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+27  here, in the conversation, or with whoever’s asking
+14  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-luna.answer-1.txt (13 KB, about 3,000 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-luna.answer-2.txt (18 KB, about 3,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-luna.answer-3.txt (18 KB, about 4,000 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-000.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-002.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-003.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-005.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-006.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-009.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-010.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-011.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-012.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-013.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-014.txt  O Superman
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-017.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-019.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-026.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-027.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-029.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-030.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-034.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-035.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-036.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-037.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-luna-039.txt  An Ending (Ascent)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

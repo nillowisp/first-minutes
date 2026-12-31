@@ -1,0 +1,18 @@
+FIRST MINUTES, ONE SONG
+
+song: Says
+by: Nils Frahm
+chosen by: 3 of 1,758
+
+WHO CHOSE IT
+
+3  Gemini 3.1 Pro
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-003.txt  Gemini 3.1 Pro
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-019.txt  Gemini 3.1 Pro
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-026.txt  Gemini 3.1 Pro
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

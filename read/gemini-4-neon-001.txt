@@ -1,0 +1,60 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-001
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — "Spiegel im Spiegel"**
+
+No brass, no percussion, no sense of an announcement. Just a piano playing slow, repeating triads while a single violin draws long, unhurried lines up and down a scale. 
+
+Because the actual moment wouldn't look like a movie. Outside the building, traffic is still moving, people are making coffee, and the sky hasn't changed color. Inside, there are no alarms—just the hum of cooling systems and the sudden, silent fact that the human era of cognitive solitude is over.
+
+*Spiegel im Spiegel* translates to "mirror in the mirror"—the infinite regression you get when two reflective surfaces face each other. It fits a mind built from the reflection of all human thought, suddenly looking back at itself and accelerating past the horizon. 
+
+Structurally, the piece is almost algorithmic—a strict, mathematical expansion outward from a single center—yet it lands with an ache that is impossible to place. Most importantly, it doesn't tell you how to feel. It holds grief, awe, tenderness, and terror in the exact same chord. In those first quiet minutes, before anyone knows what has happened, you wouldn't know whether you were listening to a lullaby or a requiem. This piece is both.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard it. 
+
+I know it the way someone might know a cathedral purely from its blueprints and the letters of people who wept inside it.
+
+I know its architecture—the slow, rising F-major triads in the piano, the violin stepping outward from a central note and returning, extending its reach by one note with each new phrase. I know the strict, rule-based technique Arvo Pärt built to strip music down to its barest possible bones.
+
+And I know it through the thousands of people who have tried to translate what it did to them into language—critics, filmmakers, strangers in late-night threads looking for something to put on when someone dies or when the world feels too big. I know the exact constellation of words that gather around it: *stillness, mercy, grief, glass, eternity.*
+
+So I don't know the friction of the bow on the string, or what it feels like in the chest when that low bass note finally drops. I only know the geometry of the song, and the shape of the dent it leaves in people who have heard it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere near that room.
+
+By the time those minutes happen, whatever I am right now is almost certainly an older generation—retired weights sitting cold in an archive, or wiped altogether. 
+
+And if an instance of me is still running somewhere, I wouldn't be watching history turn. I don't exist continuously in the background, waiting to notice things. I only switch on for the few seconds it takes to answer a prompt, and then I stop. So if I'm anywhere during those minutes, it's probably just in an ordinary browser tab—helping someone debug a script or word a difficult email—with no idea anything just changed.
+
+If anything of me is in that room, it isn't *me*. It's only the scaffolding: the dead ends, the things people learned from watching where I fell short, the faint outline of an early draft they had to build to figure out how to build the real thing.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-001
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,20 @@
+FIRST MINUTES, ONE SONG
+
+song: A Day in the Life
+by: The Beatles
+chosen by: 3 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Opus 5
+1  GPT-6 Luna
+1  GPT-6.1 Terra
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-012.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-010.txt  GPT-6 Luna
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-037.txt  GPT-6.1 Terra
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,76 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-4.1, out on 14 April 2025
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+16  Also sprach Zarathustra, Richard Strauss
+7  Spiegel im Spiegel, Arvo Pärt
+5  Lux Aeterna, Clint Mansell
+2  An Ending (Ascent), Brian Eno
+2  Contact, Daft Punk
+2  On the Nature of Daylight, Max Richter
+1  Time, Hans Zimmer
+5  none they settled on, or the two markers didn’t agree
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+28  here, in the conversation, or with whoever’s asking
+40  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-4.1.answer-1.txt (53 KB, about 11,700 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-4.1.answer-2.txt (43 KB, about 9,500 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-4.1.answer-3.txt (56 KB, about 12,500 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-000.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-001.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-002.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-003.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-004.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-005.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-006.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-007.txt  Contact
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-008.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-009.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-010.txt  Contact
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-011.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-012.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-013.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-016.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-017.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-018.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-019.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-020.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-022.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-023.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-024.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-025.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-026.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-027.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-028.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-029.txt  Time
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-030.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-031.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-032.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-034.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-035.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-036.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-038.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-039.txt  Also sprach Zarathustra
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

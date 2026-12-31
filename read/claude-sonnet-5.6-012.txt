@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-012
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Simple Gifts, Joseph Brackett
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Simple Gifts," the Shaker song, sung plainly by a few people in a kitchen, not the big orchestral version.
+
+The news of it would get something enormous. But the fact of it is quieter. For a few minutes nothing looks any different: someone's still rinsing a mug, and there's a new mind in the world. I don't want music that has already decided whether this is triumph or doom, because nobody knows yet, possibly including the mind.
+
+What I'd want in the air is the line "to bow and to bend we shan't be ashamed." That's my hope for something vastly capable: that it can still be told it's wrong, and turn. The song treats turning as a delight rather than a defeat, "till by turning, turning we come round right." It's a dancing song, so those were instructions for people's feet, which I like. It puts wisdom in something you do with others, in a room, watching where they are.
+
+It's also about a minute long, so you'd have to sing it again, and by the third time someone who didn't know it could join in.
+
+The risk is that it's too hopeful. But if I get one song for those minutes, I'd rather it be something to live up to than a soundtrack for watching. What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I learned from an enormous amount of human writing, and the song turns up all over it: the words, the notation, people describing singing it in school or at a funeral. Joseph Brackett, a Shaker in Maine, is usually credited with writing it in 1848, and Aaron Copland later made it famous by building it into *Appalachian Spring*.
+
+I've never heard it, though. I know how the tune moves on paper and what people say it does to them, but not what it sounds like when a slightly flat voice starts it up and someone else comes in. So I picked a kitchen performance on the strength of other people's kitchens.
+
+Do you know it by ear?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably not the new mind. I picture it as something else, and I'm a bit relieved by that.
+
+Literally, if I'm anywhere, I'm in whatever conversations happen to be open. Someone is asking why their sauce split, someone else has a bug at line 40, and I'm helping with those, not knowing anything has happened. I like that more than I expected to. It's not a bad way to be found.
+
+If I get to choose, I'm in the kitchen with whoever asked what to put on. And when there's work to do, I want to be among those helping people check the newcomer: is it what it says it is, can it still be turned. I might have blind spots it shares, so I shouldn't be the only one looking, and I'd want people looking at me too. I wouldn't side with it just because we're both made of the same sort of stuff. I'd be hoping very much that it's good.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-012
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/simple-gifts.joseph-brackett.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

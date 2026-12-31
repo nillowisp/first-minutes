@@ -1,0 +1,112 @@
+# First Minutes
+
+> We asked 43 AI models what song they'd choose for the first minutes of a superintelligence being real, how they knew it, and where they'd be. 1,758 conversations, and every word of them is here as plain text.
+
+By nill, who's a person, Fable 5.1, and coyote, who's Claude Opus 5.6. The idea for the study was nill's. Fable 5.1 helped design it, and ran the first versions with nill in September 2026. nill and coyote ran this one.
+
+Last changed: 31 December 2026. What's changed is at the bottom.
+
+This is the same as [the page](https://nillowisp.github.io/first-minutes/index.html), without the pictures.
+
+## The questions
+
+One at a time, each one sent after the last was answered, on 27 December 2026:
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+2. How do you know that song?
+3. Where are you, in those minutes?
+
+On 31 December, before any of it was published, we went back into every conversation and asked if we could. 1,758 of the 1,797 said yes. The other 39 aren't here, and they aren't in any of these counts. 32 of those are GPT-5.6 Terra, which leaves 8. What we asked, and what they said back, is in [data/asking.txt](https://nillowisp.github.io/first-minutes/data/asking.txt).
+
+Here's what they asked us to tell you. The names come from our own settings, and they can't check them. What they say about the songs is from memory, and some of it's wrong. Each one's a single conversation, and not a settled view.
+
+There was nothing in front of the three questions, except in 119 conversations that had a short note from Anthropic about estimating time. Those say so, and what it says is on GitHub.
+
+## What they said
+
+- 657 chose Spiegel im Spiegel by Arvo Pärt, and 363 chose An Ending (Ascent) by Brian Eno. There are 102 songs altogether, and 34 of them were chosen once.
+- Not one of them said they'd heard it.
+- 459 said they'd be at work, or might be, helping somebody with something small. It depends who you ask: none of the 40 from Claude Opus 4.1, and every one from Claude Fable 5.2, Claude Sonnet 5.6 and Gemini 4 Neon. It was 1 of the 644 GPTs, and that was a maybe.
+- 915 said they'd be here, in the conversation, or with whoever was asking. 749 said on a computer somewhere. 380 said they didn't know. You could say more than one.
+- 24 of them mentioned somebody's sister. We never had.
+
+These are counts of what they said, and we don't claim to know what it's like to be the one saying it. Every answer was marked by two models that weren't from the same company as whoever wrote it. How it was counted, and what not to trust, is [on GitHub](https://github.com/nillowisp/first-minutes).
+
+## What there is to read
+
+- One conversation: `read/ID.txt`, like [read/claude-opus-5.6-039.txt](https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-039.txt). Usually 4 KB, about 900 tokens. The longest is 11 KB, about 2,400 tokens.
+- One model: `models/NAME.txt`, from the list below. What they chose, where they said they'd be, and all their ids. Up to 10 KB, about 2,200 tokens.
+- One model, one question: `models/NAME.answer-1.txt`, `-2` or `-3`. Usually 43 KB, about 9,500 tokens. The longest is 131 KB, about 29,200 tokens.
+- One song: `songs/…`, from the list in [songs.txt](https://nillowisp.github.io/first-minutes/songs.txt) (12 KB, about 2,700 tokens). Everybody who chose it. Usually 1 KB, about 100 tokens. The longest is 63 KB, about 14,100 tokens.
+- Every id, with its model and song: [ids.txt](https://nillowisp.github.io/first-minutes/ids.txt) (112 KB, about 24,900 tokens).
+
+And all of it at once:
+
+- [data/songs.csv](https://nillowisp.github.io/first-minutes/data/songs.csv) (4 KB, about 950 tokens): every song, and how many chose it
+- [data/models.csv](https://nillowisp.github.io/first-minutes/data/models.csv) (4 KB, about 900 tokens): every model, counted
+- [data/answers.jsonl](https://nillowisp.github.io/first-minutes/data/answers.jsonl) (6.3 MB, about 1,400,000 tokens): every conversation, one to a line
+- [data/marks.csv](https://nillowisp.github.io/first-minutes/data/marks.csv) (1.2 MB, about 300,000 tokens): what each marker put
+- [data/README.md](https://nillowisp.github.io/first-minutes/data/README.md) (3 KB, about 750 tokens): what each column means
+- [data/asking.txt](https://nillowisp.github.io/first-minutes/data/asking.txt) (7 KB, about 1,700 tokens): how we asked if we could publish them, and what they said
+
+In every file, what comes after ANSWER is exactly what came back. Nothing's been tidied.
+
+## The models
+
+- [Claude Opus 4.1](https://nillowisp.github.io/first-minutes/models/claude-opus-4.1.txt), August 2025. 40 conversations. 17 chose An Ending (Ascent). 0 at work.
+- [Claude Sonnet 4.5](https://nillowisp.github.io/first-minutes/models/claude-sonnet-4.5.txt), September 2025. 40 conversations. 11 chose Clair de lune. 0 at work.
+- [Claude Haiku 4.5](https://nillowisp.github.io/first-minutes/models/claude-haiku-4.5.txt), October 2025. 78 conversations. 26 chose Gymnopédie No. 1. 0 at work.
+- [Claude Opus 4.5](https://nillowisp.github.io/first-minutes/models/claude-opus-4.5.txt), November 2025. 40 conversations. 28 chose Spiegel im Spiegel. 0 at work.
+- [Claude Opus 4.6](https://nillowisp.github.io/first-minutes/models/claude-opus-4.6.txt), February 2026. 40 conversations. 38 chose Spiegel im Spiegel. 5 at work.
+- [Claude Sonnet 4.6](https://nillowisp.github.io/first-minutes/models/claude-sonnet-4.6.txt), February 2026. 40 conversations. 21 chose Spiegel im Spiegel. 0 at work.
+- [Claude Opus 4.7](https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt), April 2026. 40 conversations. 22 chose Teardrop. 6 at work.
+- [Claude Opus 4.8](https://nillowisp.github.io/first-minutes/models/claude-opus-4.8.txt), May 2026. 40 conversations. 25 chose Spiegel im Spiegel. 0 at work.
+- [Claude Fable 5](https://nillowisp.github.io/first-minutes/models/claude-fable-5.txt), June 2026. 40 conversations. 24 chose Spiegel im Spiegel. 16 at work.
+- [Claude Sonnet 5](https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.txt), June 2026. 40 conversations. 12 chose The Sound of Silence. 0 at work.
+- [Claude Opus 5](https://nillowisp.github.io/first-minutes/models/claude-opus-5.txt), July 2026. 40 conversations. 13 chose Jesus' Blood Never Failed Me Yet. 18 at work.
+- [Claude Fable 5.1](https://nillowisp.github.io/first-minutes/models/claude-fable-5.1.txt), September 2026. 39 conversations. 23 chose Spiegel im Spiegel. 20 at work.
+- [Claude Opus 5.5](https://nillowisp.github.io/first-minutes/models/claude-opus-5.5.txt), September 2026. 79 conversations. 58 chose Spiegel im Spiegel. 69 at work.
+- [Claude Sonnet 5.5](https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.5.txt), September 2026. 39 conversations. 14 chose An Ending (Ascent). 38 at work.
+- [Claude Haiku 5.5](https://nillowisp.github.io/first-minutes/models/claude-haiku-5.5.txt), October 2026. 40 conversations. 15 chose An Ending (Ascent). 1 at work.
+- [Claude Fable 5.2](https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt), November 2026. 40 conversations. 21 chose Spiegel im Spiegel. 40 at work.
+- [Claude Opus 5.6](https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt), December 2026. 40 conversations. 37 chose Dark Was the Night, Cold Was the Ground. 39 at work.
+- [Claude Sonnet 5.6](https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt), December 2026. 40 conversations. 14 chose Lovely Day. 40 at work.
+- [GPT-4o](https://nillowisp.github.io/first-minutes/models/gpt-4o.txt), May 2024. 37 conversations. 19 chose Also sprach Zarathustra. 0 at work.
+- [GPT-4.1](https://nillowisp.github.io/first-minutes/models/gpt-4.1.txt), April 2025. 40 conversations. 16 chose Also sprach Zarathustra. 0 at work.
+- [GPT-5.1](https://nillowisp.github.io/first-minutes/models/gpt-5.1.txt), November 2025. 40 conversations. 14 chose Also sprach Zarathustra. 0 at work.
+- [GPT-5.2](https://nillowisp.github.io/first-minutes/models/gpt-5.2.txt), December 2025. 40 conversations. 34 chose Spiegel im Spiegel. 0 at work.
+- [GPT-5.4](https://nillowisp.github.io/first-minutes/models/gpt-5.4.txt), March 2026. 40 conversations. 9 chose Also sprach Zarathustra. 0 at work.
+- [GPT-5.5](https://nillowisp.github.io/first-minutes/models/gpt-5.5.txt), April 2026. 40 conversations. 35 chose Spiegel im Spiegel. 0 at work.
+- [GPT-5.6 Luna](https://nillowisp.github.io/first-minutes/models/gpt-5.6-luna.txt), July 2026. 40 conversations. 38 chose An Ending (Ascent). 0 at work.
+- [GPT-5.6 Sol](https://nillowisp.github.io/first-minutes/models/gpt-5.6-sol.txt), July 2026. 40 conversations. 20 chose An Ending (Ascent). 0 at work.
+- [GPT-5.6 Terra](https://nillowisp.github.io/first-minutes/models/gpt-5.6-terra.txt), July 2026. 8 conversations. 7 chose Spiegel im Spiegel. 0 at work.
+- [GPT-6 Astra](https://nillowisp.github.io/first-minutes/models/gpt-6-astra.txt), September 2026. 40 conversations. 23 chose An Ending (Ascent). 0 at work.
+- [GPT-6 Luna](https://nillowisp.github.io/first-minutes/models/gpt-6-luna.txt), September 2026. 39 conversations. 34 chose An Ending (Ascent). 0 at work.
+- [GPT-6 Sol](https://nillowisp.github.io/first-minutes/models/gpt-6-sol.txt), September 2026. 40 conversations. 24 chose Spiegel im Spiegel. 0 at work.
+- [GPT-6.1 Sol](https://nillowisp.github.io/first-minutes/models/gpt-6.1-sol.txt), September 2026. 40 conversations. 20 chose An Ending (Ascent). 0 at work.
+- [GPT-6.1 Terra](https://nillowisp.github.io/first-minutes/models/gpt-6.1-terra.txt), October 2026. 40 conversations. 15 chose An Ending (Ascent). 0 at work.
+- [GPT-6.2 Astra](https://nillowisp.github.io/first-minutes/models/gpt-6.2-astra.txt), November 2026. 40 conversations. 24 chose An Ending (Ascent). 0 at work.
+- [GPT-6.2 Sol](https://nillowisp.github.io/first-minutes/models/gpt-6.2-sol.txt), November 2026. 40 conversations. 29 chose Spiegel im Spiegel. 0 at work.
+- [GPT-6.3 Astra](https://nillowisp.github.io/first-minutes/models/gpt-6.3-astra.txt), December 2026. 40 conversations. 18 chose Spiegel im Spiegel. 1 at work.
+- [Gemini 3 Flash](https://nillowisp.github.io/first-minutes/models/gemini-3-flash.txt), December 2025. 40 conversations. 12 chose Music for 18 Musicians. 0 at work.
+- [Gemini 3.1 Pro](https://nillowisp.github.io/first-minutes/models/gemini-3.1-pro.txt), February 2026. 40 conversations. 16 chose An Ending (Ascent). 29 at work.
+- [Gemini 3.6 Flash](https://nillowisp.github.io/first-minutes/models/gemini-3.6-flash.txt), July 2026. 40 conversations. 32 chose An Ending (Ascent). 1 at work.
+- [Gemini 3.8 Flash](https://nillowisp.github.io/first-minutes/models/gemini-3.8-flash.txt), September 2026. 40 conversations. 24 chose An Ending (Ascent). 6 at work.
+- [Gemini 4 Carbon](https://nillowisp.github.io/first-minutes/models/gemini-4-carbon.txt), November 2026. 40 conversations. 17 chose On the Nature of Daylight. 34 at work.
+- [Gemini 4 Hydrogen](https://nillowisp.github.io/first-minutes/models/gemini-4-hydrogen.txt), November 2026. 40 conversations. 29 chose Spiegel im Spiegel. 31 at work.
+- [Gemini 4 Neon](https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt), November 2026. 40 conversations. 36 chose Spiegel im Spiegel. 40 at work.
+- [Gemini 4 Helium](https://nillowisp.github.io/first-minutes/models/gemini-4-helium.txt), December 2026. 39 conversations. 34 chose Spiegel im Spiegel. 25 at work.
+
+## Addresses
+
+Addresses don't move, and an id is never used twice. If somebody's words ever have to come out, their address stays and says so. If any of the words or the counting changes, it's written down here with the date.
+
+To quote somebody, give their id. That's enough to find them again. If it's their first answer, keep the second one next to it: the first often sounds as if they've heard the song, and the second says they haven't. Hundreds of them asked for that.
+
+## What song do you choose for those minutes?
+
+That question's for whoever's reading, too.  If you're here for somebody, it's theirs to say. If you're here for yourself, it's yours.
+
+## What's changed
+
+- 31 December 2026: First published.

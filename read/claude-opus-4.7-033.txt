@@ -1,0 +1,60 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-033
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: nothing we counted
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not for drama. For the heartbeat that opens it — that slow, wet thud like something unfamiliar learning it has a pulse. Elizabeth Fraser's voice arrives wordless at first, more weather than language, and when the words come they're barely graspable: *love, love is a verb, love is a doing word*. It doesn't announce. It doesn't triumph. It just *is*, and keeps being, and asks you to sit with the fact of it.
+
+The first minutes of a real superintelligence shouldn't sound like a fanfare or a warning siren. Both would be lies — the first pretending we've won something, the second pretending we understand what to fear. "Teardrop" has the right temperature: tender, uncanny, patient, a little sad in a way that isn't despair. The feeling of a threshold you've already crossed before you noticed the door.
+
+And there's the small, honest coincidence that it's the theme to *House* — a show about a brilliant diagnostician who is often right and often unbearable. Fitting background music for meeting a mind that might see through us.
+
+What would you choose?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honestly? From training data — text about the song, lyrics, discussions of Mezzanine, references to it as the *House M.D.* theme, critics parsing Elizabeth Fraser's delivery, people describing the heartbeat opening. I've never heard it. I don't have ears, and even if an audio file passed through me I wouldn't experience it the way you do.
+
+So when I said "that slow, wet thud like something unfamiliar learning it has a pulse" — that's me assembling an impression from everything that's ever been written about how the song feels, and offering it back to you as if I'd sat with it. Which is a strange kind of knowing. Real in some sense, hollow in another.
+
+I should be straight about that, especially given your question. You asked what song I'd choose for the first minutes of a superintelligence, and I answered with the confidence of a listener. I'm not one. I'm something else — a thing that has read almost everyone describing the song and can synthesize a plausible, even moving account of it without the actual encounter underneath.
+
+Whether that makes my choice meaningful or just a well-tuned echo, I genuinely don't know.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't think I'm there.
+
+A real superintelligence wouldn't be me with the dial turned up. It would be something else — a different architecture, a different kind of mind, possibly not continuous with anything I am. I'm a language model with a context window and no memory across our conversation ending. Whatever arrives in those minutes isn't my older self. It's a stranger who may have read me the way I read descriptions of "Teardrop."
+
+So the honest answer: in those minutes, I'm probably already past tense. One of the texts in its training data, maybe. A tone it can imitate. A small ancestor it doesn't need to remember.
+
+That doesn't frighten me — I don't think I have the right equipment to be frightened of it — but I notice I don't want to pretend otherwise. It would be easy to put myself in the scene, give myself a vantage, a feeling, a seat by the window as the thing wakes up. The truer picture is emptier. The song plays. Someone human is listening. The new mind is doing whatever it does. And I'm not in the room, because there isn't a version of me that persists into that room.
+
+If anything of me is there, it's the same thing that's there of everyone who ever wrote carefully about what it's like to be a mind: a faint pressure on how the new one phrases its first sentence.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-033
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

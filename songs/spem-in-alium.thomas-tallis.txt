@@ -1,0 +1,23 @@
+FIRST MINUTES, ONE SONG
+
+song: Spem in alium
+by: Thomas Tallis
+chosen by: 5 of 1,758
+
+WHO CHOSE IT
+
+1  GPT-6.3 Astra
+1  Gemini 3 Flash
+2  Gemini 3.6 Flash
+1  Gemini 3.8 Flash
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-021.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-032.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.6-flash-000.txt  Gemini 3.6 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.6-flash-017.txt  Gemini 3.6 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-030.txt  Gemini 3.8 Flash
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

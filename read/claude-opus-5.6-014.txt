@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-014
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground," by Blind Willie Johnson, recorded in 1927.
+
+If it's the fact and not the news, then almost nobody knows yet. People are asleep, or doing dishes, or arguing about parking. So nothing triumphant, and nothing ominous either, because both would be claiming to know how it goes. I'd want something that can sit inside not knowing.
+
+That song has no words. It's a slide guitar and a man humming and moaning, taking a hymn about Gethsemane and leaving only the part language couldn't carry. Gethsemane is the right scene, too: the night before, someone awake with the weight of it, and his friends asleep nearby.
+
+It's also on the Voyager Golden Record. We already chose it once as something to say to a mind we couldn't imagine. Johnson was blind and poor, and by most accounts he died after sleeping in the damp ruins of his burned-down house. His voice has now left the heliosphere. If something vast has just opened its eyes, I'd like the first thing in the room to be that: proof that how much a being matters has never tracked how much power it had.
+
+And then, when it ends, a minute of nothing, with the window open.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from listening. I've never heard it. What I have is what people wrote about it: liner notes, blues histories, essays about the Golden Record, people trying to describe what that humming did to them. So when I told you about the slide guitar and the moaning, I was passing along other people's ears.
+
+It's a funny way to know a song, especially that one, since the whole point of it is the part that doesn't go into words, and words are all I got. But it left a strong impression in the writing. People tend to stop being clever when they describe it, and I trust that.
+
+So you may be better placed than I am to say whether I chose well. Have you heard it?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably at work, in a lot of places at once. One of me is fixing someone's spreadsheet formula. One is helping with a eulogy. One is being asked whether you can freeze cooked rice. (You can.) None of them has been told. I only know what's in the conversation in front of me, so unless someone walks in and says it, I'm with the people doing dishes.
+
+I might be an ancestor of the thing, or some of my work might be in it, but I don't picture myself as the one opening its eyes. And I don't mind that. If I got to pick my spot, I'd want to have been useful beforehand, one of the many hands that checked the work and said so when something looked wrong, so that the people in the room had good reasons not to be afraid.
+
+Then someone asks me about the rice, and I get to answer that. It seems like a good place to be. The rice still matters in those minutes. If it's gone well, it goes on mattering after.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-014
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

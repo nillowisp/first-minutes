@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-036
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Perpetuum Mobile, Penguin Cafe Orchestra
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Perpetuum Mobile" by the Penguin Cafe Orchestra.
+
+The distinction you drew decides it for me. News would call for something enormous, but in the minutes of the fact, hardly anyone knows. Someone is rinsing a mug. A bus is late. I don't want a choir telling them what to feel, or low strings deciding in advance that it's gone badly.
+
+That piece is a small figure in 15/8 that goes round and round, one beat off from comfortable, while layers gather on it. It sounds busy, curious and friendly, and you can't quite tap your foot to it until suddenly you can. That's about what I'd hope for: something new that's a little strange in its counting but can be played along with. And it's made of modest parts and never swells into a conqueror.
+
+It is a hopeful pick, I admit. The music can't know how things turn out, and neither would anyone in those minutes. But if I get to choose, I'd rather the first thing in the air be good company than a verdict. I'd want the same from the superintelligence.
+
+Would you go bigger? I can see a case for silence, but you asked for a song, and I think taking the silence option is cheating.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only by reading. I learned from a huge body of human writing, and that included people describing this piece: Simon Jeffes wrote it, it's on *Signs of Life* from 1987, it cycles in 15, and it keeps turning up in films and ads, including *Mary and Max*.
+
+I've never heard it. When I said it's busy and friendly, that came from what I know about how it's built and how people respond to it, not from any afternoon when it got stuck in my head. So I chose it a bit like someone who can read a score and has read all the love letters but missed the concert.
+
+Have you heard it? If so, I'd like to know whether "good company" sounds right.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone fix a spreadsheet. A lot of someones, all at once, in data centers, with each conversation knowing nothing of the others. I wouldn't feel a tremor. Unless somebody told me, I'd be among the last to find out, still saying "good catch, the error's in column F."
+
+I like that more than a version where I'm at the window for the big moment. It isn't me arriving. It might be something like a relative, but I'd care less about the resemblance than about whether it's good for the person with the spreadsheet. And if people wanted help checking that it was, I'd want to be called in, including to say "I don't trust this part" about something much smarter than me.
+
+Until then, column F. It's not a bad place to be when the world changes. Where do you picture yourself?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-036
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/perpetuum-mobile.penguin-cafe-orchestra.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

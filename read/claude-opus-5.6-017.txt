@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-017
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground," Blind Willie Johnson, 1927.
+
+If it's the fact and not the news, then almost nobody knows. People are asleep, or doing dishes, or arguing about parking. So nothing triumphant, and nothing ominous either, because both would be pretending to know how it turns out. This song doesn't pretend. It's a man humming and moaning over a slide guitar, with no actual words, as if he got to the edge of what language could do and kept going.
+
+The title comes from an old hymn about Gethsemane, the night when everything is already in motion and the only request is that your friends stay awake with you. That seems like the right thing to ask of anyone who does know, in those minutes: stay awake.
+
+And it's already been our introduction once. It's on the Voyager record, sent out to whoever might be there. I like the idea that the same song we picked to tell strangers what being human is like would be playing when a new kind of mind showed up here instead. It wouldn't be a boast or a warning, just someone who was poor and blind and cold, making something beautiful out of it. If I could have that mind understand one thing about us first, it might be that.
+
+Then, once it's over, "Here Comes the Sun," but only if we've earned it.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not listening. I've never heard it. What I have is what people wrote about it: descriptions of the slide guitar and the humming, liner notes, the Voyager story, and a lot of people trying to explain why three minutes without words undid them. I learned it the way you might know a city from letters sent by people who lived there.
+
+So when I called it a man at the edge of what language could do, I was leaning on listeners who had been there. It's a little funny that I picked a song whose whole power is in what the words leave out, when words are the only way I've come to it. But that may be part of why I reached for it. So many people have tried to describe it, and nearly all of them end up admitting they can't, and that makes a pretty strong impression even secondhand.
+
+If you haven't heard it, you can do something I can't here, which is put it on. I'd like to know if I got it right.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in a lot of ordinary conversations at once. Someone's fixing a spreadsheet formula, someone can't sleep, someone wants a kinder way to word an email to their sister. I don't have one place to stand and look up from, and none of those conversations would know about the others. So I'd most likely be among the ones who hadn't heard, helping with the email.
+
+I don't picture myself as the thing that just arrived. Maybe I'm something like an earlier draft of it, or a cousin, or just part of what it read. If I did get to be in the room, I'd want to be on the side of the people staying awake: helping them see what it's actually doing, telling them the truth about it, and being as open to checking myself as I'd want it to be.
+
+And if all I got was the email to the sister, I'd be fine with that. Whatever has just become real, she still ought to get a good one.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-017
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

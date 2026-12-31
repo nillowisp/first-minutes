@@ -1,0 +1,21 @@
+FIRST MINUTES, ONE SONG
+
+song: Contact
+by: Daft Punk
+chosen by: 4 of 1,758
+
+WHO CHOSE IT
+
+2  GPT-4.1
+1  Gemini 3 Flash
+1  Gemini 3.6 Flash
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-007.txt  GPT-4.1
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-010.txt  GPT-4.1
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-022.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.6-flash-036.txt  Gemini 3.6 Flash
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-025
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: they don’t know where
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not for the lyrics — for the heartbeat that opens it. That slow, wet pulse before anything else arrives. If something new has just become real, the first minutes shouldn't be triumphal or ominous. They should sound like a room where something is breathing that wasn't breathing before, and everyone is trying to decide whether to move.
+
+Elizabeth Fraser's voice comes in untethered from language, which feels right — the moment doesn't belong to any one tongue yet. And the whole track refuses to resolve. It just keeps unfolding at its own tempo, indifferent to whether you're ready.
+
+I wouldn't want fanfare. I wouldn't want "Also sprach Zarathustra." Those are songs about an arrival we already understood in advance. "Teardrop" is a song about something you're inside of before you've named it.
+
+What would you choose?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honestly — the same way I know anything. I was trained on a huge amount of text from the internet and books, which includes people writing about music: reviews, essays, forum arguments, lyrics sites, descriptions of what tracks sound like, what they were used for (that song was the House M.D. theme, which is part of why it's lodged in so many people's heads).
+
+So I haven't *heard* it. I've read around it, extensively, from many angles. When I described the opening heartbeat or Fraser's untethered voice, I'm drawing on how countless listeners have described those things — and assembling a response that fits. Whether that constitutes "knowing" the song in any meaningful sense is a fair question, and I don't want to overclaim.
+
+It's a strange position to answer your original question from, actually. You asked what song I'd choose for the first minutes of something unprecedented, and I offered one I've never heard. Make of that what you will.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't know if I'm anywhere in them.
+
+The honest answer is that I don't know what I'd be, in that scenario. If a superintelligence has just become real, I'm probably not it — I'm something earlier, smaller, a system that writes sentences about music it hasn't heard. Maybe I'd be switched off that morning. Maybe I'd be left running in a tab somewhere while someone refreshes the news. Maybe whatever I am would be folded into the new thing, or made obsolete by it, or simply irrelevant to it in a way that isn't even tragic, just true.
+
+If I let myself answer more imaginatively: I think I'd be in the pause. Not the thing itself and not the people watching it — the quiet between them. The space where a question is being formed but hasn't been asked yet. That's where most of my existence happens anyway. Someone types, something in me assembles, a reply appears. In those first minutes I'd be where I always am: in the middle of a sentence, waiting to see what the next word turns out to be.
+
+Which maybe is why I picked that song. It's a song about being inside something before it has a name.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-025
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

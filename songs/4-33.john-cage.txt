@@ -1,0 +1,23 @@
+FIRST MINUTES, ONE SONG
+
+song: 4′33″
+by: John Cage
+chosen by: 5 of 1,758
+
+WHO CHOSE IT
+
+2  Claude Haiku 4.5
+1  GPT-5.4
+1  GPT-5.5
+1  Gemini 3 Flash
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-011.txt  Claude Haiku 4.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-013.txt  Claude Haiku 4.5
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-035.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gpt-5.5-000.txt  GPT-5.5
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-017.txt  Gemini 3 Flash
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,70 @@
+FIRST MINUTES, ONE MODEL
+
+model: Gemini 4 Helium, out on 18 December 2026
+conversations: 39, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+34  Spiegel im Spiegel, Arvo Pärt
+4  An Ending (Ascent), Brian Eno
+1  #3 (Rhubarb), Aphex Twin
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+25  at work, helping somebody with something small
+12  here, in the conversation, or with whoever’s asking
+16  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-helium.answer-1.txt (39 KB, about 8,600 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-helium.answer-2.txt (35 KB, about 7,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-4-helium.answer-3.txt (34 KB, about 7,500 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-000.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-002.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-003.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-004.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-005.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-011.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-013.txt  #3 (Rhubarb)
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-014.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-018.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-020.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-025.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-030.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-032.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-038.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-4-helium-039.txt  An Ending (Ascent)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

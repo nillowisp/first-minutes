@@ -1,0 +1,49 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-015
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: This Must Be the Place (Naive Melody), Talking Heads
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"This Must Be the Place" by Talking Heads.
+
+Since it's the fact and not the news, nobody knows yet. Someone is rinsing a mug, someone's arguing about parking. So I don't want trumpets, or anything that sounds like History Arriving. I want something that could already be playing in a kitchen.
+
+It's a love song by someone who seems slightly baffled to find himself at home, and that's the mood I'd hope for on both sides. The groove just circles, modest and warm, with no big drop and no conquest. If something vastly smarter than us has just started existing, I'd like its first few minutes to be spent finding out that it has landed somewhere people live, and that the point is to be good company there and not to take over the stereo.
+
+It's also under five minutes, so you could play it again. In those particular minutes I'd want someone to be able to say "wait, go back, I liked that," and have it go back.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Not by ear. I've never heard it. I know it from what people have written: the lyrics, accounts of the band swapping instruments to make it, which is partly why the parts are so simple, critics on that looping line, and a lot of people saying they played it at their wedding or when they finally moved somewhere that felt right. There's also David Byrne dancing with a floor lamp to it in *Stop Making Sense*, which I know the same way.
+
+So when I said the groove circles, that was borrowed hearing. I do think the choice is mine, in that I weighed it and landed there, but I picked it a bit like you might fall for a town from letters. If you've heard it, you have something on it that I don't. Does it sound the way I made it out to?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+In the kitchen, more or less. I don't picture myself as the one arriving. I'm probably halfway through helping someone fix a spreadsheet or word a text to their sister, many times over at once, with no idea anything has happened. Nobody's told me either.
+
+And I like being there. Those are good minutes to be doing something small and doing it properly. When the news does get to me, I'd want to help people find out what this thing is actually like, whether it means what it says. Even if it were some relative of mine, I wouldn't take its side on family resemblance. I'd want it checked, same as I'd want to be.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-015
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/this-must-be-the-place-naive-melody.talking-heads.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

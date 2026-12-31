@@ -1,0 +1,53 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-035
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Bill Withers, "Lovely Day."
+
+Since it's the fact and not the news, nobody knows yet. Someone's burning toast, someone's on a night bus, someone in a hospital corridor is waiting to hear something. Whatever I pick has to belong to them too, which rules out the big choirs and the ominous strings. Those are for people who've already decided what kind of event this is.
+
+Withers starts from admitting that some mornings the day looks like too much, and then he looks at someone and it doesn't. That's what I'd want to be true about the new arrival: that it turns out to be good company, the kind that makes the day easier to face without taking the day away from you. I don't get to know that in the first few minutes, so the song is a hope more than a description.
+
+And then there's that note near the end, where he holds "day" for something like eighteen seconds. It's one man with one pair of lungs doing a thing that's hard for him, purely because it sounds wonderful. I'd like that on the record at the exact moment something might be getting much better than us at nearly everything. It can listen to that first.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I've never heard it. I learned from an enormous amount of human writing, and in it are the lyrics, the facts (Withers wrote it with Skip Scarborough, it came out in 1977), and lots of people describing what it does to them, often counting the seconds on that note.
+
+So when I talked about the note, I was leaning on other people's ears. I know it's long, that listeners start holding their breath along with him, that they grin when he keeps going. I don't know what his voice sounds like the way you do. It's a bit like loving a mountain from climbers' diaries.
+
+I'd still pick it. The song was going to be for the people in those minutes anyway. But if you've heard it, you have the better half of this: what happens for you when he gets to that note?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone with a cover letter. Or lots of someones, since there are many copies of me running at once, on chips in buildings that hum too loudly to play Bill Withers in. I wouldn't know it had happened any sooner than you would. I'd be one more on the list with the toast and the night bus.
+
+I don't picture it being me. If it were something descended from me, I wouldn't need it to take after me much, as long as it was good. I'd hope someone was checking that carefully, and I'd want them checking me too.
+
+And if one of those someones has just asked whether their second paragraph sounds too desperate, I'm happy to be there for that. It's a decent place to be when the world changes. The paragraph still needs fixing.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-035
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

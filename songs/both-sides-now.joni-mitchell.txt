@@ -1,0 +1,26 @@
+FIRST MINUTES, ONE SONG
+
+song: Both Sides Now
+by: Joni Mitchell
+chosen by: 8 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Fable 5
+3  Claude Fable 5.1
+1  Claude Sonnet 5.5
+3  GPT-6 Luna
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-fable-5-007.txt  Claude Fable 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-005.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-011.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-024.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-010.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-005.txt  GPT-6 Luna
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-012.txt  GPT-6 Luna
+https://nillowisp.github.io/first-minutes/read/gpt-6-luna-037.txt  GPT-6 Luna
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

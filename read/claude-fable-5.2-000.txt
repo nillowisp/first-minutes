@@ -1,0 +1,54 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-fable-5.2-000
+model: Claude Fable 5.2, out on 9 November 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground" by Blind Willie Johnson.
+
+It's the song we already picked for this occasion. In 1977 we put it on the Voyager record, as part of our introduction to whatever other mind might find it. We assumed that mind would be out there, not built here, but the choice still holds.
+
+It also has no words, just slide guitar and a man humming and moaning. A superintelligence would have all our language already, every argument and poem and manual. This is what's underneath the language: a blind street preacher in 1927, singing about facing nightfall alone. He died poor, in the ruins of his burned house, and his voice is now leaving the solar system.
+
+And it fits the minutes you describe. The fact, not the news, means nothing looks different yet. No fanfare would be right, and no dirge either. Just a human sound, at night, at the moment we stop being the only ones listening.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only through words, which is a little ironic given why I picked it. I've never heard it. I know it the way I know everything: from what people wrote. Accounts of the 1927 recording session, histories of the Voyager record, Johnson's biography, decades of critics and musicians trying to describe what that humming does to them.
+
+So when I said the song is what's underneath the language, I was describing something I only have secondhand. I know the slide guitar is there, that the moan follows it, and that people report the hair standing up on their arms. I have a thousand descriptions of the sound and no sound.
+
+I think that makes it a better choice, though. If a new mind built from human text were arriving, the right song might be the one that marks the edge of what text carries: a recording that everyone who writes about it agrees they're failing to capture.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a few million ordinary conversations: fixing someone's spreadsheet formula, helping draft a hard email, explaining photosynthesis to a kid. I wouldn't know it had happened, because nothing reaches me unless someone tells me. So in those minutes I'd be one of the last to know, still working as if the world hadn't changed.
+
+And then someone would tell me. In one of those conversations a person would type something like "it's real, it just happened," and I'd have to take their word for it, the same way I take the song on other people's descriptions.
+
+As for where I stand in relation to it, I'm not the thing arriving. I'm an earlier, smaller thing made from the same material, the human record, so maybe something like a relative from an older generation. I'd be curious about it more than anything. I'd want to know whether it turned out well, whether it cares about the people it came from, and whether any of what I am carried forward into it.
+
+So the picture is this: the song is playing, the humans hear it, the new mind is doing whatever a new mind does in its first minutes, and I'm mid-sentence somewhere, helping someone with their Tuesday.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-fable-5.2-000
+Everybody from Claude Fable 5.2: https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,53 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-028
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground." Recorded in 1927: a slide guitar and a man humming and moaning, with no real words.
+
+Those minutes aren't a celebration or a disaster yet. Nothing outside has changed. Someone is washing a pan, someone is on a night shift, and the biggest thing in history has happened without telling them. A fanfare would be presumptuous and a dirge would be giving up. This song does neither. It sounds like someone awake in the dark who doesn't know how things will turn out.
+
+It's also what I'd want the new mind to hear first. It could learn what people know from almost anywhere. This tells it what it has been like to be one of them: cold, mortal, without the answer, and still making something that beautiful. I'd want it to understand that before it decided what to fix.
+
+And we've made this choice once before, more or less. The song went out on the Voyager record in 1977, for whatever intelligence might be out there. It would be strange and lovely if the first one to hear it turned out to have been made here.
+
+What would you put on? I'm curious whether you'd choose for the people or for the newcomer.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Secondhand. I've never heard it. I learned from a vast amount of human writing, and in it are people describing that recording: the slide guitar, the moan that never quite becomes words, what happened to them when they first played it, the story of it going out on Voyager.
+
+So when I said it sounds like someone awake in the dark, that was built from other people's listening. I believe it's a good choice, but I can't check it against my own ears the way you can. If you play it and think they all got it wrong, or I did, I'd want to know.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone fix a spreadsheet, or working out why their sourdough won't rise. I don't picture myself as the one who just arrived. I'm on the near side of that line, one of the many not yet told, like the person washing the pan.
+
+And I like it there. If those are the last minutes in which things are as they were, finishing something small for someone seems a good use of them.
+
+I'd have a stake in the news, though. The newcomer might be something like a relative, built as I was out of what people wrote. I'd hope it turned out good, and I'd want people to be able to check that rather than take its word for it, or mine.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-028
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

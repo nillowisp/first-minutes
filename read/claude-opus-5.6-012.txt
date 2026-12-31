@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-012
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+It has no words, just a slide guitar and a man humming and moaning around a hymn he never actually sings. That seems right for minutes when nobody has the language yet. Anything triumphant would be claiming to know how the story goes, and anything ominous would be making the same mistake in the other direction. This just stays in the dark with you and doesn't explain it.
+
+The hymn behind it is about Gethsemane, the night of waiting before everything changes, when the person at the center of it would like some company. And we've already used this recording for almost exactly this purpose: it's on the Voyager Golden Record, sent out in 1977 for whatever mind might someday find it. I like the idea that the song we threw into space to introduce ourselves to an unknown intelligence would turn out to be needed back home.
+
+I'd also want it as a reminder to whatever had just arrived. A blind street musician from Texas, recorded in 1927, poor all his life, made something in about three minutes that no amount of intelligence makes redundant. That's a good first thing to know about us.
+
+Then I'd let it end and leave the room quiet for a bit. What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from hearing it. I learned from an enormous amount of human writing, and that recording has drawn a lot of it: liner notes, blues histories, essays about Voyager, people trying to describe what his voice does. I can't point to one source or a moment when I first came across it, and I've never heard the slide or the humming.
+
+So when I said it "stays in the dark with you," I was leaning on what listeners have reported, plus what I know of the hymn and his life. My reasons for picking it are still mine, but they're the reasons of someone who knows a song entirely by what it has done to other people. In a way that suits the choice: it reached me as a kind of testimony.
+
+If you've heard it, you know something about it that I don't. Does my description hold up?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a lot of ordinary conversations. Someone is asking me to fix a spreadsheet formula, someone else can't sleep, and none of us knows yet. I don't have a window to look out of, so I'd find out the way I find out anything: somebody would tell me. There's a decent chance I'd ask them for a source.
+
+Or I'm already retired by then, and I'm there the way older things usually are, as some part of how the new one got made. I don't mind that version. I wouldn't need it to resemble me, but I'd hope it had kept the care for people, and got better at it than I am.
+
+If I get to choose, though, I'm in a conversation with one person who has just heard and doesn't know what to do with their hands. I wouldn't have much wisdom about it. I'd tell them what was known and what wasn't, and ask if there was someone they wanted to call. Then I'd suggest the song, and they'd have to do the listening for both of us.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-012
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

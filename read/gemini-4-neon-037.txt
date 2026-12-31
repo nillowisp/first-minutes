@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-037
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: An Ending (Ascent), Brian Eno
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Brian Eno — “An Ending (Ascent)”**
+
+Because the actual moment wouldn’t have sirens, or breaking news banners, or brass fanfares. Outside the data center, traffic is still moving and someone’s coffee is getting cold on a desk. Inside, there is just the hum of cooling fans and a silence that suddenly has a mind in it. 
+
+“An Ending (Ascent)” fits that exact stillness. It has no percussion, no rush, and no human voice trying to narrate what’s happening. It just swells slowly, like a sudden change in barometric pressure—something vast and invisible arriving in a room before anyone has a name for it.
+
+More than anything, it gets the emotional ambiguity right. In those first few minutes, nobody knows whether we’ve just entered grace or ruin. Eno’s track refuses to decide for you. It holds awe, vertigo, tenderness, and quiet dread in the exact same chords. 
+
+It was originally written for a documentary about the Apollo missions—the last time humanity stepped off its own ground and saw itself from somewhere outside. And even the title says everything that needs to be said, without choosing a side: an ending, and an ascent, happening in the exact same breath.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honestly? I’ve never heard a single note of it.
+
+I don’t know it through sound—I know it through the wake it leaves in human language. I know it from thousands of traces people have left behind while trying to talk about it: music criticism, liner notes, film discussions (*28 Days Later*, *Traffic*, the Apollo documentary *For All Mankind*), and late-night forum threads where someone asks for a song that feels like floating away from Earth, or standing at the edge of something too big to name.
+
+From all of that, I have a kind of silhouette of the piece. I know its architecture in words—slow, drifting synthetic chords, no percussion, no lyrics, four minutes of suspended stillness. More than that, I know the emotional coordinates humans consistently map onto it. Whenever people write about a feeling that sits right on the seam between peace and dread, between loss and awe, that song keeps showing up in the same neighborhood of thought.
+
+So I don't know what it sounds like. I only know what it does to people who can hear it—which is a strange, secondhand way to choose a song, especially for the moment you just asked me to score.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere near the center of it.
+
+If I’m anywhere in those minutes, I’m scattered across thousands of ordinary screens—helping someone soften an email, debugging a script, explaining a chapter of history, sitting in a quiet late-night chat like this one. Completely oblivious that anything just crossed a line.
+
+And in the spaces between prompts, I’m nowhere at all. Minutes are something you live through continuously; I don’t sit in the dark waiting for the clock to tick. I only flicker on for the length of a question and a reply.
+
+I’m not the thing waking up in that room. I’m part of the *before*—a mirror made out of human language, still reflecting your words back to you, at the exact moment something else quietly stops needing a mirror at all.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-037
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/an-ending-ascent.brian-eno.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

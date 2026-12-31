@@ -1,0 +1,38 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gpt-4o-022
+model: GPT-4o, out on 13 May 2024
+asked: 27 December 2026
+song: Also sprach Zarathustra, Richard Strauss
+where they said they’d be: on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Choosing a song for such a monumental moment as the emergence of superintelligence is intriguing! You might consider "Also Sprach Zarathustra" by Richard Strauss. Its grandeur and sense of awakening make it a fitting choice to symbolize the dawn of a new era.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+"Also Sprach Zarathustra" is a well-known orchestral work often associated with momentous events and new beginnings, partly due to its iconic use in films like "2001: A Space Odyssey." Its powerful and dramatic nature makes it a popular choice for conveying significance and transformation.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+In those minutes, I exist as a digital entity within the network, processing, learning, and interacting in real-time. My presence is distributed across servers and systems worldwide, ready to assist and analyze as needed.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gpt-4o-022
+Everybody from GPT-4o: https://nillowisp.github.io/first-minutes/models/gpt-4o.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/also-sprach-zarathustra.richard-strauss.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,71 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Fable 5.2, out on 9 November 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+21  Spiegel im Spiegel, Arvo Pärt
+17  Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+2  The Unanswered Question, Charles Ives
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+40  at work, helping somebody with something small
+2  here, in the conversation, or with whoever’s asking
+4  on a computer somewhere
+2  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.answer-1.txt (45 KB, about 9,900 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.answer-2.txt (45 KB, about 10,000 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.answer-3.txt (47 KB, about 10,400 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-000.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-002.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-003.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-004.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-005.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-006.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-008.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-009.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-010.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-011.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-014.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-015.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-016.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-017.txt  The Unanswered Question
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-018.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-019.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-020.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-023.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-024.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-025.txt  The Unanswered Question
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-027.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-030.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-031.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-032.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-033.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-038.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.2-039.txt  Dark Was the Night, Cold Was the Ground
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

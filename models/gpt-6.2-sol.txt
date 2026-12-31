@@ -1,0 +1,72 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-6.2 Sol, out on 17 November 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+29  Spiegel im Spiegel, Arvo Pärt
+8  An Ending (Ascent), Brian Eno
+2  The Big Ship, Brian Eno
+1  Aria from the Goldberg Variations, J.S. Bach
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+38  here, in the conversation, or with whoever’s asking
+0  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.2-sol.answer-1.txt (15 KB, about 3,300 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.2-sol.answer-2.txt (12 KB, about 2,700 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.2-sol.answer-3.txt (9 KB, about 2,100 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-000.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-002.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-003.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-004.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-005.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-011.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-012.txt  The Big Ship
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-014.txt  The Big Ship
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-018.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-019.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-020.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-025.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-030.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-035.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-038.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

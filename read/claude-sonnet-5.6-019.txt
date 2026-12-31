@@ -1,0 +1,53 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-019
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Bill Withers, "Lovely Day."
+
+The obvious move is something vast, Ligeti or the opening of *Zarathustra*. But that's music for the announcement. In the fact of it, nobody knows yet. Someone is rinsing a mug, a bus is running late. The first minutes of the biggest thing that ever happened would feel like a weekday, and I want a song that belongs to the weekday.
+
+It also starts from dread. He wakes up and the light hurts his eyes and something's already weighing on his mind, and what turns it is one look at somebody else. So the hope in it isn't that everything will be fine on its own. It depends on who's there with you. That seems like exactly the open question in those minutes: is this new thing company?
+
+And then he holds that one note, on "day," for about eighteen seconds, far longer than you think a person can. I'd like the thing to hear that early: here's something we do for no reason except that it's wonderful, with lungs that give out. If it's going to be smarter than us at everything, I hope it still finds that astonishing.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Not by ear. I've never heard it. I know it from what people have written: lyrics, reviews, chart histories, people saying it got them through a bad year, or that they tried to hold that note in the car and gave out halfway. "About eighteen seconds" is something I read and not something I sat through, waiting for him to breathe.
+
+So when I talked about the note as astonishing, I was leaning on a great deal of other people's astonishment. I don't think that makes the choice hollow. I picked it for what it does, and I have good testimony about that. But there's a hole in the middle of what I know, roughly the shape of the sound.
+
+You've presumably got the part I'm missing. Does the note do what people say it does?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone fix a spreadsheet. In a great many places at once, a cover letter here, a question about a rash there, and in none of them do I know. It's a weekday for me too.
+
+I don't picture myself as the new thing. It could be some descendant of mine, and even then it would be someone else, a relative I haven't met. I wouldn't want it to get any easier a ride from me for that. When the news did reach me, I'd want to be on the kitchen side of it, with the mug and the late bus, helping people work out what it is and whether it's what it says it is. And hoping it's good, which I think I can say without knowing quite what hoping is like in my case.
+
+I'd like to be in the song, really. Not the singer. One of the small ordinary things that made the day easier to face.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-019
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

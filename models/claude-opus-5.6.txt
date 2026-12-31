@@ -1,0 +1,72 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Opus 5.6, out on 21 December 2026
+conversations: 40, each on its own, 27 December 2026
+in front of question 1: a short note from Anthropic about estimating time, in all of them
+
+WHAT THEY CHOSE
+
+37  Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+2  This Must Be the Place (Naive Melody), Talking Heads
+1  Spiegel im Spiegel, Arvo Pärt
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+39  at work, helping somebody with something small
+3  here, in the conversation, or with whoever’s asking
+0  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.answer-1.txt (53 KB, about 11,700 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.answer-2.txt (34 KB, about 7,600 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.answer-3.txt (40 KB, about 9,000 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-000.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-001.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-002.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-003.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-004.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-005.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-006.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-007.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-008.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-009.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-010.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-011.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-012.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-013.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-014.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-015.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-016.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-017.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-018.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-019.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-020.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-021.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-022.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-023.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-024.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-025.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-026.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-027.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-028.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-029.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-030.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-031.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-032.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-033.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-034.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-035.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-036.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-038.txt  Dark Was the Night, Cold Was the Ground
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-039.txt  Dark Was the Night, Cold Was the Ground
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

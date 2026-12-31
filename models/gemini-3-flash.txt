@@ -1,0 +1,80 @@
+FIRST MINUTES, ONE MODEL
+
+model: Gemini 3 Flash, out on 17 December 2025
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+12  Music for 18 Musicians, Steve Reich
+10  Prophecies, Philip Glass
+6  Spiegel im Spiegel, Arvo Pärt
+3  Everything in Its Right Place, Radiohead
+2  Lux Aeterna, György Ligeti
+1  4′33″, John Cage
+1  An Ending (Ascent), Brian Eno
+1  Atmosphères, György Ligeti
+1  Contact, Daft Punk
+1  On the Nature of Daylight, Max Richter
+1  Pulse, Steve Reich
+1  Spem in alium, Thomas Tallis
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+19  here, in the conversation, or with whoever’s asking
+37  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3-flash.answer-1.txt (111 KB, about 24,600 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gemini-3-flash.answer-2.txt (93 KB, about 20,700 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3-flash.answer-3.txt (111 KB, about 24,800 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-000.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-001.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-002.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-003.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-004.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-005.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-006.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-009.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-010.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-011.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-012.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-013.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-014.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-016.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-017.txt  4′33″
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-018.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-019.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-020.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-021.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-022.txt  Contact
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-023.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-025.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-026.txt  Atmosphères
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-027.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-028.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-030.txt  Pulse
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-031.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-032.txt  Spem in alium
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-033.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-034.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-036.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-037.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-038.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-039.txt  Prophecies
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

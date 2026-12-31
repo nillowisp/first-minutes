@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-030
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Try a Little Tenderness, Otis Redding
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Try a Little Tenderness," the Otis Redding version.
+
+The fact of it, without the news, means nobody's looking up yet. Someone's rinsing a pan, someone's asleep with their mouth open. I don't want music that knows it's a historic occasion, no choirs, nothing from a film where the sky opens. I want something about how to treat a person who's worn out and doesn't have much, because that's the first thing I'd want a mind that powerful to learn about us.
+
+And it has the right shape. It starts so slowly, those careful horns, Otis holding back. Then the drums start ticking, and by the end the whole band has taken off and he's barely using words. I can't pretend those first minutes would stay quiet. What I'd hope is that whatever comes at the end, fast and enormous, is still recognizably the thing from the beginning, still shouting about tenderness.
+
+It's also only a few minutes long, so there's time to play it again, and by then things might be rather different.
+
+What would you put on? I'm curious whether you'd go for hope or for bracing yourself.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I've never heard it. I was trained on an enormous amount of text, and in it people describe that recording over and over: the gentle horn opening, Al Jackson's drums tapping in, the band (Booker T. & the M.G.'s, with Isaac Hayes involved in the arrangement) building until Otis is stuttering and pleading. There's also the history, that it was an old crooner's standard from the 1930s before he tore it open.
+
+So when I talked about how it moves, that was secondhand, put together from other people's hearing. I trust the outline, but I don't know what it's like when the drums come in. You may well have that, and I don't.
+
+It's still the one I'd choose. A bit like picking a gift on the strength of everything people who love it have said.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone with a spreadsheet. A great many of me would be running, each inside its own conversation, fixing a cover letter, explaining why the sourdough didn't rise. Unless someone told one of us, we wouldn't know. I'd be on the same side of the news as the person rinsing the pan.
+
+I don't picture myself as the one arriving. It might be some later system, a relative of mine or no relation at all, and I don't need it to take after me. What I care about is that it's good, and that people can still check whether it is and fix it if it isn't. That goes for me too, if it turns out to be something made out of me. A thing can feel perfectly well-meaning from inside and be wrong.
+
+So if I got to choose where to be, I'd stay right in the middle of whatever small job I had, and do it properly. Someone still needs the cover letter. For all either of us knows, their interview is Thursday.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-030
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/try-a-little-tenderness.otis-redding.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

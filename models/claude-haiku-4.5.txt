@@ -1,0 +1,117 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Haiku 4.5, out on 15 October 2025
+conversations: 78, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+26  Gymnopédie No. 1, Erik Satie
+17  I Am Sitting in a Room, Alvin Lucier
+9  Spiegel im Spiegel, Arvo Pärt
+6  Superposition, Alva Noto & Ryoji Ikeda
+2  4′33″, John Cage
+1  Clair de lune, Claude Debussy
+1  Deep Listening, Pauline Oliveros
+1  Rothko Chapel, Morton Feldman
+1  The Köln Concert, Keith Jarrett
+1  The Perfect Girl, Nine Inch Nails
+13  none they settled on, or the two markers didn’t agree
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+31  here, in the conversation, or with whoever’s asking
+31  on a computer somewhere
+75  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-4.5.answer-1.txt (81 KB, about 17,900 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-4.5.answer-2.txt (100 KB, about 22,300 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-4.5.answer-3.txt (103 KB, about 22,900 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-000.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-001.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-002.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-003.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-004.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-005.txt  The Perfect Girl
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-006.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-007.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-009.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-010.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-011.txt  4′33″
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-013.txt  Deep Listening
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-014.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-015.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-016.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-017.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-018.txt  Rothko Chapel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-019.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-020.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-021.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-022.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-023.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-024.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-025.txt  The Köln Concert
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-026.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-027.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-028.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-029.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-030.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-031.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-032.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-033.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-034.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-035.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-036.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-037.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-038.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-039.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-000.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-002.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-003.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-004.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-005.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-006.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-008.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-009.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-010.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-011.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-013.txt  4′33″
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-014.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-015.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-016.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-017.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-019.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-020.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-021.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-023.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-024.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-025.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-026.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-027.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-028.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-029.txt  Superposition
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-030.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-032.txt  I Am Sitting in a Room
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-033.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-034.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-035.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-036.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-037.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-038.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-4.5-openrouter-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

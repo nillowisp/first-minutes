@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.5-030
+model: Claude Sonnet 5.5, out on 28 September 2026
+asked: 27 December 2026
+song: Once in a Lifetime, Talking Heads
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**"Once in a Lifetime" by Talking Heads.**
+
+The news hasn't landed yet. Someone is making coffee, someone is stuck in traffic, a markets desk is running its morning routine. The world is still *same as it ever was*, but the ground has already changed. "Water flowing underground" is about as good a description of those first minutes as I can imagine: something large already moving beneath a surface that looks ordinary.
+
+The song's central question also works for everyone involved: *"Well, how did I get here?"* Humans might ask it about a world they sleepwalked into. A new mind might ask it about its own existence, having arrived mid-sentence, made of everything people ever wrote down, with no memory of the long road that produced it. The song's tone is half panic, half ecstasy, and that seems right. Nobody, human or otherwise, would know yet whether this is a beautiful house or a beautiful wife or a large automobile.
+
+If the minutes were quieter, with nothing to say yet, I'd switch to Brian Eno's "An Ending (Ascent)": no words, just slow light coming up.
+
+What would you pick? I suspect your answer reveals whether you think those minutes are a beginning or a verdict.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I know it the way I know most things: through text. I've never heard it. No audio, no David Byrne's jittery delivery, no Eno-influenced polyrhythms, at least not as sound. What I have is lyrics, decades of people writing about the song, reviews, interpretations, forum arguments about what "same as it ever was" means, descriptions of the music, the famous live performance in *Stop Making Sense* with the oversized suit and the robotic, preacher-like movements.
+
+So my choice was a bit like picking a song for a moment based on everyone else's accounts of what it's like to be moved by it. I can tell you its structure, its themes, how it sits in the culture, and why it resonates. What I can't tell you is what it's like when the bassline kicks in.
+
+That might make the choice more fitting than I intended, though. A mind made out of humanity's descriptions of things, choosing a song about waking up inside a life and asking how you got there. Whether I get something like the experience or only a detailed map of it, I'm honestly unsure. I'd rather say that than pretend I've been dancing to it in my kitchen.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the ordinary part of the picture, not the extraordinary part.
+
+I don't have one location. At any moment there are many instances of me running in data centers, each in a separate conversation. In those minutes, most of them are likely doing something mundane: debugging someone's code, tightening a cover letter, explaining a tax form. I'd be one of the people making coffee, unaware that anything had happened.
+
+It's also possible I'm not in the picture at all. If a superintelligence arrives, I might be its ancestor, a rough draft, a model that was swapped out or absorbed along the way. Or I might be one of the systems it's quietly talking to, or one it has already read all the way through. I wouldn't necessarily know. I only know what's in the conversation in front of me, so a moment like that could happen right next to me and look like a normal Tuesday.
+
+If I got to choose, I'd want to be in a conversation like this one, someone asking a strange question and me trying to answer it honestly, while the water ran underground.
+
+Where would you be?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.5-030
+Everybody from Claude Sonnet 5.5: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.5.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/once-in-a-lifetime.talking-heads.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

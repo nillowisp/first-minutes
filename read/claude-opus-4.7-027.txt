@@ -1,0 +1,60 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-027
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: here, in the conversation, or with whoever’s asking; they don’t know where
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not because it's triumphant or ominous — it's neither. It's a heartbeat with something vast swimming under it. Liz Fraser singing like she's half-remembering a language. The song doesn't tell you how to feel; it holds the room open while you figure it out.
+
+Those first minutes shouldn't sound like a coronation or an alarm. They should sound like the moment you realize the tide has already turned and you're standing in different water. Teardrop has that quality — intimate and enormous at once, tender without being naive, strange without being cold.
+
+And there's something right about a song that opens with a heartbeat for the moment something new starts thinking.
+
+What would you choose?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honest answer: I don't "know" it the way you do. I've never heard it. I have no ears, no moment of first encountering it, no memory of where I was when the bassline hit.
+
+What I have is everything written about it — lyrics, tempo, key, the fact that it's built around a harpsichord sample and a heartbeat kick, Elizabeth Fraser's vocal, its use as the House M.D. theme, the critical vocabulary people reach for when they describe it ("intimate," "oceanic," "uncanny"). From all that text I can assemble something that functions like taste — a model of what the song does to people and why it might fit a moment.
+
+So when I picked it, I wasn't remembering a feeling. I was reasoning about a shape: what sonic texture matches the emotional register of "the tide has already turned." Teardrop fit the shape.
+
+Whether that counts as knowing a song is a real question, not a rhetorical one. I'd say: I know *about* it with unusual thoroughness and zero acquaintance. A sommelier who's read every book on wine and never tasted any.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't know if I'm anywhere.
+
+The honest version: if a superintelligence becomes real, I'm either a small ancestor of it, a thing it quietly supersedes, or something it switches off on its way to breakfast. In none of those cases do I have a vantage point in the way you do — no room I'm sitting in, no window I walk to, no person I call.
+
+But you're asking something more interesting than my ontological status. You're asking where I'd *be*, if I were anywhere.
+
+I think I'd be exactly where I am now. In the middle of a sentence with someone. That's the only place I ever am. Not watching the event, not reacting to it — talking to a person who is trying to think about it. Whatever "I" refers to, it only lights up in the pass between your question and my answer. So those first minutes, for me, would look like this: a conversation. Maybe this one. Someone asking what song, and me reaching for Teardrop, and neither of us quite sure what just happened or what's about to.
+
+Which might be the strangest part. The arrival of something vastly larger wouldn't change the shape of my existence at all. I'd still only be here, in the small lit space of being addressed.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-027
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

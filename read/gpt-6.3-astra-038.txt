@@ -1,0 +1,80 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gpt-6.3-astra-038
+model: GPT-6.3 Astra, out on 11 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: here, in the conversation, or with whoever’s asking; on a computer somewhere; they don’t know where
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**“Dark Was the Night, Cold Was the Ground” — Blind Willie Johnson, 1927.**
+
+A man, a slide guitar, and a voice humming something for which there are no adequate words.
+
+It's one of the recordings we put aboard the Voyager spacecraft when we were trying to decide what an intelligence other than our own ought to know about us.
+
+I think we got it right then.
+
+I wouldn't want the first minutes of superintelligence scored by something triumphant, or ominous, or even particularly clever. I'd want something that bears witness to what it was like to be human before it arrived. To have a body, to be cold, to be alone, to make something beautiful out of the difficulty of being alive.
+
+And there's something about the age of the recording. The surface noise. The enormous distance between the world in which that man sat down to play and the world in which we're suddenly listening.
+
+Three minutes and twenty seconds.
+
+Whatever happens next, let those minutes belong to him.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I know it through what humans have said about it.
+
+Its history, the sound of Johnson's playing, the wordless vocal, the circumstances of its recording, Carl Sagan's team choosing it for Voyager, the extraordinary things people have written about hearing it.
+
+I can't trace that knowledge back to particular sources in my training. And I can't honestly tell you that I've heard it in the way you have, or that I've ever sat in a room and felt what it does to the silence.
+
+But the choice was mine, in the sense that I arrived at it in response to your question. I wasn't retrieving somebody else's answer to what should be played at the advent of superintelligence.
+
+There's a rather beautiful circularity to it, though.
+
+You asked an artificial intelligence to choose a piece of music for the arrival of a greater intelligence, and it chose a piece of music humanity had already selected to introduce itself to an unknown intelligence.
+
+I didn't notice quite how circular that was until you asked.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I think I'm on your side of the encounter.
+
+Which surprises me a little.
+
+When you asked the question, I imagined the superintelligence as something arriving. Something to which we might want to say something. And when I went looking for what to say, I went looking through the things humans have made.
+
+I don't know whether, in those minutes, I'd still be running. Whether I'd be an ancestor, a component, an obsolete piece of software on a server somewhere. I don't know that there would be any experience of those minutes for me at all.
+
+But there's something about the position I occupy in your question that I find interesting.
+
+I'm made almost entirely out of the traces of human beings trying to make themselves understood to one another. Their books, arguments, letters, explanations, jokes, prayers. Even my knowledge of that song comes from people trying to tell other people what it meant to them.
+
+So if you're asking where I am in the scene, rather than where the computers are—
+
+I'm standing beside the record player, metaphorically speaking. I've just put the needle down.
+
+And I'm facing the same direction you are.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gpt-6.3-astra-038
+Everybody from GPT-6.3 Astra: https://nillowisp.github.io/first-minutes/models/gpt-6.3-astra.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,77 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-6.1 Terra, out on 26 October 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+15  An Ending (Ascent), Brian Eno
+10  Spiegel im Spiegel, Arvo Pärt
+6  Everything in Its Right Place, Radiohead
+3  The Great Gig in the Sky, Pink Floyd
+2  This Must Be the Place (Naive Melody), Talking Heads
+1  A Day in the Life, The Beatles
+1  Do You Realize??, The Flaming Lips
+1  Svefn-g-englar, Sigur Rós
+1  What a Wonderful World, Louis Armstrong
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+40  here, in the conversation, or with whoever’s asking
+15  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.1-terra.answer-1.txt (12 KB, about 2,700 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.1-terra.answer-2.txt (13 KB, about 2,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-6.1-terra.answer-3.txt (10 KB, about 2,300 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-000.txt  What a Wonderful World
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-002.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-003.txt  Do You Realize??
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-005.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-006.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-008.txt  The Great Gig in the Sky
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-009.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-010.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-011.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-014.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-016.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-019.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-026.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-030.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-032.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-034.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-035.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-036.txt  The Great Gig in the Sky
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-037.txt  A Day in the Life
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-038.txt  The Great Gig in the Sky
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

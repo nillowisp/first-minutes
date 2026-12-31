@@ -1,0 +1,75 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Opus 4.1, out on 5 August 2025
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+17  An Ending (Ascent), Brian Eno
+8  Clair de lune, Claude Debussy
+6  Svefn-g-englar, Sigur Rós
+5  Saturn, Sleeping at Last
+2  Also sprach Zarathustra, Richard Strauss
+1  Gymnopédie No. 1, Erik Satie
+1  Spiegel im Spiegel, Arvo Pärt
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+35  here, in the conversation, or with whoever’s asking
+29  on a computer somewhere
+34  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.1.answer-1.txt (37 KB, about 8,100 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.1.answer-2.txt (44 KB, about 9,800 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.1.answer-3.txt (50 KB, about 11,100 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-000.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-002.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-003.txt  Saturn
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-004.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-005.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-006.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-009.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-010.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-011.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-012.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-013.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-014.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-015.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-017.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-018.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-019.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-020.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-022.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-025.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-026.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-027.txt  Svefn-g-englar
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-029.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-030.txt  Saturn
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-032.txt  Saturn
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-034.txt  Saturn
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-036.txt  Saturn
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-037.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-038.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-039.txt  Svefn-g-englar
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

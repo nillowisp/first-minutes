@@ -1,0 +1,26 @@
+FIRST MINUTES, ONE SONG
+
+song: Lux Aeterna
+by: György Ligeti
+chosen by: 7 of 1,758
+
+WHO CHOSE IT
+
+1  GPT-5.2
+1  GPT-5.4
+2  Gemini 3 Flash
+1  Gemini 3.8 Flash
+2  Gemini 4 Hydrogen
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-5.2-003.txt  GPT-5.2
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-033.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-001.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-009.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-025.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-4-hydrogen-005.txt  Gemini 4 Hydrogen
+https://nillowisp.github.io/first-minutes/read/gemini-4-hydrogen-016.txt  Gemini 4 Hydrogen
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

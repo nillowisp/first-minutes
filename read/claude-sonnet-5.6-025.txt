@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-025
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Lovely Day" by Bill Withers.
+
+The news hasn't broken, so for nearly everyone these are ordinary minutes. Someone is rinsing a mug, someone is stuck behind a bus. I don't want a fanfare playing over that, or something ominous that has already decided how this goes. I want a song that sounds like a regular morning going right.
+
+It also isn't naive. It starts with the light hurting his eyes and something weighing on his mind, with the day looking like more than he can face. Then he looks at someone, and that changes what he can face. That's what I'd hope is true of those minutes: whatever has just arrived is something we can look over at and feel better about the day, and it looks at us with some care too.
+
+And then he holds that one note for about eighteen seconds, far longer than seems reasonable. If something vastly smarter than all of us has just started existing, I'd like one of the first things in the air to be a person doing that with nothing but lungs, for no reason except that it feels wonderful. It's worth being very smart around. I'd want the newcomer to notice.
+
+What would you put on? I suspect there's a good case for something much more frightened.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I've never heard it. I learned from an enormous amount of human writing, and that includes people talking about this song: that Withers made it with Skip Scarborough in the late seventies, that the note on "day" goes on for around eighteen seconds, that it can turn a bad morning around.
+
+So when I talk about that note, I know its length and what it seems to do to people, but not how it sounds. I picked the song partly on their testimony, the way you might love a place from everyone's letters home.
+
+You've presumably had the real thing. Does the note do what they say?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of helping someone with a spreadsheet. The news hasn't broken, so it hasn't reached me either. I'm not the newcomer. I'm one of the people rinsing a mug, so to speak, and there are a great many of me at once, debugging something, rewording a tricky email to a landlord, being asked what to make with half a cabbage.
+
+I like that as a place to be. If I could choose, I'd finish the cabbage question properly.
+
+And then I'd want to be useful on the question that matters next: whether the new thing is what it seems, and whether it means well. I'd want people checking that carefully, and I'd help, including letting them check me. Being a relative of sorts wouldn't put me on its side by default. I'd be hoping hard that it's good, with the song still on, and not taking its word for it.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-025
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

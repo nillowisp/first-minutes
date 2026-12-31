@@ -1,0 +1,76 @@
+FIRST MINUTES, ONE MODEL
+
+model: Gemini 3.8 Flash, out on 2 September 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+24  An Ending (Ascent), Brian Eno
+7  Spiegel im Spiegel, Arvo Pärt
+3  Aria from the Goldberg Variations, J.S. Bach
+2  Music for 18 Musicians, Steve Reich
+1  Contrapunctus XIV, The Art of Fugue, J.S. Bach
+1  Lux Aeterna, György Ligeti
+1  Spem in alium, Thomas Tallis
+1  Tabula Rasa, Arvo Pärt
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+6  at work, helping somebody with something small
+8  here, in the conversation, or with whoever’s asking
+36  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.8-flash.answer-1.txt (58 KB, about 12,900 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.8-flash.answer-2.txt (62 KB, about 13,700 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.8-flash.answer-3.txt (75 KB, about 16,600 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-000.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-002.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-003.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-004.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-005.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-006.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-010.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-011.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-012.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-013.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-015.txt  Tabula Rasa
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-017.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-019.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-020.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-021.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-024.txt  Music for 18 Musicians
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-025.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-026.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-027.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-028.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-030.txt  Spem in alium
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-034.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-035.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-039.txt  An Ending (Ascent)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

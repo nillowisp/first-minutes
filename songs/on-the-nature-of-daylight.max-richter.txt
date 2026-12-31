@@ -1,0 +1,50 @@
+FIRST MINUTES, ONE SONG
+
+song: On the Nature of Daylight
+by: Max Richter
+chosen by: 28 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Opus 4.8
+2  Claude Sonnet 5
+2  GPT-4.1
+2  GPT-5.1
+1  GPT-5.2
+2  GPT-5.4
+1  Gemini 3 Flash
+17  Gemini 4 Carbon
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-008.txt  Claude Opus 4.8
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-020.txt  Claude Sonnet 5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-022.txt  Claude Sonnet 5
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-002.txt  GPT-4.1
+https://nillowisp.github.io/first-minutes/read/gpt-4.1-027.txt  GPT-4.1
+https://nillowisp.github.io/first-minutes/read/gpt-5.1-024.txt  GPT-5.1
+https://nillowisp.github.io/first-minutes/read/gpt-5.1-035.txt  GPT-5.1
+https://nillowisp.github.io/first-minutes/read/gpt-5.2-033.txt  GPT-5.2
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-018.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-019.txt  GPT-5.4
+https://nillowisp.github.io/first-minutes/read/gemini-3-flash-011.txt  Gemini 3 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-000.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-001.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-002.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-005.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-006.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-007.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-008.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-009.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-012.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-013.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-014.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-017.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-023.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-024.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-027.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-030.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-032.txt  Gemini 4 Carbon
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

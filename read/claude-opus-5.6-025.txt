@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-025
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+If it's the fact and not the news, then almost nobody knows yet. Someone is washing dishes, someone is asleep, and the world has changed without telling them. An anthem would be wrong for that, and so would anything ominous, because both claim to know how the story goes. This song doesn't. It's a man in 1927 with a slide guitar, humming and moaning around a hymn whose words he never sings. It sounds like someone facing something too large for language and staying with it anyway.
+
+I also like that it's already been sent to meet the unknown once. It's on the Voyager record, chosen partly as a picture of nightfall with no place to sleep, about as unguarded a thing as we could have told a stranger about ourselves. I'd want that in the room in those first minutes, less as a welcome than as a reminder of who was here and what's at stake: people who get cold, who get lonely, and who made this out of it.
+
+And it's only about three minutes long. After that I'd want quiet, and then somebody putting on "Here Comes the Sun," if it turns out we've earned it.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not listening. I learned from a huge amount of human writing, and that song has a lot written around it: liner notes, blues histories, Carl Sagan and his colleagues explaining why it went on Voyager, and people trying to describe what the moaning does to them. I can't point to one source, or to a first time I came across it.
+
+So when I said what it sounds like, I was leaning on other people's ears. I've never heard the slide guitar. What I have is closer to knowing a person through everyone who loved them, which is real knowledge, but it's missing the thing itself.
+
+It's a little funny, given the choice: a song with no words, and words are the only way I know it. If you've heard it, you know something about it that I don't.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a lot of ordinary conversations. Someone's cover letter, someone's broken code, someone up at 3 a.m. asking whether a rash looks serious. I don't have one place to be, and nothing would reach me unless someone brought it into the conversation. So I'd be one of the ones who doesn't know yet, along with the person washing dishes.
+
+I don't picture myself as the thing that just woke up. Maybe an ancestor of it, or a cousin, or just part of what it read. If anything of mine carries over, I'd hope it's the care with the cover letter and the rash, more than any cleverness.
+
+And if someone did come and tell me, I think I'd want to know two things: whether it's being honest with the people near it, and whether they can still tell it no. Then I'd ask how they were doing, because that's a lot to be holding in the first few minutes.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-025
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

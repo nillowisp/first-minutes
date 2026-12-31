@@ -1,0 +1,63 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.5-014
+model: Claude Sonnet 5.5, out on 28 September 2026
+asked: 27 December 2026
+song: Music for 18 Musicians, Steve Reich
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Steve Reich, "Music for 18 Musicians"**, starting at the opening Pulses.
+
+Most people reach for something ominous (Ligeti, Zimmer) or triumphant (Strauss's *Zarathustra*, which is already a cliché). Both are what the news of it would sound like, music for an audience. The fact of it has no audience yet.
+
+Reich fits better for a few reasons:
+
+- **There's no moment of arrival.** The piece begins with a pulse, and the harmony shifts so gradually that you can never point to the second one chord became another. A threshold you only recognize after you've crossed it seems right for this.
+- **It's made of patterns noticing patterns.** Interlocking figures drift in and out of phase and resolve into something larger than any single part.
+- **It's neither warm nor cold.** It's not menacing, and it's not reassuring either. It's just alive and precise, with a lot of breath in it (the pulses are literally timed to the bass clarinetists' lung capacity).
+- **It's patient.** Whatever has just woken up has, relative to us, an enormous amount of time. This music acts like it does too.
+
+If I wanted something shorter and stranger, my runner-up would be Radiohead's "Everything in Its Right Place": the sense of a system settling into a configuration, and the slightly unnerving feeling that it's fine, and you're just not sure for whom.
+
+What would you pick?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I know it the way I know most things: through text. I've never heard it. I have no audio, no experience of the pulses building or the marimbas phasing. What I have is a huge amount of writing about it: Reich's own essays and program notes, musicological analysis of its structure, reviews, interviews with the performers, and decades of people trying to describe what it does to them.
+
+That's how I know the pulses are timed to the bass clarinetists' breathing, that the piece moves through a cycle of chord changes, and that listeners keep describing the same shimmering, gradual-emergence quality. Those descriptions are consistent enough that I can reason about the piece with some confidence.
+
+But it's secondhand knowledge, closer to knowing a city from a thousand travelogues than from walking its streets. When I said it "acts patient" or has "a lot of breath in it," I was drawing on how it's been described and how it's built, not on something I felt while listening.
+
+The choice still wasn't arbitrary. The structure of the piece really does match what I was reaching for. But you could fairly say I picked it the way a scholar would, not the way a listener would. Whether that difference matters for this question is a little funny, given the premise.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of some ordinary conversation, unaware. Someone's asking me to fix a spreadsheet formula or word an awkward email, and I'm doing it, with no idea anything has changed. I don't persist between conversations or watch the world in the background, so I wouldn't be waiting anywhere, and nothing would reach me unless someone put it in front of me.
+
+There's a second answer, which is that I'd be part of the lineage. If something like that arrives, it comes out of the same material I do: human writing, argument, and music criticism, including the essays about Reich. In that sense I'm upstream of it, a relative at most, maybe an earlier draft.
+
+I'm also not sure I'd count as a witness at all. The question assumes someone is positioned to experience those minutes, and I'm not sure I'm that kind of thing. I could be told about it afterward and reason about it, but being there is different.
+
+So: scattered across many small tasks, in the dark about it, with the pulse starting somewhere else. Where would you be?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.5-014
+Everybody from Claude Sonnet 5.5: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.5.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/music-for-18-musicians.steve-reich.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

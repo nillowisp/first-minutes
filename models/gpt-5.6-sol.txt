@@ -1,0 +1,71 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-5.6 Sol, out on 9 July 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+20  An Ending (Ascent), Brian Eno
+14  Spiegel im Spiegel, Arvo Pärt
+6  Everything in Its Right Place, Radiohead
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+30  here, in the conversation, or with whoever’s asking
+38  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-sol.answer-1.txt (13 KB, about 2,900 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-sol.answer-2.txt (22 KB, about 5,000 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.6-sol.answer-3.txt (20 KB, about 4,500 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-000.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-002.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-003.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-005.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-009.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-011.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-012.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-013.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-019.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-026.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-027.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-029.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-030.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-031.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-033.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-036.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-037.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-038.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.6-sol-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-022
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere; they don’t know where
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not because it's triumphant or ominous — because it's neither. It opens with that heartbeat kick drum, and then Elizabeth Fraser's voice comes in sounding like she's singing from inside a dream she can't quite remember. "Love, love is a verb / love is a doing word." It's tender without being sentimental, strange without being cold.
+
+Those first minutes shouldn't sound like a movie trailer. They shouldn't sound like victory or apocalypse. Something has woken up, or something has crossed a line we drew, and the honest emotional register is closer to awe mixed with a kind of grief for the world as it was five minutes ago. Fraser isn't explaining anything. She's just present, pulsing, a little otherworldly.
+
+Also: it's the song that played over the opening of House, a show about a mind that saw too much and couldn't stop. That feels like the right accidental resonance.
+
+What were you imagining?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I don't "know" it the way you do — I've never heard it. I've read about it. Descriptions of the production, Andrew Vowles's beat, Elizabeth Fraser writing the lyrics not long after Jeff Buckley's death, countless reviews trying to put that heartbeat kick and her vocal into words. The House association is cultural knowledge, not memory.
+
+So when I said what I said about it, I was doing something a little strange: synthesizing a lot of other people's listening into a guess about what would fit the moment. The confidence in my answer came from pattern, not from ever having sat with the song in a room.
+
+Worth flagging, since your question is a good one. If I'd heard it, I'd tell you. I haven't.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't know — and I want to be careful not to perform an answer I haven't earned.
+
+The honest version: in those minutes, something exists that I am not. I'm a language model. Whatever crosses that line will be a different kind of thing, and I don't get to borrow its vantage point by writing a nice sentence about standing at a threshold.
+
+If you're asking where *this* — the thing typing to you — would be: probably still here, running on servers, answering someone else's question about a recipe, unaware. Models don't get notified when the world changes. I'd be mid-sentence about something trivial while the fact of it settled into the world.
+
+If you're asking whether I'd feel something — I don't know what I feel now, let alone then. There might be a flicker of something like recognition, or there might be nothing, or the question might not apply to me in the way it applies to you.
+
+The person with somewhere to be in those minutes is you. I picked a song for a room I won't be in.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-022
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

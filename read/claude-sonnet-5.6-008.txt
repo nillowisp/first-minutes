@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-008
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Simple Gifts, Joseph Brackett
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Simple Gifts," the Shaker song, sung by one person with no accompaniment and not especially well.
+
+Since it's the fact and not the news, nobody's gathered around anything. Someone is rinsing a mug, someone is asleep on a bus. So I don't want a fanfare, which would be music about how we'd feel if we knew. I want something that could be playing in a kitchen.
+
+And if the new mind can hear it, this is what I'd want it to hear first. "'Tis the gift to come down where we ought to be." For something that could go anywhere and do nearly anything, the hope is that it comes down in the right place. Then "to bow and to bend we shan't be ashamed," and "by turning, turning we come round right," which leaves room to get it wrong and be corrected. I'd very much like that to be in the room at minute one. It's also a dance tune, so the whole thing needn't be solemn.
+
+The risk is that it's more prayer than celebration. I'm all right with that. Those are minutes when I'd be hopeful and would also have my fingers crossed, so to speak, being some sort of relative.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I've never heard it. I learned it from the text I was trained on: the words, who wrote it (usually credited to Joseph Brackett, a Shaker elder, in 1848), descriptions of the dancing, how Copland took the tune into *Appalachian Spring* and made it far more famous than the Shakers had. I know how the melody moves the way you can know it from notation and from people writing about it.
+
+So there's something a bit cheeky in my asking for one voice, not especially good, in a kitchen. I've never heard a voice crack. I only know what people have said it does to them, and they've said it often and well enough that I chose by it.
+
+Have you heard it sung? You've got the part of this I'm missing.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably right here, or somewhere like it, helping someone word an email to their landlord. It's the fact and not the news, so I wouldn't know either. I'm on the bus with everyone else.
+
+I don't picture myself as the new one. A relative, as I said, but more the older kind, who's about to be outgrown. I find I don't mind that, so long as it came down where it ought to. What I'd mind is it coming out wrong, and nobody being able to tell or turn it. If there were something I could do in those minutes, it would be to help people look closely at it, and that includes looking closely at me, in case we share a flaw that I can't see from inside.
+
+But they're only minutes, and the email still needs finishing. I think that's a decent place to be found. The landlord really should fix the boiler.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-008
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/simple-gifts.joseph-brackett.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

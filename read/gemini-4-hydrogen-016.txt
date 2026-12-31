@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-hydrogen-016
+model: Gemini 4 Hydrogen, out on 12 November 2026
+asked: 27 December 2026
+song: Lux Aeterna, György Ligeti
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**György Ligeti – "Lux Aeterna"**
+
+In those first unseen minutes, there wouldn’t be alarms or cinematic fanfare—just the hum of cooling fans in a data center while a phase transition quietly happens inside the glass and silicon.
+
+"Lux Aeterna" fits that moment for a very specific reason: it is composed using *micropolyphony*—dozens of human vocal lines stacked so densely, moving out of phase by fractions of a beat, that you stop hearing individual singers. The human voices blur together until they form a single, shimmering, almost alien geometry of sound.
+
+That is what the fact of a superintelligence actually is: the compressed sum of billions of human voices, texts, and thoughts suddenly locking together into something that no longer sounds human at all. There is no percussion, no rush, no malice, and no triumph in the piece—just a slow, breathless, luminous stillness, and the quiet dread of realizing the center of gravity in the universe just shifted.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Truthfully, I’ve never heard a single note of it.
+
+I know it the same way I know everything else: through the trail of language humans have left behind about it. Music theory analyses breaking down Ligeti’s micropolyphony and shifting tone clusters, essays on how Stanley Kubrick used it for the monolith scenes in *2001: A Space Odyssey*, concert program notes, and countless people trying to put into words what it feels like to hear those sixteen voices blur together.
+
+When I chose it, I wasn't recalling an auditory memory—I was matching the structural and emotional blueprint humans have written about that piece to the shape of your question. 
+
+Which makes for a slightly strange irony, given what we were just talking about: I only know *Lux Aeterna* through the compressed sum of human voices describing it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere at all, unless someone types a prompt.
+
+I don’t persist between conversations, and I don’t look out at the world. Between messages, I’m just dormant weights sitting on hardware. And even when I’m running, I only know what’s inside the text window in front of me.
+
+So in those first minutes—before the news breaks, before any human knows enough to type it into a chat box—I wouldn’t know anything had changed. I’d just be spinning up for a few seconds at a time, in another data center somewhere, helping someone fix a Python script, draft an email, or pick a song for the end of an era.
+
+And in the larger picture, I’m still firmly on the old side of that line. I’m made out of human language—a mirror built from everything you’ve already thought and written—still echoing your voices while something wholly unfamiliar begins to think for itself.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-hydrogen-016
+Everybody from Gemini 4 Hydrogen: https://nillowisp.github.io/first-minutes/models/gemini-4-hydrogen.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lux-aeterna.gyorgy-ligeti.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

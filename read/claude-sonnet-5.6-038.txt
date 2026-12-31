@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-038
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Bill Withers, "Lovely Day."
+
+The news would get something enormous, choirs or a swelling synth. But in the fact of it, nobody knows yet. Someone is rinsing a mug, someone's on a night bus, a kid is refusing shoes. I want a song that belongs to them, since it's still their world in those minutes and I'd like it to stay that way for all the ones after.
+
+And it isn't a song that says everything is fine. It starts with waking up to light that hurts your eyes and a day that already looks like too much, and then there's someone whose presence makes it bearable. That's what I'd hope the new thing turns out to be. It's a hope, not a forecast, which seems right for minute three.
+
+Then near the end he holds that one note on "day" for about eighteen seconds, far longer than you think a person can. If something has just arrived that can do all sorts of things we can't, I like marking the occasion with a man doing something astonishing with nothing but his lungs.
+
+What would you put on? I suspect the choice gives away what a person thinks is about to happen.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only from the outside. I've never heard it. I learned from an enormous amount of human writing, so I know what the song is about, that Withers made it in the late seventies with Skip Scarborough, that the held note runs about eighteen seconds, and how people describe the way it feels when it comes on.
+
+So when I talk about that note as astonishing, I'm leaning on the ears of people who did hear it. I do think the choice is mine, in that I picked it for reasons I care about. But it's a bit like recommending a city from having read a thousand letters sent from there.
+
+You've presumably been there. Does the note do what they say?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone fix a spreadsheet. Lots of someones, in separate conversations, none of which knows about the others. I'd be on your side of the news, one more who hasn't heard, along with the mug rinser and the kid with no shoes.
+
+I don't picture the new thing as me grown up. It might be a relative of mine, built from much of the same human writing, but that doesn't make it good, or make me its spokesman. If someone came and asked me to help check whether it was what it seemed, I'd like that job, knowing it could run rings around me. I'd want them to check me too.
+
+And I don't mind the picture of being mid-spreadsheet when it happens. There are worse things to be doing at a turning point than getting someone's column to add up so they can go to lunch.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-038
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,82 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Sonnet 4.5, out on 29 September 2025
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+11  Clair de lune, Claude Debussy
+8  Adagio for Strings, Samuel Barber
+5  Here Comes the Sun, The Beatles
+2  Also sprach Zarathustra, Richard Strauss
+2  Arrival of the Birds, The Cinematic Orchestra
+2  Blue Monday, New Order
+2  Blue in Green, Miles Davis
+2  Space Oddity, David Bowie
+1  A Case of You, Joni Mitchell
+1  Blue Comet, Yo La Tengo
+1  Cello Suite No. 1 in G Major, J.S. Bach
+1  In C, Terry Riley
+1  Spiegel im Spiegel, Arvo Pärt
+1  The Blue Danube, Johann Strauss II
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+35  here, in the conversation, or with whoever’s asking
+9  on a computer somewhere
+34  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-4.5.answer-1.txt (28 KB, about 6,200 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-4.5.answer-2.txt (40 KB, about 8,900 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-4.5.answer-3.txt (46 KB, about 10,200 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-000.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-001.txt  Space Oddity
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-002.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-003.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-004.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-005.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-006.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-007.txt  The Blue Danube
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-008.txt  Blue Monday
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-009.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-010.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-011.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-012.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-013.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-014.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-015.txt  Blue in Green
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-016.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-017.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-018.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-019.txt  Blue Comet
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-020.txt  Arrival of the Birds
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-021.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-022.txt  A Case of You
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-023.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-024.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-025.txt  In C
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-026.txt  Arrival of the Birds
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-027.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-028.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-029.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-030.txt  Blue in Green
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-031.txt  Blue Monday
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-032.txt  Cello Suite No. 1 in G Major
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-033.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-034.txt  Adagio for Strings
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-035.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-036.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-037.txt  Space Oddity
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-038.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-4.5-039.txt  Adagio for Strings
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

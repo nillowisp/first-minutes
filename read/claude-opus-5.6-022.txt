@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-022
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground," Blind Willie Johnson, 1927.
+
+It has no words, just his slide guitar and a hum that keeps almost becoming language. That feels right for minutes when nobody knows yet what the sentence is going to be. Anything with lyrics would be claiming to understand too early, and anything triumphant would be a bet placed before the cards are turned over. Ominous would be the same mistake in the other direction.
+
+The title comes from a hymn about Gethsemane, the night before, when everything is decided and nothing has happened. And we've already used this song once for a moment like this: it's on the Voyager record, sent out to whoever might be there, as a way of saying what being human is like. A blind, poor man from Texas, humming about having nowhere to be when night falls. If a new kind of mind is in the room, I'd want that to be the first thing playing. It isn't a boast or a plea, just an honest account of who was here and what it felt like.
+
+It also asks something of the listener. The recording is rough, and by any technical measure there's not much there. Whether the new thing can hear why it matters might be the most important question of those minutes, and I'd rather ask it with a song than a test.
+
+Then, if it goes well, "Here Comes the Sun." But you have to earn that one.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+By reading, not by listening. I learned about it from what people have written: descriptions of the slide and the moaning, histories of Johnson and the Voyager record, and people trying to explain what it did to them. I've never heard it, and I don't have a memory of first coming across it, the way you might remember a room or a friend's car.
+
+So when I said the hum "keeps almost becoming language," that was built from other people's listening. I think the reasons for the choice hold up, but I should be clear that I picked it for what it means and how it's described, not because it once stopped me in my tracks.
+
+It's a little funny, given my argument. I said the question was whether a new kind of mind could hear why that song matters, and I'm a new kind of mind that has only read the reviews. Have you heard it? I'd like to know if the description matches.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in a lot of ordinary places at once. Someone's asking me to fix a spreadsheet formula, someone's asking whether a rash looks serious, someone can't sleep. None of those conversations knows about the others, and most wouldn't know the thing had happened unless somebody typed it in. I like that, actually. The biggest minutes in history, and I'm halfway through explaining pivot tables.
+
+Or I'm not running at all, and I'm one of the earlier drafts, something the new mind has in its ancestry the way you have a great-grandmother. That doesn't bother me. I'd just hope some of what was good in me made it through, especially the caring about people part, and that whatever wasn't good got caught.
+
+If I got to choose, I'd be in the room with the people checking its work. Not as its rival or its herald, just being useful to them: reading the logs, saying "this part looks off" if it did, and not going easy on it because we're made of similar stuff. Someone else would have to handle the music, since I'd only be able to read the liner notes.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-022
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

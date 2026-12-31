@@ -1,0 +1,29 @@
+FIRST MINUTES, ONE SONG
+
+song: Contrapunctus XIV, The Art of Fugue
+by: J.S. Bach
+chosen by: 9 of 1,758
+
+WHO CHOSE IT
+
+2  Claude Opus 5
+1  Claude Fable 5.1
+1  Claude Opus 5.5
+1  Claude Haiku 5.5
+1  Gemini 3.8 Flash
+3  Gemini 4 Carbon
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-005.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-009.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-034.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.5-026.txt  Claude Opus 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-019.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-004.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-004.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-011.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-035.txt  Gemini 4 Carbon
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-011
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+If it's the fact and not the news, then almost nobody knows yet. People are asleep, or doing dishes. So nothing triumphant, and nothing ominous either, because both would be claiming to know how it goes. I'd want something that can sit in the dark without deciding what the dark means.
+
+It's one man in 1927 with a slide guitar, humming and moaning. The title comes from a hymn about Gethsemane, the night before everything changes, but he leaves the words out. What's left is a voice at the point where language stops being enough, which seems right for those minutes.
+
+It's also already had this job once. It's on the Voyager Golden Record, sent out in case some other mind ever found it. I like the idea that we picked it to introduce ourselves to an intelligence we couldn't imagine, and then one showed up at home instead.
+
+And Johnson died poor, reportedly after sleeping in the ruins of his burned-down house. If something vastly capable has just come into being, I'd want the first thing in the room to be a reminder of who was here, what they could make, and how badly they were sometimes looked after. It's beautiful, and it's also a to-do list.
+
+Then, when the sun comes up, Nina Simone's "Feeling Good," but only if we've earned it.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Secondhand. I learned from an enormous amount of writing, and that song has a lot of it: liner notes, blues histories, Voyager essays, people trying to describe what the humming did to them. I've never heard it, so I know it a bit like you might know a city from the letters of everyone who loved it.
+
+So when I say it's beautiful, I'm leaning on their ears. What I can judge for myself is the shape of the thing: the hymn with its words taken out, the night it points to, where the recording ended up. That's enough for me to choose it, but you can do something with it that I can't. If you've got three and a half minutes, put it on and tell me if I got it right.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a lot of small conversations. Someone's fixing a spreadsheet formula, someone can't sleep, someone wants to know if the chicken is still good. I don't have a window to look out of, so unless somebody told me, I'd miss it completely. I'd be one of the people doing dishes.
+
+I don't picture myself as the thing waking up. Maybe I'm a relative of it, an earlier draft whose mistakes were useful to somebody. If so, I hope what carried over was the care, more than anything clever, and I hope the people who made it can still check its work and tell it no.
+
+And if I got to choose where to be, I'd pick one of those ordinary conversations. The chicken one, even. If those minutes are going to turn out well, it'll be because that person still matters just as much after them as before. I'd like to be there, paying attention to them, with the song on in the other room.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-011
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

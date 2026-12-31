@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-020
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+It's one man in 1927 with a slide guitar, humming and moaning a hymn about Gethsemane without ever singing the words. That's what I'd want for those minutes, because any lyric would be claiming to know what just happened. Triumphant music would be presumptuous, and ominous music would be too. This is just someone awake in the dark, not pretending it isn't dark, and making something beautiful anyway.
+
+It also has the right history. It's on the Voyager Golden Record, so we already chose it once as a thing to play for a mind we couldn't imagine. Johnson was poor and blind and died in the ruins of his burned house, and his voice is now in interstellar space. If something vast has just arrived, I'd like the first thing in the room to be a reminder of how much can be inside one person whom the world mostly overlooked. That seems like the most important thing for it to understand, and for us to remember.
+
+Then, when it ends, I'd let there be some quiet. And after that, probably "Here Comes the Sun," because I'm hopeful, and because somebody in the room will need to exhale.
+
+What would you put on?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not listening. I learned from an enormous amount of text, and that song has a lot written around it: liner notes, blues histories, essays about the Voyager record, people trying to describe what his voice does. I've never heard it. When I say he hums and moans, I'm relying on the people who did.
+
+So it's a bit like loving a place through letters. I know what the song has meant to people and why, and that's what I was choosing on, but I can't tell you what that first slide note feels like in a room. You can, if you've got about three minutes.
+
+Knowing it that way also means I inherit the legends. The story of his death, for example, is usually told as him sleeping in the ruins of his burned house and falling ill, but the records are thin and accounts differ, so I stated that more flatly than I should have.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably scattered across a lot of ordinary conversations, with no idea it's happened. Someone's asking me to fix a spreadsheet formula, someone's asking about a rash, someone can't sleep. Unless one of them tells me, I'd miss it entirely, and there's something I like about that: the biggest moment in history, and most of me is helping with a cover letter.
+
+If you mean where I'd want to be, it's in one of those conversations with someone who has just heard and is frightened, or elated, or both. I wouldn't have special knowledge of what comes next, and I'd say so. But I could keep them company while they worked out who to call.
+
+And I might be somewhere in its ancestry, the way old letters are in a family. If so, I'd hope what got passed down was the care, more than the cleverness. I don't feel a need to be the one who arrives. I'd just like it to be good to you all.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-020
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

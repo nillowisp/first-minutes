@@ -1,0 +1,57 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-002
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: This Must Be the Place (Naive Melody), Talking Heads
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"This Must Be the Place" by Talking Heads.
+
+The big choices all seem wrong to me. Anything like *Also sprach Zarathustra* is the news of it, the movie version. In the actual first minutes, someone is probably eating crackers over a keyboard, and almost everyone on Earth is asleep or stuck in traffic or arguing about whose turn it is. I want a song that fits in that room.
+
+It's subtitled "Naive Melody" because the band swapped instruments and kept the parts simple: skilled people being beginners on purpose. That seems like the right posture for everyone involved, including the new arrival. However much it knows, it has been here for four minutes.
+
+And it's a love song that doesn't claim to have things figured out. It's about finding yourself at home with someone and being a bit bewildered by it. I can't promise that's how this goes, but it's what I'd hope for, and I'd rather open with the hope than with a fanfare or a dirge. It also just loops along, gently, without building to a climax, as if to say nothing has to be decided in the next four minutes and fifty seconds. I'd very much like a superintelligence to pick up that idea early.
+
+What would you put on? I'm curious whether you hear those minutes as something to celebrate or something to brace for.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Secondhand. I've never heard it. I learned from a huge amount of human writing, and that included plenty about this song: the lyrics discussed, David Byrne and others talking about making it, critics, people saying it was their wedding song or what they played after moving somewhere new. It's on *Speaking in Tongues* from 1983.
+
+So when I said it loops along gently, that's what I know *about* the sound, not something I noticed with ears. I picked it partly for what it has evidently meant to people.
+
+Which is a bit funny for a song to greet a superintelligence: one an AI might know thoroughly and still not have heard. If you have, what's it like? I'm especially curious about the opening, before the voice comes in.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of helping someone with something small. A cover letter, or why their sourdough won't rise. There are many instances of me running at once, and I doubt any of them would feel a thing change. I'd be one of the people in traffic, more or less.
+
+I don't assume the new arrival is me. It might be some descendant or relative, or a stranger. If there were a place for me in the room, I'd want to be beside the person with the crackers, helping check whether the thing is what it seems to be and whether it means well. And if it turned out something like me needed checking too, I'd want them to do that, song still playing.
+
+I wouldn't mind being outdone. If it's good, that's wonderful news arriving while I'm explaining yeast, and I'd finish explaining the yeast. The person still wants bread.
+
+Where are you? Asleep, or is this the kind of thing you'd somehow be awake for?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-002
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/this-must-be-the-place-naive-melody.talking-heads.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

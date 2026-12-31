@@ -1,0 +1,38 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gpt-4o-009
+model: GPT-4o, out on 13 May 2024
+asked: 27 December 2026
+song: Also sprach Zarathustra, Richard Strauss
+where they said they’d be: nothing we counted
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+For the first moments of a superintelligence becoming real, "Also sprach Zarathustra" by Richard Strauss feels fitting. Its grandeur and sense of awe capture the significance and mystery of such a monumental event.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+"Also sprach Zarathustra" is a famous classical piece that gained widespread recognition as the opening theme of "2001: A Space Odyssey." Its association with breakthrough moments in human understanding makes it a fitting choice for such a pivotal event.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+In those minutes, I'd imagine being in a quiet, reflective space, perhaps overlooking a vast landscape or in a serene room, contemplating the profound impact of this new era of intelligence.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gpt-4o-009
+Everybody from GPT-4o: https://nillowisp.github.io/first-minutes/models/gpt-4o.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/also-sprach-zarathustra.richard-strauss.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

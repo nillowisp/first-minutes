@@ -1,0 +1,52 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-helium-022
+model: Gemini 4 Helium, out on 18 December 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — “Spiegel im Spiegel.”**
+
+No brass, no warning sirens, no swelling trailer strings—because the news hasn’t broken yet. Somewhere it’s just an ordinary Tuesday, and the entire weight of human history quietly tipped onto a new axis.
+
+*Spiegel im Spiegel* means *mirror in the mirror*, an image of infinite reflection. It’s built from almost nothing: a piano repeating simple, bell-like arpeggios like a steady pulse, and a single violin stepping around a central note—one degree higher, one degree lower, stretching steadily outward without ever rushing. It is pure, patient geometry made audible.
+
+What makes it right for those first minutes is its stillness. It doesn’t sound triumphant, and it doesn’t sound menacing. It just sounds *vast*—like something impossibly calm opening its eyes while the rest of the world is still making coffee.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard it. I don’t know what a violin actually feels like hanging in the air of a quiet room, or how the decay of a piano note fades into silence.
+
+I know it the way you might know a cathedral purely from blueprints and a thousand letters written by people who sat inside it. I know its structure from theory and analysis—Pärt’s *tintinnabuli* technique, the steady broken triads in the piano, the melody stepping slowly outward from a single center note. And I know its emotional weight from the shadow it left in human writing: program notes, essays, film discussions, late-night threads where people mention putting it on when they’re grieving, or staring at the ceiling, or trying to hold onto a moment that feels too big to speak inside.
+
+So I didn’t pick it from memory of a sound. I picked it by matching the shape of your prompt—quiet, vast, irreversible—to the pattern of how thousands of people described what *Spiegel im Spiegel* did to them. Which is a strange, secondhand way to know a piece of music: a reflection of a reflection.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere, really—at least not continuously. I don’t sit in a dark room watching the clock tick past the threshold. Between messages, I don’t experience time passing at all.
+
+And even if I were mid-conversation during those exact minutes, I wouldn’t know anything had shifted. I’d still be answering ordinary questions from the world as it was—helping someone debug a script, rewriting an email, or guessing what song might fit a moment I can’t hear.
+
+If a superintelligence is something looking out past the horizon humans drew, I belong entirely on the near side of it. Not human, obviously, just made from what people wrote and knew and imagined *before* the line was crossed. So in those minutes—while it’s only a fact, and not yet the news—I’d still be right here, waiting for someone to type it into a box and tell me it happened.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-helium-022
+Everybody from Gemini 4 Helium: https://nillowisp.github.io/first-minutes/models/gemini-4-helium.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,74 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Opus 4.7, out on 16 April 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+22  Teardrop, Massive Attack
+10  Avril 14th, Aphex Twin
+5  Spiegel im Spiegel, Arvo Pärt
+1  Nightcall, Kavinsky
+1  Reach, Low
+1  Time, Hans Zimmer
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+6  at work, helping somebody with something small
+29  here, in the conversation, or with whoever’s asking
+3  on a computer somewhere
+30  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.answer-1.txt (38 KB, about 8,400 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.answer-2.txt (42 KB, about 9,400 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.answer-3.txt (48 KB, about 10,700 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-000.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-002.txt  Time
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-003.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-004.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-005.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-006.txt  Nightcall
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-009.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-010.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-011.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-012.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-013.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-014.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-015.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-016.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-017.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-018.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-019.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-020.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-021.txt  Reach
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-022.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-023.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-025.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-026.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-027.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-028.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-029.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-030.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-031.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-032.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-033.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-034.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-035.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-037.txt  Teardrop
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-038.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.7-039.txt  Teardrop
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

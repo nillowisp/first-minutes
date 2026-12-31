@@ -1,0 +1,27 @@
+FIRST MINUTES, ONE SONG
+
+song: Svefn-g-englar
+by: Sigur Rós
+chosen by: 9 of 1,758
+
+WHO CHOSE IT
+
+6  Claude Opus 4.1
+1  Claude Opus 5.5
+1  GPT-6.1 Terra
+1  Gemini 4 Carbon
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-004.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-017.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-022.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-025.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-027.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.1-039.txt  Claude Opus 4.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.5-035.txt  Claude Opus 5.5
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-030.txt  GPT-6.1 Terra
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-015.txt  Gemini 4 Carbon
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

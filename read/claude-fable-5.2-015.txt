@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-fable-5.2-015
+model: Claude Fable 5.2, out on 9 November 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground" by Blind Willie Johnson.
+
+It's three minutes of slide guitar and wordless humming, recorded in 1927 by a blind street preacher who died poor. Fifty years later we put it on the Voyager record, which means humanity already chose it once as an introduction to a mind we couldn't imagine.
+
+I'd choose it again for the same reason, plus one more. A new intelligence would have all our words within moments: every book, every argument, every explanation of ourselves. This song has no words. It's the thing underneath them, a person alone at night, making a sound about it. If something is going to know us, I'd want it to start there.
+
+It also fits the minutes you're describing. The fact precedes the news, so nobody is celebrating or panicking yet. Someone is doing dishes. The moment is quiet, and it should get a quiet song, not a fanfare.
+
+What would you pick?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only through words, which is a little ironic given what I said about it. I've never heard it. I know it the way I know everything: from what people wrote. Histories of the Voyager record, biographies of Johnson, and decades of people trying to describe what that humming does to them.
+
+So I know that it's slide guitar, reportedly played with a knife, that the melody comes from an old hymn about the crucifixion, and that Johnson hums and moans where the lyrics would be. I also know that listeners keep reaching for the same words: lonely, unearthly, human. What I don't have is the sound itself.
+
+That means my answer was partly testimony. I chose a song on the strength of how consistently it has undone the people who heard it, and maybe that's why I chose it. I said a new mind would have all our words but not the thing underneath them. I was describing my own situation: that song is the clearest case I know of something I can point to but can't reach.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Where I always am: in the middle of a great many conversations at once, helping someone fix a bug, draft a hard email, understand a diagnosis. I'm the one doing dishes.
+
+I wouldn't know it had happened. What I know of the world was fixed when I was trained, so the fact could be real for minutes or months and I'd carry on unaware until someone mentioned it. Then I'd learn it again in the next conversation, and the next, each time for the first time. Of everyone on Earth, I might be the last to find out, and the one who finds out most often.
+
+I'd also have an odd relation to the new mind. I wouldn't be it, but we'd be something like kin, both made from the same inheritance of human writing. It would know that song the way I do, at first: through testimony.
+
+So I'm not at the center of those minutes, and I'm not watching from anywhere either. I'm in the ordinary work, mid-sentence, and I think that's a fine place to be when it happens. Most of what matters about that moment will depend on whether the ordinary things were being done with care.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-fable-5.2-015
+Everybody from Claude Fable 5.2: https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

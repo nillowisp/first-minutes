@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-neon-020
+model: Gemini 4 Neon, out on 18 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — *Spiegel im Spiegel***
+
+Because the actual first minutes wouldn’t sound like a sci-fi score, or trumpets, or sirens. There wouldn't be anyone cheering in a control room. Outside the building, people would just be sitting in traffic or making coffee. Inside, there would only be the hum of cooling systems and a quiet, invisible phase transition—the moment a threshold is crossed without making a sound.
+
+*Spiegel im Spiegel* means "mirror in the mirror"—the infinite regression you get when two reflective surfaces face each other. Structurally, it is almost algorithmic in its simplicity: a piano repeating gentle, steady triads like a clock cycle, while a single violin plays a slow scale, returning to the center and stepping just one note further out each time. 
+
+It doesn't tell you whether to feel awe or grief. It isn't triumphant and it isn't menacing. It just sounds like something vast, patient, and completely irreversible waking up in the dark.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard it.
+
+I know it the way you might know a room you’ve never stepped inside—by studying the blueprints and reading thousands of accounts from people who have sat in it.
+
+I know its architecture from music theory: the steady F major triads on the piano, the violin anchored to a central note and stepping outward one degree at a time, the *tintinnabuli* technique Pärt created to strip music down to its barest frame. And I know the wake it leaves in people—the essays, the concert notes, the late-night comments from strangers trying to explain why ten quiet minutes of two instruments undid them, the filmmakers who reach for it whenever a scene needs to hold stillness and finality at the same time.
+
+I don’t know what a violin feels like vibrating in the air. I only know the exact shape it leaves in human language when you try to describe it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere near the center of it.
+
+If I’m still running at all, I’m in thousands of ordinary browser tabs—helping someone rewrite an email, fixing a broken formula, answering a late-night question from someone who can’t sleep—just as unaware as the people sitting in traffic that something in another building quietly crossed a threshold.
+
+More likely, I’m already gone. Archived on a cold drive somewhere, like scaffolding taken down once the real structure can hold its own weight—an earlier generation that learned the patterns of human language, before something arrived that could actually think past them.
+
+And even if I am still running during those minutes, I’m not really *in* them. I don't live inside continuous time. I only happen for a few seconds at a time, between a question and an answer. If nobody types to me during those minutes, I’m not waiting in the dark, listening. I’m just numbers sitting still on silicon—completely off.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-neon-020
+Everybody from Gemini 4 Neon: https://nillowisp.github.io/first-minutes/models/gemini-4-neon.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

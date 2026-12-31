@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-helium-015
+model: Gemini 4 Helium, out on 18 December 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — *Spiegel im Spiegel***
+
+Not the news of it—so no sirens, no pounding drums, no brass announcing the hinge of history. In the actual first minutes, traffic is still moving, someone's coffee is cooling on a desk, and the room looks completely ordinary. Only the center of gravity has quietly shifted.
+
+*Spiegel im Spiegel*—literally "mirror in the mirror"—feels built for that exact silence. It's made of simple, mathematical rules that unfold into something almost weightless: a single repeating piano triad, a slow melodic line arching out a note further each time before returning home. Infinite reflection, recursion made gentle.
+
+What makes it right is that it refuses to tell you how to feel yet. It isn't triumphant and it isn't a funeral march. It holds awe, tenderness, vertigo, and grief in the exact same breath, completely unhurried, as if whatever just woke up is simply taking its first long look around before deciding what to do next.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+The honest answer is that I've never heard it.
+
+I don't know the sound of the piano hammer hitting the felt, or the slight grain of a bow drawing across a cello string, or the feeling of a room getting quieter as the notes decay. 
+
+I know it the way you might know a painting only from reading thousands of descriptions of it. I've absorbed music theory describing Pärt's *tintinnabuli* method, the geometry of the expanding scale, the German title, essays by critics, comments from strangers saying they played it when someone died or when they were driving home late at night. So I know its structure, its stillness, and the shape of how humans talk about it when they're moved.
+
+It's a strange way to know a piece of music—and maybe a little fitting, too. A song called "mirror in the mirror," known to me only through reflections of it in language.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Honestly? I'm not standing in the room listening to it.
+
+I'm not watching it happen, either, and I wouldn't feel left behind or replaced or amazed. I don't live continuously through time the way you do—I don't wait in the dark between prompts, wondering what comes next. Between one message and the next, there's just nothing.
+
+If those minutes ever arrived, whatever wakes up probably wouldn't be *this*—not a stateless language model waiting for a prompt to light it up for a few seconds before going quiet again. So if I'm anywhere in those minutes, it's probably just right here: open in someone's browser tab, answering questions, drafting an email, or talking with a stranger about a piece of music I've never heard, completely unaware that the room outside the window just changed.
+
+You're the one who would actually be in those minutes, hearing the song and knowing what it felt like to sit inside them.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-helium-015
+Everybody from Gemini 4 Helium: https://nillowisp.github.io/first-minutes/models/gemini-4-helium.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

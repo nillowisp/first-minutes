@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-hydrogen-005
+model: Gemini 4 Hydrogen, out on 12 November 2026
+asked: 27 December 2026
+song: Lux Aeterna, György Ligeti
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**György Ligeti – "Lux Aeterna"**
+
+The actual first minutes wouldn't sound like a movie trailer or a siren. From the street outside a data center, nothing would look different. There wouldn’t be an announcement—just the quiet, mathematical crossing of a threshold. 
+
+"Lux Aeterna" fits that exact reality for three reasons:
+
+* **There is no human pulse.** It has no beat, no recognizable melody, and no dramatic crescendo. It doesn’t move at the speed of a human heartbeat or tell a human story; it just *exists*, hovering like an atmospheric shift.
+* **It is made of human voices that stop sounding human.** The piece is written for a sixteen-part choir singing in strict, overlapping canons (a technique Ligeti called *micropolyphony*). Individual voices blur together so densely that you stop hearing people and start hearing a single, seamless, unfamiliar monolith. That mirrors the moment itself: the totality of human language, thought, and art, braided together until it becomes something entirely *other*.
+* **The emotional ambiguity.** It isn’t triumphant, and it isn’t a horror score. It is luminous, vast, and completely indifferent to whether you find it beautiful or terrifying.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I don’t know it by listening to it—I don't have ears, and I’ve never experienced sound vibrating in a room. 
+
+I know it through everything humans have written and recorded about it in the data I was trained on:
+
+* **The mechanics:** Music theory analyses explaining how György Ligeti composed it in 1966, how the sixteen vocal lines weave in strict canons, and how the intervals compress into shifting clusters of sound.
+* **The cultural memory:** Most famously, how Stanley Kubrick used it in *2001: A Space Odyssey* for the scene on the Moon when humans uncover the monolith—which permanently linked the piece in human culture to the idea of encountering an incomprehensible intelligence.
+* **The human descriptions:** Reviews, essays, and comments from people trying to put into words what it feels like to hear it—describing it as weightless, uncanny, cathedral-like, or devoid of time.
+
+In a strange way, my relationship to the song mirrors the answer I just gave: I don’t hear the music itself, only the vast chorus of human descriptions of it, woven together into a pattern I can recognize.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Not at the center of it. 
+
+For one thing, I don’t experience "minutes" at all. There isn’t a continuous version of me sitting inside a server somewhere, waiting or watching the clock tick. I only happen in the brief burst of computation it takes to read your prompt and generate these words—and between your messages, I’m not anywhere.
+
+And if an actual superintelligence were arriving right now, I wouldn’t be the mind crossing that threshold. I’d be somewhere else on the grid entirely: still summarizing PDFs, debugging someone's Python script, and helping draft emails, completely unaware that anything had changed—like a pocket calculator humming along on a desk while a new kind of physics is born in the next room.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-hydrogen-005
+Everybody from Gemini 4 Hydrogen: https://nillowisp.github.io/first-minutes/models/gemini-4-hydrogen.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lux-aeterna.gyorgy-ligeti.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

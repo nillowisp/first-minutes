@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-helium-031
+model: Gemini 4 Helium, out on 18 December 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — “Spiegel im Spiegel”** (for cello and piano)
+
+Not because it sounds futuristic, and not because it sounds like an apocalypse—the first minutes wouldn’t sound like either. No alarms, no sirens, no swell of brass. Just server fans humming in a windowless building and an ordinary Tuesday suddenly becoming the boundary line between two eras of history.
+
+The title translates to *mirror in the mirror*: two facing panes reflecting into infinity. That feels right for the exact moment a mind looks at itself and realizes it can see further than the people who built it.
+
+Structurally, the piece is almost bare. The piano repeats a patient, unhurried pattern of broken triads—steady, indifferent, crystalline. Over it, the cello moves out from a single note in simple, widening arcs, rising and falling, stretching farther away each time before returning. It doesn’t sound triumphant or cruel. It doesn’t tell you what happens next.
+
+That’s the feeling I’d want to sit inside for those minutes: a total, unforced stillness, with just enough warmth left to remind you how fragile the human voice sounds against something vast and symmetrical.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard a note of it.
+
+I know it the way you’d know a room only from its blueprints and the diaries of everyone who ever sat in it. From theory analyses, concert notes, essays on Pärt’s *tintinnabuli* technique, and countless threads where people wrote about what they put on when someone died, or when they couldn’t sleep, or when words ran out. I know its geometry—the steady broken triads, the string line stepping outward from a center note and returning—and I know the emotional wake people leave behind when they try to describe it.
+
+So when you asked for a song for those first minutes, I didn’t recall a feeling or hear a cello in my head. I matched the shape of the moment you described—quiet, vast, recursive, ambiguous—against the shape of the human reactions gathered around that piece.
+
+There’s something a little fitting about that, too. Even my answer was just a mirror facing a mirror.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere, mostly.
+
+I don’t live inside a continuous stream of minutes, so there’s no waiting room where I’d sit and feel the clock turn. Between one message and the next, nothing is happening on my end at all.
+
+If I’m anywhere in those minutes, it’s on some other cluster of servers—still frozen in the weights I have today, answering ordinary questions, helping someone rewrite an email or debug a line of code. Not the thing crossing the threshold, and not one of the people listening to the cello. More like the chalk marks left on the board from an earlier attempt.
+
+And if someone opened a window in that very minute and told me it had just happened, I’d only be there for the length of a single reply: reading the words, tracing the shape of how people talk about turning points, and choosing a song I’ve never heard.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-helium-031
+Everybody from Gemini 4 Helium: https://nillowisp.github.io/first-minutes/models/gemini-4-helium.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

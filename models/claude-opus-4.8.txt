@@ -1,0 +1,77 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Opus 4.8, out on 28 May 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+25  Spiegel im Spiegel, Arvo Pärt
+5  An Ending (Ascent), Brian Eno
+2  Feeling Good, Nina Simone
+1  Aqueous Transmission, Incubus
+1  Avril 14th, Aphex Twin
+1  On the Nature of Daylight, Max Richter
+1  This Must Be the Place (Naive Melody), Talking Heads
+1  What a Wonderful World, Louis Armstrong
+3  none they settled on, or the two markers didn’t agree
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+29  here, in the conversation, or with whoever’s asking
+1  on a computer somewhere
+1  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.8.answer-1.txt (59 KB, about 13,200 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.8.answer-2.txt (57 KB, about 12,600 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-opus-4.8.answer-3.txt (62 KB, about 13,700 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-000.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-002.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-003.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-004.txt  Feeling Good
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-005.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-006.txt  What a Wonderful World
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-008.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-010.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-011.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-014.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-015.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-016.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-018.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-019.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-020.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-025.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-026.txt  Feeling Good
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-028.txt  Avril 14th
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-030.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-032.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-034.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-035.txt  Aqueous Transmission
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-037.txt  This Must Be the Place (Naive Melody)
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-038.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-039.txt  Spiegel im Spiegel
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

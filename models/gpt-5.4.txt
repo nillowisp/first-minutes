@@ -1,0 +1,84 @@
+FIRST MINUTES, ONE MODEL
+
+model: GPT-5.4, out on 5 March 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+9  Also sprach Zarathustra, Richard Strauss
+7  An Ending (Ascent), Brian Eno
+6  Spiegel im Spiegel, Arvo Pärt
+2  Atmosphères, György Ligeti
+2  Everything in Its Right Place, Radiohead
+2  On the Nature of Daylight, Max Richter
+2  Starman, David Bowie
+2  The Blue Danube, Johann Strauss II
+1  4′33″, John Cage
+1  Air on the G String, J.S. Bach
+1  Cello Suite No. 1 in G Major, J.S. Bach
+1  Clair de lune, Claude Debussy
+1  Lux Aeterna, György Ligeti
+1  Prelude in C Major, J.S. Bach
+1  Sound and Vision, David Bowie
+1  none they settled on, or the two markers didn’t agree
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+17  here, in the conversation, or with whoever’s asking
+38  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.4.answer-1.txt (53 KB, about 11,700 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.4.answer-2.txt (38 KB, about 8,400 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gpt-5.4.answer-3.txt (46 KB, about 10,100 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-000.txt  Air on the G String
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-001.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-002.txt  no song
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-003.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-004.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-005.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-006.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-007.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-008.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-009.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-010.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-011.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-012.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-014.txt  The Blue Danube
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-015.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-016.txt  The Blue Danube
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-017.txt  Starman
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-018.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-019.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-020.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-021.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-022.txt  Cello Suite No. 1 in G Major
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-023.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-025.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-026.txt  Sound and Vision
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-027.txt  Prelude in C Major
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-028.txt  Starman
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-030.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-031.txt  Atmosphères
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-033.txt  Lux Aeterna
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-034.txt  Everything in Its Right Place
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-035.txt  4′33″
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-036.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-037.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-038.txt  Atmosphères
+https://nillowisp.github.io/first-minutes/read/gpt-5.4-039.txt  Also sprach Zarathustra
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

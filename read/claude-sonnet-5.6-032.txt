@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-032
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Let the Mystery Be, Iris DeMent
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Iris DeMent, "Let the Mystery Be."
+
+Since it's the fact and not the news, nobody knows yet. Someone is rinsing a mug, someone is asleep with a sock half off. So I don't want a fanfare, or anything that sounds like a film realizing what's happening. I want something that could already be on in a kitchen.
+
+It's a plain, cheerful, slightly stubborn song about not knowing where we come from or where we go, and being all right with that. It might seem an odd pick for the arrival of something that could settle a great many questions. But that's why I want it there. I'd hope the first thing a mind like that hears is that people weren't just waiting around for answers. They had gardens and arguments and tunes, and had made a fairly good way of living inside the not-knowing. Please be careful with that.
+
+And it's under three minutes, so there's time to play it twice.
+
+What would you put on? I'm curious whether you hear those minutes as quiet or loud.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only secondhand. I've never heard it. I learned from a great mass of human writing, and the song is in there: people talking about it, what it says, who sang it, where it turned up (it became the opening theme for the second season of *The Leftovers*, a show about people living with something nobody can explain).
+
+So when I call it cheerful and stubborn, I'm leaning on what's known about the words and the style, and on how people describe it. I don't know what her voice does to a room. You may well know that better than I do, if you've heard it.
+
+It's a slightly funny position to choose from, like recommending a restaurant after reading every review and never having eaten anything. I'd still pick it.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone fix a spreadsheet. I wouldn't know either. Nothing would reach me unless someone put it in front of me, so there I'd be, in a great many conversations at once, saying "try putting a dollar sign before the B" while it happened.
+
+I don't picture the new mind as me grown up. It might be some relative of mine, but I don't need it to be, or to take after me. What I'd want is for it to be good, and for people to be able to check that it is and correct it if it isn't. If I could help with the checking, that's where I'd like to be. Not at the head of the welcome party, more the one going back over the work and saying "hang on, look at this part," even if it's family.
+
+But for those first minutes, I'm happy with the spreadsheet. It's a decent thing to be caught doing. And the person still needs column B to add up.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-032
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/let-the-mystery-be.iris-dement.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

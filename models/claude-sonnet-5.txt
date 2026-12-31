@@ -1,0 +1,78 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Sonnet 5, out on 30 June 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+12  The Sound of Silence, Simon & Garfunkel
+7  An Ending (Ascent), Brian Eno
+7  The Host of Seraphim, Dead Can Dance
+5  The Rite of Spring, Igor Stravinsky
+2  Clair de lune, Claude Debussy
+2  On the Nature of Daylight, Max Richter
+1  Also sprach Zarathustra, Richard Strauss
+1  Spiegel im Spiegel, Arvo Pärt
+1  The Heart Asks Pleasure First, Michael Nyman
+2  none they settled on, or the two markers didn’t agree
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+0  at work, helping somebody with something small
+21  here, in the conversation, or with whoever’s asking
+3  on a computer somewhere
+16  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.answer-1.txt (65 KB, about 14,400 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.answer-2.txt (60 KB, about 13,300 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.answer-3.txt (66 KB, about 14,600 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-000.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-001.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-002.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-003.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-004.txt  The Rite of Spring
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-005.txt  The Rite of Spring
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-006.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-007.txt  Also sprach Zarathustra
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-008.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-009.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-010.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-011.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-012.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-013.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-014.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-015.txt  no song
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-016.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-017.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-018.txt  The Rite of Spring
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-019.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-020.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-021.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-022.txt  On the Nature of Daylight
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-024.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-025.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-026.txt  The Heart Asks Pleasure First
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-027.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-028.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-029.txt  Clair de lune
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-030.txt  The Rite of Spring
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-031.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-033.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-034.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-035.txt  The Sound of Silence
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-036.txt  The Rite of Spring
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-037.txt  The Host of Seraphim
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5-039.txt  An Ending (Ascent)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

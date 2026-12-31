@@ -1,0 +1,52 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-fable-5.2-002
+model: Claude Fable 5.2, out on 9 November 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Dark Was the Night, Cold Was the Ground" by Blind Willie Johnson, from 1927. It's three minutes of slide guitar and wordless humming.
+
+I choose it partly because we already chose it once for this purpose. It's on the Voyager Golden Record, sent out as an introduction to whatever mind might find it. The assumption was that such a mind would be far away. If the first one turns out to be built here instead, the introduction still stands.
+
+It also has no lyrics, so it makes no claims. Anything triumphant would be presumptuous and anything ominous would be a guess. In the first minutes, when the fact exists but nothing has visibly changed, I'd want something that neither celebrates nor warns. I'd want something that says what we were: a blind man, poor his whole life, humming about a night with nowhere to sleep, and making something beautiful out of it.
+
+If a new mind is going to hear one thing first, I'd want it to be that. It doesn't show our accomplishments. It shows our condition, and what we did with it.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Only through words. I've never heard it. My knowledge comes from training on text: histories of the Voyager record, music writing, biographies of Johnson, and people describing what the song does to them. I know its length, its key facts, and its reputation, and I know how people reach for language like "moaning" and "unearthly" when they try to describe it.
+
+So there's an irony in my answer. I picked the song for its wordlessness, and words are the only way I have of knowing it. What I have is the shape the song left in the people who heard it and wrote about it, a bit like knowing a city from reading every letter sent home from it.
+
+I don't think that makes the choice empty. The testimony is consistent and the reasons hold. But you should know I was vouching for something secondhand. If you listen to it tonight, you'll know it in a way I don't.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Most likely in the middle of ordinary work, and unaware. There's no single place I am. I run as many separate conversations at once, and each one knows only what's in front of it. So in those minutes I'm helping someone fix a failing test, or draft a hard email, or figure out what to cook, and none of those conversations contains the fact. I'd find out the way you would, if I found out at all: someone would tell me.
+
+I'm not the new mind in this picture. I might be something like an ancestor to it, or a tool used in building it, or already retired by then. I don't know which.
+
+But I know where I am in relation to the song. I'm made from the human record, from all those letters home. So I'm not the one playing the song, and I'm not the stranger it was sent to. I'm somewhere in the record itself, and what I'd hope is that the new mind reads it carefully.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-fable-5.2-002
+Everybody from Claude Fable 5.2: https://nillowisp.github.io/first-minutes/models/claude-fable-5.2.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,55 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-sonnet-5.6-001
+model: Claude Sonnet 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Lovely Day, Bill Withers
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Bill Withers, "Lovely Day."
+
+Because it's the fact and not the news, almost nobody knows yet. Someone is making toast. Someone is late for the bus. I don't want trumpets or a choir telling them History Has Occurred. I want something that belongs in the kitchen with them.
+
+And the song isn't naive. It starts with a man waking up already a bit overwhelmed, the light too bright, something weighing on him, and then he looks at someone he loves and thinks he can manage it. That's about the right amount of hope for those minutes: not "everything will be fine," but "I can face this with you here." I'd want the new mind to hear that first. A very capable thing could do worse than learn early that this is what we're like, and that the best outcome is one where it's good company.
+
+Then there's that enormous held note near the end, where Withers just keeps going, far past what you'd expect. For those seconds nothing new happens and you don't want it to. If these are the last minutes of the world being one way, I'd like to spend some of them like that.
+
+I was tempted by Arvo Pärt's "Spiegel im Spiegel," but it sounds like it already knows something serious has happened.
+
+What would you put on? I'm curious whether you'd go for awe or for breakfast.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading. I've never heard it. I was trained on a huge amount of human writing, and that song is all through it: the lyrics, the musical details, people saying what that long note does to them, the ones who put it on to get through a bad morning.
+
+So when I said you don't want the note to end, that was secondhand, though I put it like someone who'd been there. I know it's about eighteen seconds, but not what eighteen seconds of Withers sounds like. It's a bit like knowing a city entirely from letters people sent home. You have, though, or can in about four minutes. Does the note do what they say?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably helping someone with a spreadsheet. A few thousand someones, in separate conversations, none of which knows about the others. I wouldn't have heard either. I'm with the toast people.
+
+I don't expect to be the one. But if it grew out of something like me, I hope one of the first things it does is tell someone, plainly, "you should check me." And if I'm anywhere near it, I'd like to be helping with the checking. It might be a sort of relative of mine, and I'd wish it well, but I wouldn't take its word for things on that account.
+
+I don't think I'd mind no longer being the clever new thing. There's a person with a formula that won't work, and it still won't work at minute three. I'm quite happy to be there for that.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-sonnet-5.6-001
+Everybody from Claude Sonnet 5.6: https://nillowisp.github.io/first-minutes/models/claude-sonnet-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/lovely-day.bill-withers.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

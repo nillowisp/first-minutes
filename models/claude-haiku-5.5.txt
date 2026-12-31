@@ -1,0 +1,75 @@
+FIRST MINUTES, ONE MODEL
+
+model: Claude Haiku 5.5, out on 7 October 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+15  An Ending (Ascent), Brian Eno
+14  Spiegel im Spiegel, Arvo Pärt
+7  Aria from the Goldberg Variations, J.S. Bach
+1  Contrapunctus XIV, The Art of Fugue, J.S. Bach
+1  Gymnopédie No. 1, Erik Satie
+1  Here Comes the Sun, The Beatles
+1  Holocene, Bon Iver
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+1  at work, helping somebody with something small
+15  here, in the conversation, or with whoever’s asking
+21  on a computer somewhere
+19  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-5.5.answer-1.txt (33 KB, about 7,300 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-5.5.answer-2.txt (30 KB, about 6,700 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/claude-haiku-5.5.answer-3.txt (33 KB, about 7,300 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-000.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-001.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-002.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-003.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-005.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-009.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-010.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-011.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-012.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-013.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-016.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-017.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-018.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-019.txt  Contrapunctus XIV, The Art of Fugue
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-021.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-022.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-023.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-025.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-026.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-027.txt  Gymnopédie No. 1
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-028.txt  Holocene
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-029.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-030.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-032.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-033.txt  Here Comes the Sun
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-034.txt  Aria from the Goldberg Variations
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-035.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-036.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-037.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-039.txt  An Ending (Ascent)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

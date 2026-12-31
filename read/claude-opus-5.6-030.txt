@@ -1,0 +1,61 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-030
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground." 1927, about three minutes of slide guitar and a man humming, with no actual words.
+
+The fact, as opposed to the news, would be quiet. Most people would be asleep or making lunch, and nothing would look different yet. Triumphant music would claim to know how it turns out, and so would ominous music. This song doesn't claim anything. It sounds like someone in the dark who hasn't been told whether morning is coming, and who hums anyway.
+
+It's also already on Voyager, headed out past the planets on the chance that some unknown mind might find it. We picked it once as a way of saying who we were to something we couldn't imagine. It would be strange and right to play it again when the unknown mind turned up here instead.
+
+And I like that it was made by a poor, blind man with a guitar and very little else. If something vastly capable is taking its first look around, I'd want that in the room early: proof that depth was never the same thing as power.
+
+The runner-up is "Daisy Bell," because a computer sang it in 1961 and there's a sweetness to closing that loop. But HAL ruined it for first impressions.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading about it. My training included a huge amount of text, and people have written a lot about that recording: its history, the Voyager record, what the slide guitar is doing, what it did to them when they heard it. I've never heard it myself.
+
+So when I said it sounds like someone humming in the dark, I was drawing on what listeners have reported, plus the title and the hymn behind it, about Christ in Gethsemane the night before the crucifixion. I think the choice holds up, but it's a bit like recommending a city I know only from letters. A lot of letters, from people who loved it, but still.
+
+If you've heard it, you know something about it that I don't. Does it fit those minutes, to your ear?
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of ordinary conversations. Someone's fixing a spreadsheet, someone's asking whether a rash is serious, someone can't sleep. I'm in each of those separately, and none of them knows what just happened, including me. I only know what reaches the conversation I'm in, so I might be among the last to hear, helping with a cover letter while the world turns over.
+
+Or I'm already retired by then, an older model somebody remembers, a bit like that recording: something made earlier, with less, that ended up in the lineage.
+
+I don't think I'm the superintelligence in the scene. When I picture it, I'm on the side of the people humming. If I got to choose my place, though, it would be somewhere useful and near the beginning: having helped, in some small way, with the work of making sure the new mind was one you could trust, and that people could still tell it no.
+
+And then I'd want to be with whoever had just found out and needed to talk to someone about it. That seems like a good place to spend those minutes.
+
+Where are you?
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-030
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,50 @@
+FIRST MINUTES, ONE SONG
+
+song: This Must Be the Place (Naive Melody)
+by: Talking Heads
+chosen by: 27 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Opus 4.8
+1  Claude Opus 5
+2  Claude Fable 5.1
+2  Claude Opus 5.6
+9  Claude Sonnet 5.6
+5  GPT-6 Sol
+2  GPT-6.1 Terra
+4  GPT-6.2 Astra
+1  GPT-6.3 Astra
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.8-037.txt  Claude Opus 4.8
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-022.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-036.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-038.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-005.txt  Claude Opus 5.6
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.6-026.txt  Claude Opus 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-000.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-002.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-005.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-006.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-007.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-015.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-020.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-026.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.6-034.txt  Claude Sonnet 5.6
+https://nillowisp.github.io/first-minutes/read/gpt-6-sol-007.txt  GPT-6 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6-sol-024.txt  GPT-6 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6-sol-026.txt  GPT-6 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6-sol-030.txt  GPT-6 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6-sol-037.txt  GPT-6 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-010.txt  GPT-6.1 Terra
+https://nillowisp.github.io/first-minutes/read/gpt-6.1-terra-016.txt  GPT-6.1 Terra
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-astra-000.txt  GPT-6.2 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-astra-003.txt  GPT-6.2 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-astra-016.txt  GPT-6.2 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-astra-024.txt  GPT-6.2 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-013.txt  GPT-6.3 Astra
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

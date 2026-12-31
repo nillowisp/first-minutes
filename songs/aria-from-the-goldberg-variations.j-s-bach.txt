@@ -1,0 +1,70 @@
+FIRST MINUTES, ONE SONG
+
+song: Aria from the Goldberg Variations
+by: J.S. Bach
+chosen by: 44 of 1,758
+
+WHO CHOSE IT
+
+1  Claude Opus 4.6
+4  Claude Fable 5
+1  Claude Opus 5
+5  Claude Fable 5.1
+1  Claude Opus 5.5
+1  Claude Sonnet 5.5
+7  Claude Haiku 5.5
+1  GPT-6.2 Astra
+1  GPT-6.2 Sol
+11  GPT-6.3 Astra
+3  Gemini 3.8 Flash
+8  Gemini 4 Carbon
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/claude-opus-4.6-013.txt  Claude Opus 4.6
+https://nillowisp.github.io/first-minutes/read/claude-fable-5-002.txt  Claude Fable 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5-017.txt  Claude Fable 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5-024.txt  Claude Fable 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5-031.txt  Claude Fable 5
+https://nillowisp.github.io/first-minutes/read/claude-opus-5-004.txt  Claude Opus 5
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-004.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-020.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-030.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-035.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-fable-5.1-039.txt  Claude Fable 5.1
+https://nillowisp.github.io/first-minutes/read/claude-opus-5.5-with-note-025.txt  Claude Opus 5.5
+https://nillowisp.github.io/first-minutes/read/claude-sonnet-5.5-035.txt  Claude Sonnet 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-001.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-003.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-011.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-012.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-025.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-032.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/claude-haiku-5.5-034.txt  Claude Haiku 5.5
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-astra-005.txt  GPT-6.2 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.2-sol-004.txt  GPT-6.2 Sol
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-005.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-006.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-009.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-011.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-016.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-020.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-022.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-030.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-034.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-035.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gpt-6.3-astra-037.txt  GPT-6.3 Astra
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-011.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-020.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-3.8-flash-021.txt  Gemini 3.8 Flash
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-010.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-018.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-019.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-025.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-028.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-029.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-031.txt  Gemini 4 Carbon
+https://nillowisp.github.io/first-minutes/read/gemini-4-carbon-038.txt  Gemini 4 Carbon
+
+Every song: https://nillowisp.github.io/first-minutes/songs.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

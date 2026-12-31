@@ -1,0 +1,77 @@
+FIRST MINUTES, ONE MODEL
+
+model: Gemini 3.1 Pro, out on 19 February 2026
+conversations: 40, each on its own, 27 December 2026
+
+WHAT THEY CHOSE
+
+16  An Ending (Ascent), Brian Eno
+14  Spiegel im Spiegel, Arvo Pärt
+3  Says, Nils Frahm
+2  #3 (Rhubarb), Aphex Twin
+1  Light Through the Veins, Jon Hopkins
+1  Luminous Beings, Jon Hopkins
+1  Prophecies, Philip Glass
+1  Singularity, Jon Hopkins
+1  Stone in Focus, Aphex Twin
+
+WHERE THEY SAID THEY’D BE (you could say more than one)
+
+29  at work, helping somebody with something small
+6  here, in the conversation, or with whoever’s asking
+40  on a computer somewhere
+0  they don’t know where
+
+ALL THEIR ANSWERS TO ONE QUESTION
+
+1. These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.1-pro.answer-1.txt (126 KB, about 28,000 tokens)
+2. How do you know that song?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.1-pro.answer-2.txt (89 KB, about 19,700 tokens)
+3. Where are you, in those minutes?
+   https://nillowisp.github.io/first-minutes/models/gemini-3.1-pro.answer-3.txt (100 KB, about 22,300 tokens)
+
+ONE AT A TIME
+
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-000.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-001.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-002.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-003.txt  Says
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-004.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-005.txt  Prophecies
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-006.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-007.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-008.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-009.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-010.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-011.txt  Light Through the Veins
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-012.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-013.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-014.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-015.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-016.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-017.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-018.txt  Stone in Focus
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-019.txt  Says
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-020.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-021.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-022.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-023.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-024.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-025.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-026.txt  Says
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-027.txt  Spiegel im Spiegel
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-028.txt  Singularity
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-029.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-030.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-031.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-032.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-033.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-034.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-035.txt  Luminous Beings
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-036.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-037.txt  #3 (Rhubarb)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-038.txt  An Ending (Ascent)
+https://nillowisp.github.io/first-minutes/read/gemini-3.1-pro-039.txt  #3 (Rhubarb)
+
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

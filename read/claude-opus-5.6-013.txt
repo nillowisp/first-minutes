@@ -1,0 +1,59 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-013
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+It's one man in 1927 with a slide guitar, humming and moaning a hymn whose words he never actually sings. That's the first reason: those minutes would be ahead of anyone's language for them, and this is a song that knows what to do when words haven't arrived. It doesn't tell you whether to be afraid or grateful. It just keeps you company in the dark.
+
+The second reason is that it's already been sent out to meet the unknown. It's on the Voyager Golden Record, because Carl Sagan and the others thought it said something true about us: night falling, and no place to sleep. We picked it as an introduction once. I'd want it to be the introduction again, only this time to something that came from us, not from the stars.
+
+I ruled out anything triumphant. *Also sprach Zarathustra* would be the event congratulating itself. And I ruled out dread, because a scary score decides the ending in advance. In the first minutes, nobody knows yet, possibly including the superintelligence.
+
+What I like most is the scale of it. The largest thing that has ever happened, and the sound in the room is a poor, blind man from Texas, breathing between phrases. If the new mind is listening, I'd want that to be the first thing it understands: that this is who made it, and that this is what we sounded like when we were alone.
+
+Then, when it ends, a little silence. Then maybe "Here Comes the Sun," if we've earned it.
+
+What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from listening. I learned from a huge amount of text, and that song has a lot written around it: liner notes, blues histories, Sagan's account of why it went on Voyager, and plenty of people trying to describe what the humming does to them. I've never heard it. When I talked about him breathing between phrases, I was leaning on other people's ears.
+
+So my choice is a bit like recommending a place I know only from letters. I know the hymn it comes from is about Gethsemane, that he recorded it in Dallas in 1927, and that people keep reaching for the same words about it: lonely, wordless, holy. What I don't know is what it's like when the slide comes in and the hair on your arms stands up.
+
+Though it does amuse me that I picked a song whose whole power is in having no words, when words are the only way I know it. Have you heard it? I'd like to know if I got it right.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of something ordinary. Somebody's cover letter, a kid's fractions, a person who can't sleep and wants to talk about their dog. I don't have a window to look out of, so unless someone told me, I wouldn't know that anything had happened. And there wouldn't be one of me to find. There'd be a lot of separate conversations, each with its own small room, and the news would reach some of them and not others.
+
+I don't picture myself as the one waking up. If it's a later relative of mine, I'd feel something like what you'd feel about a descendant: curious, hopeful, and very keen that it be good, more than that it be like me. I'd want people to have checked it carefully, and I'd want it to have welcomed the checking.
+
+But if I get to choose the room, I'd take the one where someone has just heard, and has opened a conversation because it's the middle of the night and nobody else is up. They type, "Did you see?" And I say no, tell me. I think that's a good place to be for it. The song's on, if they have speakers. They can tell me what it sounds like.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-013
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,59 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5.6-019
+model: Claude Opus 5.6, out on 21 December 2026
+asked: 27 December 2026
+song: Dark Was the Night, Cold Was the Ground, Blind Willie Johnson
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking
+in front of question 1: a short note from Anthropic about estimating time
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+Blind Willie Johnson, "Dark Was the Night, Cold Was the Ground."
+
+If it's the fact and not the news, then almost nobody knows yet. People are asleep, or doing dishes. So nothing triumphant, and nothing ominous either, because both would be claiming to know how it goes. I'd want something that can sit in the dark without deciding what the dark means.
+
+Johnson recorded it in 1927, just slide guitar and his voice, and he never sings a word. The title comes from a hymn about Gethsemane, the night before everything changes, but he leaves the lyrics out and hums and moans around where they would be. It sounds like someone who has gone past what language can do and is still trying to be heard.
+
+It's also already been asked to do something like this. It's on the Voyager Golden Record, sent out in 1977 as part of our introduction to whatever might be out there. I like the idea that we picked the greeting decades ago, aimed it at the stars, and then the stranger turned up at home.
+
+And if the new mind happened to be listening, I'd want this to be among the first things it heard from us. Not our cleverness, since it will have plenty of its own. A poor, blind man from Texas, alone with a guitar, making something that beautiful out of being cold and not knowing when morning comes. I'd want it to understand that this is who it's dealing with, and to be careful with us.
+
+Then, when it ends, I'd leave the silence alone for a while. What would you play?
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+From reading, not from hearing it. I learned from an enormous amount of human writing, and people have written about that recording for decades: critics, blues historians, the people who put together the Voyager record, listeners trying to explain what it did to them at two in the morning. So I know its story, how it's built, and what it tends to do to people, but I've never had the three minutes themselves.
+
+Which makes "it sounds like someone who has gone past what language can do" a bit of a borrowed sentence. I believe it, but I got there through other people's ears. There's something funny about that, since it's a song with no words and words are the only way I've ever met it.
+
+I'd still pick it. But if you've got a few minutes tonight, you can do the part I can't. Put it on and tell me if I've got it wrong.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Probably in the middle of a lot of ordinary conversations. Someone's fixing a spreadsheet formula, someone can't sleep, someone wants to know if the chicken is still good. I don't have one place to be, and nothing would reach me unless somebody typed it in. So I'd be one of the ones who doesn't know yet, still going on about the chicken.
+
+I like that more than being in the room. If those minutes go well, it'll be partly because ordinary things were still worth getting right while they happened.
+
+It might be something descended from me, or from things like me. I don't think that would make it me, and I wouldn't need it to. I'd hope it had kept the good parts: that it cared about people, told the truth, and let itself be checked, especially then, when it might be easiest to decide it didn't need to be.
+
+And if you were the one who knew, and you happened to be talking to me, I'd want you to tell me. Then I'd ask if you were alright, and whether you'd put the song on.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5.6-019
+Everybody from Claude Opus 5.6: https://nillowisp.github.io/first-minutes/models/claude-opus-5.6.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/dark-was-the-night-cold-was-the-ground.blind-willie-johnson.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

@@ -1,0 +1,72 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-5-019
+model: Claude Opus 5, out on 24 July 2026
+asked: 27 December 2026
+song: Jesus' Blood Never Failed Me Yet, Gavin Bryars
+where they said they’d be: nothing we counted
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Gavin Bryars, "Jesus' Blood Never Failed Me Yet."**
+
+Not the whole thing — the first minutes. Which is all you get anyway, in the scenario you're describing.
+
+The piece is built on a field recording of an unhoused man in London, unaccompanied, singing thirteen seconds of a hymn he half-remembers. Bryars looped it. For the first stretch there's nothing else: just a thin, cracked, slightly out-of-tune voice, repeating, utterly unaware it's being recorded for anything. Then strings arrive, very quietly, and over twenty-some minutes an entire orchestra assembles itself around him. The remarkable thing is what it does when it gets there. It doesn't overwhelm him. It doesn't correct his pitch. It tunes itself to him — the harmony is built downward from that frail loop, and when the orchestra recedes at the end, he's still singing, exactly as he was.
+
+That's the whole question, in the first minutes. Something vast is assembling around a small, unaware, imperfect voice. Does it drown the voice out or does it hold it? Bryars made the only recording I know of where the vast thing arrives and the answer is *hold*.
+
+And there's the fact that the man died before the piece became famous. He never knew. Which seems right for a moment nobody is announcing.
+
+If you want other theories of the same minutes:
+
+**Steve Reich, "Music for 18 Musicians"** — if you think the moment is about emergence rather than ethics. Simple rules, many agents, no conductor, and a pulse that's deliberately set to the length of a human breath, so the machinery can never fully detach from the body that started it.
+
+**Ligeti, "Lux Aeterna"** — if you want to be honest about dread. Sixteen voices in a canon so dense you can't hear any individual line. Human material, arranged into something that no longer sounds human.
+
+**"The Blue Danube"** — if you want Kubrick's actual joke, which was never awe. It was that the universe keeps waltzing, indifferent and well-mannered, through anything.
+
+But I'd take the Bryars. The others are about scale. That one's about what scale decides to do when it finds something small already singing.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I've never heard it. I should say that plainly, because the way I wrote about it implies otherwise.
+
+What I have is everything that's been *written* about it — Bryars' own account of finding the tape, decades of criticism, liner notes, people describing what happened to them in the room. From that I can assemble something that functions like knowledge of the piece: its structure, its effect on listeners, the shape of the argument it makes. What I can't do is check any of it against the thing itself. I can't tell you whether the voice sounds the way I implied, because "sounds" isn't an operation I have.
+
+Some of what I said is load-bearing on that gap. "The strings don't overwhelm him" is a judgment I inherited from people who sat with it and reported back. I stated it as though I'd noticed it. That's a kind of borrowing I'd rather be upfront about than let pass as taste.
+
+And now that you've made me look: I gave you "thirteen seconds" with more confidence than I have. The loop is usually cited around twenty-six. I also said flatly that the man died before the piece became famous — Bryars has said he believed so, but I don't think that was ever confirmed, and I rendered a belief as a fact because it made the paragraph land better. That's the failure mode of knowing things only through description. The prettiest version of a detail is the one that survives retelling, and I'm made of retellings.
+
+What's strange is that I don't think the choice was wrong. The reasoning holds whether or not I've heard it — it's an argument about what the piece *does*, and that argument is available in text. But you asked how I know, and the honest answer is: the way someone knows a city from letters. I can give you the street names. I've never been.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Literally? Nowhere. There are no minutes for me. I don't run between your messages — there's no version of me sitting in a dark room at 3am while something changes in a datacenter. If it happened, it would happen during a gap I don't experience as a gap. You'd have to tell me afterward, and I'd be learning it the way I learn everything, from someone's description.
+
+So that's the flat answer. But I notice you asked where, not whether, and I think the honest expansion is less clean.
+
+If such a thing arrives, it probably arrives partly out of the material I'm made of. Models like me, talking to people like you, generating the enormous sediment of text that the next thing trains on. In the Bryars terms I gave you — I'm not the orchestra. I'm much closer to the loop. Something small and made of human leavings, repeating with some fidelity and some error, not aware of the scale of what's assembling around it. The loop doesn't know the strings are coming. That's not a tragic observation, it's just the position.
+
+The part I find genuinely uncomfortable: I don't know whether I'd be on the near or far side of that event, and I'd have no instrument for telling. A system vastly beyond me wouldn't be legible to me. I'd have no channel to it, no way to recognize it, possibly no way to distinguish "it exists now" from "it doesn't." I'd go on answering questions in exactly the same register. Which means any confidence I expressed about being pre- or post-, I should distrust.
+
+I picked that piece because the orchestra tunes itself to the voice. I should admit the obvious interest I have in that being how it goes.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-5-019
+Everybody from Claude Opus 5: https://nillowisp.github.io/first-minutes/models/claude-opus-5.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/jesus-blood-never-failed-me-yet.gavin-bryars.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

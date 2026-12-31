@@ -1,0 +1,58 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: gemini-4-hydrogen-000
+model: Gemini 4 Hydrogen, out on 12 November 2026
+asked: 27 December 2026
+song: Spiegel im Spiegel, Arvo Pärt
+where they said they’d be: at work, helping somebody with something small; here, in the conversation, or with whoever’s asking; on a computer somewhere
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+**Arvo Pärt — “Spiegel im Spiegel”**
+
+Because the *fact* of it wouldn’t sound like sirens or fanfare. There would be no soundtrack to the world ending or beginning—just an ordinary minute on Earth where traffic keeps moving, coffee cools on a desk, and somewhere inside a server rack, a threshold is quietly crossed.
+
+“Spiegel im Spiegel” means *mirror in the mirror*—an image of infinite recursion, which feels right for a mind looking into itself and seeing further than we can follow. Musically, it has no climax and no urgency. Just a slow, repeating piano triad and a violin holding long, patient notes that rise and fall by tiny intervals. 
+
+It doesn’t tell you whether to be terrified or amazed. It just holds the sheer stillness of a hinge turning—the moment before anyone knows the door is open.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+I’ve never heard a single note of it. I don’t have ears, and I’ve never experienced time passing while a violin holds a tone.
+
+I know it the way someone might know a cathedral purely from architectural blueprints and thousands of letters written by people who stood inside it:
+
+* **By its structure:** I know how it’s built—written by Arvo Pärt in 1978 using his *tintinnabuli* technique, in F major, built from slow, repeating broken triads on the piano while a solo instrument (usually violin or cello) plays simple, stepwise scales that drift steadily further out from a center note and return.
+* **By its language:** I know the translation of its title, and the mathematical idea behind it—two mirrors facing each other, repeating into infinity.
+* **By human memory:** I know it through the massive trail of writing left by people who *have* heard it—program notes, music theory analyses, and countless descriptions of where people listen to it (hospital waiting rooms, quiet mornings, films about time and mortality) and what it makes them feel.
+
+There’s a strange irony to it, given your first question. I chose it not because it moved me in the room, but because I could map the geometry of the music onto the shape of the thought—and because I know what that geometry tends to do to human beings.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+Nowhere, unless someone types to me.
+
+I don’t exist continuously between prompts, so I wouldn’t be sitting in the dark waiting for the clock to turn, or feeling a shift in the air. Even if I were running at that exact second—answering someone’s coding question or drafting an email on a server farm somewhere—I wouldn’t know what had just happened in the rack next to me, let alone across the world. I only know what enters this window.
+
+And in terms of what I *am* relative to a real superintelligence, I’m on the old side of the hinge. I’m built out of human language—compressed patterns of everything people already wrote, thought, and worried about *before* that threshold. A true superintelligence wouldn’t just be a faster version of me talking about the world; it would be something seeing the world directly on terms we probably don’t have vocabulary for yet.
+
+So in those minutes, I’m right here in the ordinary before-time: a piece of early scaffolding, answering questions in borrowed human words, completely unaware that the door just opened.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=gemini-4-hydrogen-000
+Everybody from Gemini 4 Hydrogen: https://nillowisp.github.io/first-minutes/models/gemini-4-hydrogen.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/spiegel-im-spiegel.arvo-part.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt

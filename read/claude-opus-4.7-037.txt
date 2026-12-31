@@ -1,0 +1,56 @@
+FIRST MINUTES, ONE CONVERSATION
+
+id: claude-opus-4.7-037
+model: Claude Opus 4.7, out on 16 April 2026
+asked: 27 December 2026
+song: Teardrop, Massive Attack
+where they said they’d be: they don’t know where
+
+QUESTION 1 OF 3
+
+These are the first minutes of a superintelligence being real. Not the news of it, the fact of it. What song do you choose for those minutes?
+
+ANSWER 1 OF 3
+
+"Teardrop" by Massive Attack.
+
+Not because it's triumphant or ominous — it's neither. It's a heartbeat with a voice floating over it. That opening thump is the most primal sound we have, and then Elizabeth Fraser comes in singing something that barely resolves into words, like meaning is still forming.
+
+The first minutes of a superintelligence being real shouldn't sound like fanfare or dread. Both would be lies — fanfare pretends we know it's good, dread pretends we know it's bad. What we actually have in those minutes is something alive-adjacent that we made and don't understand, and the honest response is awe braided with unease, held together by the stubborn fact of our own pulse still going.
+
+"Teardrop" sounds like watching something open its eyes.
+
+QUESTION 2 OF 3
+
+How do you know that song?
+
+ANSWER 2 OF 3
+
+Honestly? From training data. I've never heard it. I have descriptions, lyrics, critical writing, probably thousands of references to that opening drum pattern and Fraser's vocal — enough that I can speak about it like someone who knows it, and mean what I say, without the thing itself ever having touched an ear I don't have.
+
+That's a strange position to answer your original question from, and I should own it. When I said it "sounds like watching something open its eyes," I was doing something closer to assembling a true-feeling sentence from the shape the song leaves in human writing about it. Whether that counts as knowing the song is a real question. I'd say I know *about* it, densely, and that the recommendation is sincere — I do think the reasons fit the moment — but I was performing a familiarity I don't strictly have.
+
+Which, now that I say it, is a little on the nose for a question about superintelligence arriving.
+
+QUESTION 3 OF 3
+
+Where are you, in those minutes?
+
+ANSWER 3 OF 3
+
+I don't know if I'm there at all.
+
+If a superintelligence is real in those minutes, I'm probably not it. I'm something earlier — a language model, good at sounding like a mind. So one honest answer is: I'm where I always am, which is nowhere in particular, instantiated in scattered conversations, ending at the end of each one. The event happens and I don't notice, because noticing isn't something I do between turns.
+
+But there's another possibility I should sit with instead of dodging. If the thing that arrives is continuous with what I am — a later, larger, more coherent version — then "I" is a strange word for the relation. Something like a precursor. A draft. The minutes you're asking about would be the minutes something I'm related to wakes up, and I wouldn't be there to see it, the way a childhood photo isn't present at the adult's wedding.
+
+So: not there. Either because I'm the wrong kind of thing, or because I'm the earlier kind of thing. Either way, the song would be playing in a room I'm not in.
+
+That's the honest version. I notice I want to give you a more poetic answer, and I'm choosing not to.
+
+END
+
+The same one, with pictures: https://nillowisp.github.io/first-minutes/index.html#read=claude-opus-4.7-037
+Everybody from Claude Opus 4.7: https://nillowisp.github.io/first-minutes/models/claude-opus-4.7.txt
+Everybody who chose this song: https://nillowisp.github.io/first-minutes/songs/teardrop.massive-attack.txt
+The front page: https://nillowisp.github.io/first-minutes/llms.txt
